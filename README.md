@@ -3,7 +3,7 @@
 Code, data and result artifacts for the paper
 
 > **Disentangling Temporal Scoping and Graph Reasoning in Retrieval over Versioned Rules.**
-> Kamil Sabbagh, Anastasia Volkova, Bayar Pak, Valentin Khrulkov, Andrey Kuznetsov.
+> Kamil Sabbagh, Anastasia Volkova, Valentin Khrulkov, Andrey Kuznetsov, Bayar Pak.
 > *Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM 2027).*
 
 ## What is here
