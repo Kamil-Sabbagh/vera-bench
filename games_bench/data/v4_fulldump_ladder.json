@@ -1,0 +1,104 @@
+{
+  "model": "gpt-4o",
+  "run_utc": "2026-06-23T12:38:24Z",
+  "G": 20,
+  "seed": 20260623,
+  "tiers": [
+    {
+      "tier": "T0 current-gen",
+      "H": 2,
+      "A": 4,
+      "n": 20,
+      "errors": 0,
+      "llm": [
+        20,
+        19
+      ],
+      "date_blind": [
+        20,
+        3
+      ],
+      "structured": [
+        20,
+        20
+      ]
+    },
+    {
+      "tier": "T1",
+      "H": 3,
+      "A": 6,
+      "n": 20,
+      "errors": 0,
+      "llm": [
+        20,
+        16
+      ],
+      "date_blind": [
+        20,
+        6
+      ],
+      "structured": [
+        20,
+        20
+      ]
+    },
+    {
+      "tier": "T2",
+      "H": 5,
+      "A": 8,
+      "n": 20,
+      "errors": 0,
+      "llm": [
+        20,
+        17
+      ],
+      "date_blind": [
+        20,
+        2
+      ],
+      "structured": [
+        20,
+        20
+      ]
+    },
+    {
+      "tier": "T3",
+      "H": 6,
+      "A": 10,
+      "n": 20,
+      "errors": 0,
+      "llm": [
+        20,
+        15
+      ],
+      "date_blind": [
+        20,
+        0
+      ],
+      "structured": [
+        20,
+        20
+      ]
+    },
+    {
+      "tier": "T4 hardest",
+      "H": 8,
+      "A": 12,
+      "n": 20,
+      "errors": 0,
+      "llm": [
+        20,
+        7
+      ],
+      "date_blind": [
+        20,
+        1
+      ],
+      "structured": [
+        20,
+        20
+      ]
+    }
+  ],
+  "note": "synthetic difficulty ladder; structured = oracle version-aware resolver (holds by construction); date-blind = ignores the asked date. Strict scoring."
+}

@@ -1,0 +1,55 @@
+{
+  "model": "gpt-4o",
+  "trials": 6,
+  "Ns": [
+    5,
+    10,
+    20,
+    40,
+    80
+  ],
+  "sum": {
+    "5": {
+      "acc": 100,
+      "mean_abs_err": 0.0
+    },
+    "10": {
+      "acc": 100,
+      "mean_abs_err": 0.0
+    },
+    "20": {
+      "acc": 17,
+      "mean_abs_err": 8.5
+    },
+    "40": {
+      "acc": 0,
+      "mean_abs_err": 98.2
+    },
+    "80": {
+      "acc": 0,
+      "mean_abs_err": 209.0
+    }
+  },
+  "count": {
+    "5": {
+      "acc": 50,
+      "mean_abs_err": 0.5
+    },
+    "10": {
+      "acc": 0,
+      "mean_abs_err": 1.0
+    },
+    "20": {
+      "acc": 0,
+      "mean_abs_err": 2.17
+    },
+    "40": {
+      "acc": 0,
+      "mean_abs_err": 4.0
+    },
+    "80": {
+      "acc": 17,
+      "mean_abs_err": 4.17
+    }
+  }
+}

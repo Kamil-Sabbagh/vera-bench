@@ -1,0 +1,1992 @@
+{
+  "model": "gpt-4o-mini",
+  "n_games": 32,
+  "acc": {
+    "naive_rag": {
+      "as_of_multi": [
+        64,
+        0
+      ],
+      "change_multi": [
+        64,
+        19
+      ],
+      "cross_ref": [
+        64,
+        14
+      ],
+      "temporal_cross_ref": [
+        64,
+        1
+      ],
+      "temporal_multi_hop": [
+        18,
+        0
+      ]
+    },
+    "long_context": {
+      "as_of_multi": [
+        64,
+        44
+      ],
+      "change_multi": [
+        64,
+        22
+      ],
+      "cross_ref": [
+        64,
+        62
+      ],
+      "temporal_cross_ref": [
+        64,
+        46
+      ],
+      "temporal_multi_hop": [
+        18,
+        1
+      ]
+    },
+    "ours": {
+      "as_of_multi": [
+        64,
+        62
+      ],
+      "change_multi": [
+        64,
+        57
+      ],
+      "cross_ref": [
+        64,
+        64
+      ],
+      "temporal_cross_ref": [
+        64,
+        62
+      ],
+      "temporal_multi_hop": [
+        18,
+        18
+      ]
+    }
+  },
+  "rows": [
+    {
+      "game": "veridian",
+      "category": "as_of_multi",
+      "query": "In Veridian, how many points did each claimed region score u",
+      "naive_rag": "Each claimed region scored five points at the end of a hand.",
+      "long_context": "The rules in force in 2013 are from Edition 2 (2012), where each claimed region "
+    },
+    {
+      "game": "veridian",
+      "category": "as_of_multi",
+      "query": "In Veridian, after how many tricks did the trump region rota",
+      "naive_rag": "After every fifth trick.",
+      "long_context": "The rules in force in 2014 correspond to Edition 3 (2017), where the trump regio"
+    },
+    {
+      "game": "veridian",
+      "category": "change_multi",
+      "query": "In Veridian, what did Amendment No. 2 of 2010 change the sco",
+      "naive_rag": "Amendment No. 2 of 2010 changed the scoring of a claimed region to five points a",
+      "long_context": "Amendment No. 2 of 2010 changed the scoring of a claimed region to four points."
+    },
+    {
+      "game": "veridian",
+      "category": "change_multi",
+      "query": "In Veridian, what did Amendment No. 2 of 2010 change the tru",
+      "naive_rag": "Amendment No. 2 of 2010 removed the trump-region rotation rule.",
+      "long_context": "Amendment No. 2 of 2010 changed the trump-region rotation to after every third t"
+    },
+    {
+      "game": "veridian",
+      "category": "cross_ref",
+      "query": "In Veridian, what is the penalty for contesting a region wit",
+      "naive_rag": "The penalty for contesting a region without spending the required influence is s",
+      "long_context": "The penalty for contesting a region without spending the required influence is t"
+    },
+    {
+      "game": "veridian",
+      "category": "cross_ref",
+      "query": "In Veridian, the collusion rule says it is sanctioned as for",
+      "naive_rag": "The renege sanction is the loss of the offending player's two highest-scoring cl",
+      "long_context": "The renege is penalised by the loss of the offending player's two highest-scorin"
+    },
+    {
+      "game": "veridian",
+      "category": "temporal_cross_ref",
+      "query": "In Veridian, under the rules in force in 2013, when a match ",
+      "naive_rag": "The point value used for each claimed region to break the tie is five points, as",
+      "long_context": "The point value used for each claimed region to break the tie is defined in sect"
+    },
+    {
+      "game": "veridian",
+      "category": "temporal_cross_ref",
+      "query": "In Veridian, under the current rules, when a match ends leve",
+      "naive_rag": "The point value used for each claimed region to break the tie is five points, as",
+      "long_context": "Each region is valued as defined in section 3.1.1, which is five points for each"
+    },
+    {
+      "game": "emberwright",
+      "category": "temporal_multi_hop",
+      "query": "In Emberwright, under the rules in force in 2012, the grand ",
+      "naive_rag": "The grand commission award to the champion is set at three times the tie-break v",
+      "long_context": "The grand commission award presented to the champion is set at three times the t"
+    },
+    {
+      "game": "emberwright",
+      "category": "as_of_multi",
+      "query": "In Emberwright, how many points did each struck commission s",
+      "naive_rag": "The rules in force in 2012 stated that each struck commission scores eight point",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "emberwright",
+      "category": "as_of_multi",
+      "query": "In Emberwright, how many actions did a smith take each round",
+      "naive_rag": "In 2012, a smith took exactly two actions each round.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "emberwright",
+      "category": "change_multi",
+      "query": "In Emberwright, what did Amendment No. 2 of 2009 change the ",
+      "naive_rag": "Amendment No. 2 of 2009 changed the score of a struck commission to ten points.",
+      "long_context": "Amendment No. 2 of 2009 changed the score of a struck commission to seven points"
+    },
+    {
+      "game": "emberwright",
+      "category": "change_multi",
+      "query": "In Emberwright, what did Amendment No. 2 of 2009 change the ",
+      "naive_rag": "Amendment No. 2 of 2009 changed the number of actions per round to two actions.",
+      "long_context": "Amendment No. 2 of 2009 changed the number of actions per round to three."
+    },
+    {
+      "game": "emberwright",
+      "category": "cross_ref",
+      "query": "In Emberwright, what is the penalty for cooling a rival's fo",
+      "naive_rag": "The penalty for cooling a rival's forge or removing a rival's bars (sabotage) is",
+      "long_context": "The penalty for cooling a rival's forge or removing a rival's bars is sanctioned"
+    },
+    {
+      "game": "emberwright",
+      "category": "cross_ref",
+      "query": "In Emberwright, what penalty does agreeing to fix commission",
+      "naive_rag": "Agreeing to fix commissions between smiths incurs a penalty of being sanctioned ",
+      "long_context": "Agreeing to fix commissions between smiths incurs a penalty of being sanctioned "
+    },
+    {
+      "game": "emberwright",
+      "category": "temporal_cross_ref",
+      "query": "In Emberwright, under the rules in force in 2012, when two s",
+      "naive_rag": "The point value used for each struck commission to break the tie is eight points",
+      "long_context": "The point value used for each struck commission to break the tie is defined in s"
+    },
+    {
+      "game": "emberwright",
+      "category": "temporal_cross_ref",
+      "query": "In Emberwright, under the rules in force in 2007, when two s",
+      "naive_rag": "The point value used for each struck commission to break the tie is eight points",
+      "long_context": "The point value used for each struck commission to break the tie is defined in s"
+    },
+    {
+      "game": "tideglass",
+      "category": "temporal_multi_hop",
+      "query": "In Tideglass, under the rules in force in 2013, the regatta ",
+      "naive_rag": "The regatta grand prize to the champion is set at three times the tie-break valu",
+      "long_context": "The regatta grand prize awarded to the champion is three times the tie-break val"
+    },
+    {
+      "game": "tideglass",
+      "category": "as_of_multi",
+      "query": "In Tideglass, how many points did each secured pearl score u",
+      "naive_rag": "Each secured pearl scored six points at the close of the regatta.",
+      "long_context": "The rules in force in 2013 are not specified, as the last edition before 2022 wa"
+    },
+    {
+      "game": "tideglass",
+      "category": "as_of_multi",
+      "query": "In Tideglass, how many actions did a diver take on each dive",
+      "naive_rag": "A diver took exactly two actions on each dive.",
+      "long_context": "The rules in force in 2013 are not available, as the last edition before 2022 wa"
+    },
+    {
+      "game": "tideglass",
+      "category": "change_multi",
+      "query": "In Tideglass, what did Amendment No. 2 of 2010 change the sc",
+      "naive_rag": "Amendment No. 2 of 2010 changed the score of a secured pearl to five points.",
+      "long_context": "Amendment No. 2 of 2010 changed the score of a secured pearl to five points."
+    },
+    {
+      "game": "tideglass",
+      "category": "change_multi",
+      "query": "In Tideglass, what did Amendment No. 2 of 2010 change the nu",
+      "naive_rag": "Amendment No. 2 of 2010 changed the number of actions per dive to three actions.",
+      "long_context": "Amendment No. 2 of 2010 changed the number of actions per dive to three."
+    },
+    {
+      "game": "tideglass",
+      "category": "cross_ref",
+      "query": "In Tideglass, what is the penalty for cutting a rival's air-",
+      "naive_rag": "The penalty for cutting a rival's air-line or fouling a rival's ballast (a tangl",
+      "long_context": "A tangle is sanctioned as for a fouling violation under section 3.2.1, which is "
+    },
+    {
+      "game": "tideglass",
+      "category": "cross_ref",
+      "query": "In Tideglass, what penalty does dividing beds by prior arran",
+      "naive_rag": "Dividing beds by prior arrangement incurs a penalty sanctioned as for a fouling ",
+      "long_context": "Dividing beds by prior arrangement between divers incurs a fouling violation, pe"
+    },
+    {
+      "game": "tideglass",
+      "category": "temporal_cross_ref",
+      "query": "In Tideglass, under the rules in force in 2013, when two div",
+      "naive_rag": "The point value used for each secured pearl to break the tie is six points, as d",
+      "long_context": "The rules in force in 2013 do not exist; the latest edition available is from 20"
+    },
+    {
+      "game": "tideglass",
+      "category": "temporal_cross_ref",
+      "query": "In Tideglass, under the rules in force in 2008, when two div",
+      "naive_rag": "The point value used for each secured pearl to break the tie is six points, as d",
+      "long_context": "The rules in force in 2008 do not exist; the closest edition is 2007. In that ed"
+    },
+    {
+      "game": "quillmark",
+      "category": "as_of_multi",
+      "query": "In Quillmark, how many points did each illuminated page scor",
+      "naive_rag": "Each illuminated page scored seven points.",
+      "long_context": "The rules in force in 2011 are not specified, as the last edition provided is fr"
+    },
+    {
+      "game": "quillmark",
+      "category": "as_of_multi",
+      "query": "In Quillmark, how many actions did a scribe take in each ses",
+      "naive_rag": "In Quillmark, a scribe took exactly two actions in each session.",
+      "long_context": "The rules in force in 2011 are not specified, as the last edition listed is from"
+    },
+    {
+      "game": "quillmark",
+      "category": "change_multi",
+      "query": "In Quillmark, what did Amendment No. 2 of 2008 change the sc",
+      "naive_rag": "Amendment No. 2 of 2008 changed the score of an illuminated page to six points.",
+      "long_context": "Amendment No. 2 of 2008 changed the score of an illuminated page to six points."
+    },
+    {
+      "game": "quillmark",
+      "category": "change_multi",
+      "query": "In Quillmark, what did Amendment No. 2 of 2008 change the nu",
+      "naive_rag": "Amendment No. 2 of 2008 changed the number of actions per session to two.",
+      "long_context": "Amendment No. 2 of 2008 changed the number of actions per session to two."
+    },
+    {
+      "game": "quillmark",
+      "category": "cross_ref",
+      "query": "In Quillmark, what is the penalty for smudging a rival's pag",
+      "naive_rag": "The penalty for defacement, which includes smudging a rival's page or spilling a",
+      "long_context": "The penalty for smudging a rival's page or spilling a rival's ink (defacement) i"
+    },
+    {
+      "game": "quillmark",
+      "category": "cross_ref",
+      "query": "In Quillmark, what penalty does trading commissions by prior",
+      "naive_rag": "Trading commissions by prior arrangement incurs a penalty of being sanctioned as",
+      "long_context": "The penalty for trading commissions by prior arrangement is the same as for forg"
+    },
+    {
+      "game": "quillmark",
+      "category": "temporal_cross_ref",
+      "query": "In Quillmark, under the rules in force in 2011, when two scr",
+      "naive_rag": "Each illuminated page scores seven points to break the tie.",
+      "long_context": "The point value used for each illuminated page to break the tie is defined in se"
+    },
+    {
+      "game": "quillmark",
+      "category": "temporal_cross_ref",
+      "query": "In Quillmark, under the rules in force in 2006, when two scr",
+      "naive_rag": "Each illuminated page scores seven points to break the tie.",
+      "long_context": "The tie is broken in favour of the scribe whose illuminated pages carry the grea"
+    },
+    {
+      "game": "lanternfall",
+      "category": "as_of_multi",
+      "query": "In Lanternfall, how many points did each lit lane score unde",
+      "naive_rag": "Each lit lane scored seven points at the close of the festival.",
+      "long_context": "The rules in force in 2013 are from Edition 2 (2012), where each lit lane scored"
+    },
+    {
+      "game": "lanternfall",
+      "category": "as_of_multi",
+      "query": "In Lanternfall, how many actions did a launcher take on each",
+      "naive_rag": "A launcher took exactly two actions on each launch.",
+      "long_context": "The rules in force in 2013 are not available, as the last edition before 2022 is"
+    },
+    {
+      "game": "lanternfall",
+      "category": "change_multi",
+      "query": "In Lanternfall, what did Amendment No. 2 of 2010 change the ",
+      "naive_rag": "Amendment No. 2 of 2010 changed the score of a lit lane to five points.",
+      "long_context": "Amendment No. 2 of 2010 changed the score of a lit lane to six points."
+    },
+    {
+      "game": "lanternfall",
+      "category": "change_multi",
+      "query": "In Lanternfall, what did Amendment No. 2 of 2010 change the ",
+      "naive_rag": "Amendment No. 2 of 2010 changed the number of actions per launch to two actions.",
+      "long_context": "Amendment No. 2 of 2010 changed the number of actions per launch to three."
+    },
+    {
+      "game": "lanternfall",
+      "category": "cross_ref",
+      "query": "In Lanternfall, what is the penalty for snuffing a rival's l",
+      "naive_rag": "The penalty for dousing (snuffing a rival's lantern or cutting a rival's wick) i",
+      "long_context": "The penalty for snuffing a rival's lantern or cutting a rival's wick (dousing) i"
+    },
+    {
+      "game": "lanternfall",
+      "category": "cross_ref",
+      "query": "In Lanternfall, what penalty does dividing the lanes by prio",
+      "naive_rag": "Dividing the lanes by prior arrangement incurs a penalty of being sanctioned as ",
+      "long_context": "Dividing the lanes by prior arrangement between launchers incurs a penalty of a "
+    },
+    {
+      "game": "lanternfall",
+      "category": "temporal_cross_ref",
+      "query": "In Lanternfall, under the rules in force in 2013, when two l",
+      "naive_rag": "Each lit lane scores seven points at the close of the festival, as defined in se",
+      "long_context": "The point value used for each lit lane to break the tie is defined in section 3."
+    },
+    {
+      "game": "lanternfall",
+      "category": "temporal_cross_ref",
+      "query": "In Lanternfall, under the rules in force in 2008, when two l",
+      "naive_rag": "Each lit lane scores seven points at the close of the festival, as defined in se",
+      "long_context": "The rules in force in 2008 do not exist; the latest edition is from 2022. In tha"
+    },
+    {
+      "game": "cogfair",
+      "category": "as_of_multi",
+      "query": "In Cogfair, how many points did each assembled automaton sco",
+      "naive_rag": "Each assembled automaton scored nine points at the close of the exhibition.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "cogfair",
+      "category": "as_of_multi",
+      "query": "In Cogfair, how many actions did an artificer take each roun",
+      "naive_rag": "In 2012, an artificer took exactly two actions each round.",
+      "long_context": "The rules in force in 2012 do not exist; the closest edition is 2011, where an a"
+    },
+    {
+      "game": "cogfair",
+      "category": "change_multi",
+      "query": "In Cogfair, what did Amendment No. 2 of 2009 change the scor",
+      "naive_rag": "Amendment No. 2 of 2009 changed the score of an assembled automaton to seven poi",
+      "long_context": "Amendment No. 2 of 2009 changed the score of an assembled automaton to eight poi"
+    },
+    {
+      "game": "cogfair",
+      "category": "change_multi",
+      "query": "In Cogfair, what did Amendment No. 2 of 2009 change the numb",
+      "naive_rag": "Amendment No. 2 of 2009 changed the number of actions per round to three.",
+      "long_context": "Amendment No. 2 of 2009 changed the number of actions per round to two."
+    },
+    {
+      "game": "cogfair",
+      "category": "cross_ref",
+      "query": "In Cogfair, what is the penalty for slackening a rival's mai",
+      "naive_rag": "The penalty for tampering, which includes slackening a rival's mainspring or rem",
+      "long_context": "The penalty for tampering, which includes slackening a rival's mainspring or rem"
+    },
+    {
+      "game": "cogfair",
+      "category": "cross_ref",
+      "query": "In Cogfair, what penalty does agreeing to fix commissions in",
+      "naive_rag": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a misass",
+      "long_context": "Agreeing to fix commissions incurs a penalty of losing the two highest-scoring a"
+    },
+    {
+      "game": "cogfair",
+      "category": "temporal_cross_ref",
+      "query": "In Cogfair, under the rules in force in 2012, when two artif",
+      "naive_rag": "Each assembled automaton scores nine points to break the tie.",
+      "long_context": "The point value used for each assembled automaton to break the tie is defined in"
+    },
+    {
+      "game": "cogfair",
+      "category": "temporal_cross_ref",
+      "query": "In Cogfair, under the rules in force in 2007, when two artif",
+      "naive_rag": "Each assembled automaton scores nine points to break the tie.",
+      "long_context": "The point value used for each assembled automaton to break the tie is defined in"
+    },
+    {
+      "game": "saltreach",
+      "category": "as_of_multi",
+      "query": "In Saltreach, how many points did each stored consignment of",
+      "naive_rag": "Each stored consignment of salt scored six points at the close of the caravan.",
+      "long_context": "The rules in force in 2014 are not available, as the last edition before 2023 is"
+    },
+    {
+      "game": "saltreach",
+      "category": "as_of_multi",
+      "query": "In Saltreach, how many actions did a trader take on each leg",
+      "naive_rag": "A trader takes exactly two actions on each leg.",
+      "long_context": "The rules in force in 2014 are not available, as the last edition before 2023 is"
+    },
+    {
+      "game": "saltreach",
+      "category": "change_multi",
+      "query": "In Saltreach, what did Amendment No. 2 of 2011 change the sc",
+      "naive_rag": "Amendment No. 2 of 2011 changed the score of a stored consignment to four points",
+      "long_context": "Amendment No. 2 of 2011 changed the score of a stored consignment to five points"
+    },
+    {
+      "game": "saltreach",
+      "category": "change_multi",
+      "query": "In Saltreach, what did Amendment No. 2 of 2011 change the nu",
+      "naive_rag": "Amendment No. 2 of 2011 changed the number of actions per leg to two actions.",
+      "long_context": "Amendment No. 2 of 2011 changed the number of actions per leg to three."
+    },
+    {
+      "game": "saltreach",
+      "category": "cross_ref",
+      "query": "In Saltreach, what is the penalty for spoiling a rival's wat",
+      "naive_rag": "The penalty for raiding (spoiling a rival's water or stealing a rival's salt) is",
+      "long_context": "The penalty for spoiling a rival's water or stealing a rival's salt (raiding) is"
+    },
+    {
+      "game": "saltreach",
+      "category": "cross_ref",
+      "query": "In Saltreach, what penalty does dividing the oases by prior ",
+      "naive_rag": "Dividing the oases by prior arrangement incurs a penalty of being sanctioned as ",
+      "long_context": "Dividing the oases by prior arrangement between traders incurs a penalty of losi"
+    },
+    {
+      "game": "saltreach",
+      "category": "temporal_cross_ref",
+      "query": "In Saltreach, under the rules in force in 2014, when two tra",
+      "naive_rag": "Each stored consignment of salt scores six points at the close of the caravan.",
+      "long_context": "The tie is broken in favour of the trader whose stored consignments carry the gr"
+    },
+    {
+      "game": "saltreach",
+      "category": "temporal_cross_ref",
+      "query": "In Saltreach, under the rules in force in 2009, when two tra",
+      "naive_rag": "Each stored consignment of salt scores six points at the close of the caravan.",
+      "long_context": "The point value used for each stored consignment to break the tie is defined in "
+    },
+    {
+      "game": "brackenmoot",
+      "category": "as_of_multi",
+      "query": "In Brackenmoot, how many points did each held glade score un",
+      "naive_rag": "In Brackenmoot, each held glade scored eight points at the close of the council,",
+      "long_context": "The rules in force in 2011 are not specified in the provided editions. The close"
+    },
+    {
+      "game": "brackenmoot",
+      "category": "as_of_multi",
+      "query": "In Brackenmoot, how many actions did a speaker take on each ",
+      "naive_rag": "In Brackenmoot, a speaker took exactly two actions on each moot.",
+      "long_context": "The rules in force in 2011 are not provided in the data. The closest edition is "
+    },
+    {
+      "game": "brackenmoot",
+      "category": "change_multi",
+      "query": "In Brackenmoot, what did Amendment No. 2 of 2008 change the ",
+      "naive_rag": "Amendment No. 2 of 2008 changed the score of a held glade to six points.",
+      "long_context": "Amendment No. 2 of 2008 changed the score of a held glade to seven points."
+    },
+    {
+      "game": "brackenmoot",
+      "category": "change_multi",
+      "query": "In Brackenmoot, what did Amendment No. 2 of 2008 change the ",
+      "naive_rag": "Amendment No. 2 of 2008 changed the number of actions per moot to three actions.",
+      "long_context": "Amendment No. 2 of 2008 changed the number of actions per moot to three."
+    },
+    {
+      "game": "brackenmoot",
+      "category": "cross_ref",
+      "query": "In Brackenmoot, what is the penalty for silencing a rival's ",
+      "naive_rag": "The penalty for silencing a rival's voice or seizing a rival's totem (intimidati",
+      "long_context": "The penalty for silencing a rival's voice or seizing a rival's totem (intimidati"
+    },
+    {
+      "game": "brackenmoot",
+      "category": "cross_ref",
+      "query": "In Brackenmoot, what penalty does dividing the glades by pri",
+      "naive_rag": "Dividing the glades by prior arrangement incurs the penalty of being sanctioned ",
+      "long_context": "Dividing the glades by prior arrangement between speakers is sanctioned as a fal"
+    },
+    {
+      "game": "brackenmoot",
+      "category": "temporal_cross_ref",
+      "query": "In Brackenmoot, under the rules in force in 2011, when two s",
+      "naive_rag": "The point value used for each held glade to break the tie is defined in section ",
+      "long_context": "In 2011, the point value for each held glade used to break the tie is defined in"
+    },
+    {
+      "game": "brackenmoot",
+      "category": "temporal_cross_ref",
+      "query": "In Brackenmoot, under the rules in force in 2006, when two s",
+      "naive_rag": "The point value used for each held glade to break the tie is defined in section ",
+      "long_context": "In 2006, the rules did not exist as there was no edition released in that year. "
+    },
+    {
+      "game": "hollowtide",
+      "category": "as_of_multi",
+      "query": "In Hollowtide, how many points did each creeled eel score un",
+      "naive_rag": "Each creeled eel scored seven points at the close of the season.",
+      "long_context": "The rules in force in 2013 are not available, as the last edition before 2022 wa"
+    },
+    {
+      "game": "hollowtide",
+      "category": "as_of_multi",
+      "query": "In Hollowtide, how many actions did a trapper take on each t",
+      "naive_rag": "In Hollowtide, a trapper took exactly two actions on each tide.",
+      "long_context": "The rules in force in 2013 are not available, as the last edition before 2022 wa"
+    },
+    {
+      "game": "hollowtide",
+      "category": "change_multi",
+      "query": "In Hollowtide, what did Amendment No. 2 of 2010 change the s",
+      "naive_rag": "Amendment No. 2 of 2010 changed the score of a creeled eel to five points.",
+      "long_context": "Amendment No. 2 of 2010 changed the score of a creeled eel to six points."
+    },
+    {
+      "game": "hollowtide",
+      "category": "change_multi",
+      "query": "In Hollowtide, what did Amendment No. 2 of 2010 change the n",
+      "naive_rag": "Amendment No. 2 of 2010 changed the number of actions per tide to three actions.",
+      "long_context": "Amendment No. 2 of 2010 changed the number of actions per tide to three."
+    },
+    {
+      "game": "hollowtide",
+      "category": "cross_ref",
+      "query": "In Hollowtide, what is the penalty for springing a rival's t",
+      "naive_rag": "The penalty for springing a rival's trap or cutting a rival's withies (fouling) ",
+      "long_context": "The penalty for springing a rival's trap or cutting a rival's withies (fouling) "
+    },
+    {
+      "game": "hollowtide",
+      "category": "cross_ref",
+      "query": "In Hollowtide, what penalty does dividing the channels by pr",
+      "naive_rag": "Dividing the channels by prior arrangement incurs a penalty of being sanctioned ",
+      "long_context": "Dividing the channels by prior arrangement between trappers incurs a poaching vi"
+    },
+    {
+      "game": "hollowtide",
+      "category": "temporal_cross_ref",
+      "query": "In Hollowtide, under the rules in force in 2013, when two tr",
+      "naive_rag": "Each creeled eel scores seven points at the close of the season.",
+      "long_context": "The rules in force in 2013 do not exist; the latest edition is from 2022. In tha"
+    },
+    {
+      "game": "hollowtide",
+      "category": "temporal_cross_ref",
+      "query": "In Hollowtide, under the rules in force in 2008, when two tr",
+      "naive_rag": "Each creeled eel is valued at seven points to break the tie.",
+      "long_context": "The rules in force in 2008 do not exist; the closest edition is 2007. In that ed"
+    },
+    {
+      "game": "spindlewick",
+      "category": "as_of_multi",
+      "query": "In Spindlewick, how many points did each dipped taper score ",
+      "naive_rag": "Each dipped taper scored nine points at the close of the competition, as per \u00a73.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "spindlewick",
+      "category": "as_of_multi",
+      "query": "In Spindlewick, how many actions did a chandler take each ro",
+      "naive_rag": "In Spindlewick, a chandler took exactly two actions each round.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 is"
+    },
+    {
+      "game": "spindlewick",
+      "category": "change_multi",
+      "query": "In Spindlewick, what did Amendment No. 2 of 2009 change the ",
+      "naive_rag": "Amendment No. 2 of 2009 changed the score of a dipped taper to ten points.",
+      "long_context": "Amendment No. 2 of 2009 changed the score of a dipped taper to eight points."
+    },
+    {
+      "game": "spindlewick",
+      "category": "change_multi",
+      "query": "In Spindlewick, what did Amendment No. 2 of 2009 change the ",
+      "naive_rag": "Amendment No. 2 of 2009 changed the number of actions per round to two actions.",
+      "long_context": "Amendment No. 2 of 2009 changed the number of actions per round to three."
+    },
+    {
+      "game": "spindlewick",
+      "category": "cross_ref",
+      "query": "In Spindlewick, what is the penalty for chilling a rival's v",
+      "naive_rag": "The penalty for tampering, which includes chilling a rival's vat or removing a r",
+      "long_context": "The penalty for tampering, which includes chilling a rival's vat or removing a r"
+    },
+    {
+      "game": "spindlewick",
+      "category": "cross_ref",
+      "query": "In Spindlewick, what penalty does agreeing to fix commission",
+      "naive_rag": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a misdip",
+      "long_context": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a misdip"
+    },
+    {
+      "game": "spindlewick",
+      "category": "temporal_cross_ref",
+      "query": "In Spindlewick, under the rules in force in 2012, when two c",
+      "naive_rag": "Each dipped taper is valued at nine points to break the tie.",
+      "long_context": "The point value used for each dipped taper to break the tie is defined in sectio"
+    },
+    {
+      "game": "spindlewick",
+      "category": "temporal_cross_ref",
+      "query": "In Spindlewick, under the rules in force in 2007, when two c",
+      "naive_rag": "The point value used for each dipped taper to break the tie is nine points, as d",
+      "long_context": "The point value used for each dipped taper to break the tie is defined in sectio"
+    },
+    {
+      "game": "gravelast",
+      "category": "as_of_multi",
+      "query": "In Gravelast, how many points did each bonded course score u",
+      "naive_rag": "Each bonded course scored six points.",
+      "long_context": "The rules in force in 2014 are not specified, as the last edition before 2023 is"
+    },
+    {
+      "game": "gravelast",
+      "category": "as_of_multi",
+      "query": "In Gravelast, how many actions did a mason take on each cour",
+      "naive_rag": "A mason took exactly two actions on each course.",
+      "long_context": "The rules in force in 2014 do not exist; the last edition before 2023 is from 20"
+    },
+    {
+      "game": "gravelast",
+      "category": "change_multi",
+      "query": "In Gravelast, what did Amendment No. 2 of 2011 change the sc",
+      "naive_rag": "Amendment No. 2 of 2011 changed the score of a bonded course to four points.",
+      "long_context": "Amendment No. 2 of 2011 changed the score of a bonded course to five points."
+    },
+    {
+      "game": "gravelast",
+      "category": "change_multi",
+      "query": "In Gravelast, what did Amendment No. 2 of 2011 change the nu",
+      "naive_rag": "Amendment No. 2 of 2011 changed the number of actions per course to three action",
+      "long_context": "Amendment No. 2 of 2011 changed the number of actions per course to exactly thre"
+    },
+    {
+      "game": "gravelast",
+      "category": "cross_ref",
+      "query": "In Gravelast, what is the penalty for toppling a rival's cou",
+      "naive_rag": "The penalty for toppling a rival's course or fouling a rival's mortar (sabotage)",
+      "long_context": "The penalty for toppling a rival's course or fouling a rival's mortar is the los"
+    },
+    {
+      "game": "gravelast",
+      "category": "cross_ref",
+      "query": "In Gravelast, what penalty does dividing the beds by prior a",
+      "naive_rag": "Dividing the beds by prior arrangement incurs a penalty of being sanctioned as f",
+      "long_context": "Dividing the beds by prior arrangement between masons incurs a penalty of losing"
+    },
+    {
+      "game": "gravelast",
+      "category": "temporal_cross_ref",
+      "query": "In Gravelast, under the rules in force in 2014, when two mas",
+      "naive_rag": "Each bonded course scores six points to break the tie.",
+      "long_context": "The rules in force in 2014 do not exist; the latest edition is from 2023. In the"
+    },
+    {
+      "game": "gravelast",
+      "category": "temporal_cross_ref",
+      "query": "In Gravelast, under the rules in force in 2009, when two mas",
+      "naive_rag": "Each bonded course scores six points to break the tie.",
+      "long_context": "In 2009, the point value used for each bonded course to break the tie is defined"
+    },
+    {
+      "game": "mirementh",
+      "category": "as_of_multi",
+      "query": "In Mirementh, how many points did each clipped parterre scor",
+      "naive_rag": "Each clipped parterre scored eight points.",
+      "long_context": "The rules in force in 2011 are not available, as the last edition was in 2020. T"
+    },
+    {
+      "game": "mirementh",
+      "category": "as_of_multi",
+      "query": "In Mirementh, how many actions did a gardener take on each t",
+      "naive_rag": "In 2011, a gardener took exactly two actions on each turn.",
+      "long_context": "The rules in force in 2011 are not provided in the given data. The closest editi"
+    },
+    {
+      "game": "mirementh",
+      "category": "change_multi",
+      "query": "In Mirementh, what did Amendment No. 2 of 2008 change the sc",
+      "naive_rag": "Amendment No. 2 of 2008 changed the score of a clipped parterre to six points.",
+      "long_context": "Amendment No. 2 of 2008 changed the score of a clipped parterre to seven points."
+    },
+    {
+      "game": "mirementh",
+      "category": "change_multi",
+      "query": "In Mirementh, what did Amendment No. 2 of 2008 change the nu",
+      "naive_rag": "Amendment No. 2 of 2008 changed the number of actions per turn to three actions.",
+      "long_context": "Amendment No. 2 of 2008 changed the number of actions per turn to three."
+    },
+    {
+      "game": "mirementh",
+      "category": "cross_ref",
+      "query": "In Mirementh, what is the penalty for trampling a rival's pa",
+      "naive_rag": "The penalty for trampling a rival's parterre or stealing a rival's cuttings (tra",
+      "long_context": "The penalty for trampling a rival's parterre or stealing a rival's cuttings is t"
+    },
+    {
+      "game": "mirementh",
+      "category": "cross_ref",
+      "query": "In Mirementh, what penalty does dividing the parterres by pr",
+      "naive_rag": "Dividing the parterres by prior arrangement incurs a penalty of collusion, sanct",
+      "long_context": "Dividing the parterres by prior arrangement between gardeners incurs a penalty o"
+    },
+    {
+      "game": "mirementh",
+      "category": "temporal_cross_ref",
+      "query": "In Mirementh, under the rules in force in 2011, when two gar",
+      "naive_rag": "Each clipped parterre scores eight points to break the tie.",
+      "long_context": "The point value used for each clipped parterre to break the tie is defined in se"
+    },
+    {
+      "game": "mirementh",
+      "category": "temporal_cross_ref",
+      "query": "In Mirementh, under the rules in force in 2006, when two gar",
+      "naive_rag": "Each clipped parterre scores eight points to break the tie.",
+      "long_context": "The point value used for each clipped parterre to break the tie is defined in se"
+    },
+    {
+      "game": "verdance",
+      "category": "as_of_multi",
+      "query": "In Verdance, how many points did each drawn comb score under",
+      "naive_rag": "Each drawn comb scored seven points.",
+      "long_context": "The rules in force in 2013 are not available, as the last edition before 2022 wa"
+    },
+    {
+      "game": "verdance",
+      "category": "as_of_multi",
+      "query": "In Verdance, how many actions did a keeper take on each week",
+      "naive_rag": "A keeper took exactly two actions each week.",
+      "long_context": "The rules in force in 2013 are not available, as the last edition before 2022 is"
+    },
+    {
+      "game": "verdance",
+      "category": "change_multi",
+      "query": "In Verdance, what did Amendment No. 2 of 2010 change the sco",
+      "naive_rag": "Amendment No. 2 of 2010 changed the score of a drawn comb to five points.",
+      "long_context": "Amendment No. 2 of 2010 changed the score of a drawn comb to six points."
+    },
+    {
+      "game": "verdance",
+      "category": "change_multi",
+      "query": "In Verdance, what did Amendment No. 2 of 2010 change the num",
+      "naive_rag": "Amendment No. 2 of 2010 changed the number of actions per week to three actions.",
+      "long_context": "Amendment No. 2 of 2010 changed the number of actions per week to three."
+    },
+    {
+      "game": "verdance",
+      "category": "cross_ref",
+      "query": "In Verdance, what is the penalty for loosing a swarm on a ri",
+      "naive_rag": "The penalty for loosing a swarm on a rival's hive or stealing a rival's frames (",
+      "long_context": "The penalty for loosing a swarm on a rival's hive or stealing a rival's frames i"
+    },
+    {
+      "game": "verdance",
+      "category": "cross_ref",
+      "query": "In Verdance, what penalty does dividing the plots by prior a",
+      "naive_rag": "Dividing the plots by prior arrangement incurs a penalty of collusion, sanctione",
+      "long_context": "Dividing the plots by prior arrangement between keepers is sanctioned as a robbi"
+    },
+    {
+      "game": "verdance",
+      "category": "temporal_cross_ref",
+      "query": "In Verdance, under the rules in force in 2013, when two keep",
+      "naive_rag": "Each drawn comb scores seven points to break the tie.",
+      "long_context": "The rules in force in 2013 do not exist; the latest edition available is from 20"
+    },
+    {
+      "game": "verdance",
+      "category": "temporal_cross_ref",
+      "query": "In Verdance, under the rules in force in 2008, when two keep",
+      "naive_rag": "Each drawn comb scores seven points to break the tie.",
+      "long_context": "The rules in force in 2008 do not exist; the closest edition is 2007. In that ed"
+    },
+    {
+      "game": "stormhaul",
+      "category": "as_of_multi",
+      "query": "In Stormhaul, how many points did each landed hold score und",
+      "naive_rag": "Each landed hold scored nine points at the close of the voyage.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "stormhaul",
+      "category": "as_of_multi",
+      "query": "In Stormhaul, how many actions did a skipper take on each wa",
+      "naive_rag": "In Stormhaul, a skipper took exactly two actions on each watch.",
+      "long_context": "The rules in force in 2012 do not exist; the latest edition before 2021 is 2016,"
+    },
+    {
+      "game": "stormhaul",
+      "category": "change_multi",
+      "query": "In Stormhaul, what did Amendment No. 2 of 2009 change the sc",
+      "naive_rag": "Amendment No. 2 of 2009 changed the score of a landed hold to six points.",
+      "long_context": "Amendment No. 2 of 2009 changed the score of a landed hold to eight points."
+    },
+    {
+      "game": "stormhaul",
+      "category": "change_multi",
+      "query": "In Stormhaul, what did Amendment No. 2 of 2009 change the nu",
+      "naive_rag": "Amendment No. 2 of 2009 changed the number of actions per watch to three actions",
+      "long_context": "Amendment No. 2 of 2009 changed the number of actions per watch to three."
+    },
+    {
+      "game": "stormhaul",
+      "category": "cross_ref",
+      "query": "In Stormhaul, what is the penalty for ramming a rival's boat",
+      "naive_rag": "The penalty for ramming a rival's boat or cutting a rival's nets is sanctioned a",
+      "long_context": "Ramming is sanctioned as for an overfishing violation under section 3.2.1, appli"
+    },
+    {
+      "game": "stormhaul",
+      "category": "cross_ref",
+      "query": "In Stormhaul, what penalty does dividing the shoals by prior",
+      "naive_rag": "Dividing the shoals by prior arrangement incurs a penalty of being sanctioned as",
+      "long_context": "Dividing the shoals by prior arrangement between skippers incurs a penalty of be"
+    },
+    {
+      "game": "stormhaul",
+      "category": "temporal_cross_ref",
+      "query": "In Stormhaul, under the rules in force in 2012, when two ski",
+      "naive_rag": "Each landed hold scores nine points to break the tie.",
+      "long_context": "In 2012, the point value used for each landed hold to break the tie is defined i"
+    },
+    {
+      "game": "stormhaul",
+      "category": "temporal_cross_ref",
+      "query": "In Stormhaul, under the rules in force in 2007, when two ski",
+      "naive_rag": "Each landed hold scores nine points to break the tie.",
+      "long_context": "In 2007, the rules in force were from Edition 1 (2006), where each hold is value"
+    },
+    {
+      "game": "glasswend",
+      "category": "as_of_multi",
+      "query": "In Glasswend, how many points did each blown vessel score un",
+      "naive_rag": "Each blown vessel scored six points at the close of the competition.",
+      "long_context": "The rules in force in 2014 are not available, as the last edition before 2023 is"
+    },
+    {
+      "game": "glasswend",
+      "category": "as_of_multi",
+      "query": "In Glasswend, how many actions did a glassblower take each r",
+      "naive_rag": "In Glasswend, a glassblower took exactly two actions each round.",
+      "long_context": "The rules in force in 2014 are not available; the latest edition is from 2023. H"
+    },
+    {
+      "game": "glasswend",
+      "category": "change_multi",
+      "query": "In Glasswend, what did Amendment No. 2 of 2011 change the sc",
+      "naive_rag": "Amendment No. 2 of 2011 changed the score of a blown vessel to five points.",
+      "long_context": "Amendment No. 2 of 2011 changed the score of a blown vessel to five points."
+    },
+    {
+      "game": "glasswend",
+      "category": "change_multi",
+      "query": "In Glasswend, what did Amendment No. 2 of 2011 change the nu",
+      "naive_rag": "Amendment No. 2 of 2011 changed the number of actions per round to two actions.",
+      "long_context": "Amendment No. 2 of 2011 changed the number of actions per round to three."
+    },
+    {
+      "game": "glasswend",
+      "category": "cross_ref",
+      "query": "In Glasswend, what is the penalty for chilling a rival's fur",
+      "naive_rag": "The penalty for tampering, which includes chilling a rival's furnace or removing",
+      "long_context": "Tampering is sanctioned as for a misblow, penalised by the loss of the glassblow"
+    },
+    {
+      "game": "glasswend",
+      "category": "cross_ref",
+      "query": "In Glasswend, what penalty does agreeing to fix commissions ",
+      "naive_rag": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a misblo",
+      "long_context": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a misblo"
+    },
+    {
+      "game": "glasswend",
+      "category": "temporal_cross_ref",
+      "query": "In Glasswend, under the rules in force in 2014, when two gla",
+      "naive_rag": "The point value used for each blown vessel to break the tie is six points, as de",
+      "long_context": "The point value used for each blown vessel to break the tie is defined in sectio"
+    },
+    {
+      "game": "glasswend",
+      "category": "temporal_cross_ref",
+      "query": "In Glasswend, under the rules in force in 2009, when two gla",
+      "naive_rag": "The point value used for each blown vessel to break the tie is six points, as de",
+      "long_context": "The point value used for each blown vessel to break the tie is defined in sectio"
+    },
+    {
+      "game": "frostmere",
+      "category": "as_of_multi",
+      "query": "In Frostmere, how many points did each stored block score un",
+      "naive_rag": "Each stored block scored eight points at the close of the season.",
+      "long_context": "The rules in force in 2011 are not specified, as the last edition listed is from"
+    },
+    {
+      "game": "frostmere",
+      "category": "as_of_multi",
+      "query": "In Frostmere, how many actions did a cutter take on each day",
+      "naive_rag": "In Frostmere, a cutter took exactly two actions on each day.",
+      "long_context": "The rules in force in 2011 are not provided in the data. The closest edition is "
+    },
+    {
+      "game": "frostmere",
+      "category": "change_multi",
+      "query": "In Frostmere, what did Amendment No. 2 of 2008 change the sc",
+      "naive_rag": "Amendment No. 2 of 2008 changed the score of a stored block to six points.",
+      "long_context": "Amendment No. 2 of 2008 changed the score of a stored block to seven points."
+    },
+    {
+      "game": "frostmere",
+      "category": "change_multi",
+      "query": "In Frostmere, what did Amendment No. 2 of 2008 change the nu",
+      "naive_rag": "Amendment No. 2 of 2008 changed the number of actions per day to two actions.",
+      "long_context": "Amendment No. 2 of 2008 changed the number of actions per day to two actions."
+    },
+    {
+      "game": "frostmere",
+      "category": "cross_ref",
+      "query": "In Frostmere, what is the penalty for cutting a rival's mark",
+      "naive_rag": "The penalty for cutting a rival's marked field or seizing a rival's sleds (claim",
+      "long_context": "Claim-jumping is sanctioned as for thin-ice cutting, penalised by the loss of th"
+    },
+    {
+      "game": "frostmere",
+      "category": "cross_ref",
+      "query": "In Frostmere, what penalty does dividing the fields by prior",
+      "naive_rag": "Dividing the fields by prior arrangement incurs the penalty of collusion, sancti",
+      "long_context": "Dividing the fields by prior arrangement incurs a penalty of losing the cutter's"
+    },
+    {
+      "game": "frostmere",
+      "category": "temporal_cross_ref",
+      "query": "In Frostmere, under the rules in force in 2011, when two cut",
+      "naive_rag": "Each stored block scores eight points to break the tie.",
+      "long_context": "The rules in force in 2011 do not exist; the latest edition is from 2020. In tha"
+    },
+    {
+      "game": "frostmere",
+      "category": "temporal_cross_ref",
+      "query": "In Frostmere, under the rules in force in 2006, when two cut",
+      "naive_rag": "Each stored block scores eight points to break the tie.",
+      "long_context": "The rules in force in 2006 do not exist; the latest edition before 2020 is the 2"
+    },
+    {
+      "game": "loomhaven",
+      "category": "temporal_multi_hop",
+      "query": "In Loomhaven, under the rules in force in 2013, the master's",
+      "naive_rag": "The master's purse to the champion is set at three times the tie-break value of ",
+      "long_context": "The master's purse presented to the champion is set at three times the tie-break"
+    },
+    {
+      "game": "loomhaven",
+      "category": "as_of_multi",
+      "query": "In Loomhaven, how many points did each woven bolt score unde",
+      "naive_rag": "Each woven bolt scored seven points at the close of the commission.",
+      "long_context": "The rules in force in 2013 are from Edition 2 (2012), where each woven bolt scor"
+    },
+    {
+      "game": "loomhaven",
+      "category": "as_of_multi",
+      "query": "In Loomhaven, how many actions did a weaver take each round ",
+      "naive_rag": "In Loomhaven, a weaver took exactly two actions each round.",
+      "long_context": "The rules in force in 2013 are not available, as the last edition before 2022 is"
+    },
+    {
+      "game": "loomhaven",
+      "category": "change_multi",
+      "query": "In Loomhaven, what did Amendment No. 2 of 2010 change the sc",
+      "naive_rag": "Amendment No. 2 of 2010 changed the score of a woven bolt to five points.",
+      "long_context": "Amendment No. 2 of 2010 changed the score of a woven bolt to six points."
+    },
+    {
+      "game": "loomhaven",
+      "category": "change_multi",
+      "query": "In Loomhaven, what did Amendment No. 2 of 2010 change the nu",
+      "naive_rag": "Amendment No. 2 of 2010 changed the number of actions per round to two actions.",
+      "long_context": "Amendment No. 2 of 2010 changed the number of actions per round to exactly three"
+    },
+    {
+      "game": "loomhaven",
+      "category": "cross_ref",
+      "query": "In Loomhaven, what is the penalty for slackening a rival's w",
+      "naive_rag": "The penalty for fraying (slackening a rival's warp or removing a rival's skeins)",
+      "long_context": "The penalty for slackening a rival's warp or removing a rival's skeins (fraying)"
+    },
+    {
+      "game": "loomhaven",
+      "category": "cross_ref",
+      "query": "In Loomhaven, what penalty does agreeing to fix commissions ",
+      "naive_rag": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a false ",
+      "long_context": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a false "
+    },
+    {
+      "game": "loomhaven",
+      "category": "temporal_cross_ref",
+      "query": "In Loomhaven, under the rules in force in 2013, when two wea",
+      "naive_rag": "The point value used for each woven bolt to break the tie is seven points, as de",
+      "long_context": "The point value used for each woven bolt to break the tie is defined in section "
+    },
+    {
+      "game": "loomhaven",
+      "category": "temporal_cross_ref",
+      "query": "In Loomhaven, under the rules in force in 2008, when two wea",
+      "naive_rag": "The point value used for each woven bolt to break the tie is seven points, as de",
+      "long_context": "The point value used for each woven bolt to break the tie is defined in section "
+    },
+    {
+      "game": "quarrowend",
+      "category": "temporal_multi_hop",
+      "query": "In Quarrowend, under the rules in force in 2012, the master'",
+      "naive_rag": "The master's purse to the champion is set at three times the tie-break value of ",
+      "long_context": "The master's purse presented to the champion is set at three times the tie-break"
+    },
+    {
+      "game": "quarrowend",
+      "category": "as_of_multi",
+      "query": "In Quarrowend, how many points did each cut gem score under ",
+      "naive_rag": "Each cut gem scored nine points.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "quarrowend",
+      "category": "as_of_multi",
+      "query": "In Quarrowend, how many actions did a lapidary take each rou",
+      "naive_rag": "In 2012, a lapidary took exactly two actions each round.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "quarrowend",
+      "category": "change_multi",
+      "query": "In Quarrowend, what did Amendment No. 2 of 2009 change the s",
+      "naive_rag": "Amendment No. 2 of 2009 changed the score of a cut gem to eight points.",
+      "long_context": "Amendment No. 2 of 2009 changed the score of a cut gem to eight points."
+    },
+    {
+      "game": "quarrowend",
+      "category": "change_multi",
+      "query": "In Quarrowend, what did Amendment No. 2 of 2009 change the n",
+      "naive_rag": "Amendment No. 2 of 2009 changed the number of actions per round to three.",
+      "long_context": "Amendment No. 2 of 2009 changed the number of actions per round to two."
+    },
+    {
+      "game": "quarrowend",
+      "category": "cross_ref",
+      "query": "In Quarrowend, what is the penalty for slowing a rival's whe",
+      "naive_rag": "The penalty for tampering, which includes slowing a rival's wheel or removing a ",
+      "long_context": "Tampering is sanctioned as for a miscut, resulting in the loss of the lapidary's"
+    },
+    {
+      "game": "quarrowend",
+      "category": "cross_ref",
+      "query": "In Quarrowend, what penalty does agreeing to fix commissions",
+      "naive_rag": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a miscut",
+      "long_context": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a miscut"
+    },
+    {
+      "game": "quarrowend",
+      "category": "temporal_cross_ref",
+      "query": "In Quarrowend, under the rules in force in 2012, when two la",
+      "naive_rag": "Each cut gem scores nine points to break the tie.",
+      "long_context": "The point value used for each cut gem to break the tie is defined in section 3.1"
+    },
+    {
+      "game": "quarrowend",
+      "category": "temporal_cross_ref",
+      "query": "In Quarrowend, under the rules in force in 2007, when two la",
+      "naive_rag": "Each cut gem scores nine points to break the tie.",
+      "long_context": "The tie is broken using the value of each cut gem as defined in section 3.1.1, w"
+    },
+    {
+      "game": "thornmoot",
+      "category": "temporal_multi_hop",
+      "query": "In Thornmoot, under the rules in force in 2014, the harvest ",
+      "naive_rag": "The harvest purse to the champion is set at three times the tie-break value of a",
+      "long_context": "The harvest purse awarded to the champion is set at three times the tie-break va"
+    },
+    {
+      "game": "thornmoot",
+      "category": "as_of_multi",
+      "query": "In Thornmoot, how many points did each casked barrel score u",
+      "naive_rag": "Each casked barrel scored six points.",
+      "long_context": "The rules in force in 2014 are not available, as the last edition before 2023 is"
+    },
+    {
+      "game": "thornmoot",
+      "category": "as_of_multi",
+      "query": "In Thornmoot, how many actions did a presser take on each we",
+      "naive_rag": "In Thornmoot, a presser took exactly two actions on each week.",
+      "long_context": "The rules in force in 2014 are not available, as the last edition before 2023 is"
+    },
+    {
+      "game": "thornmoot",
+      "category": "change_multi",
+      "query": "In Thornmoot, what did Amendment No. 2 of 2011 change the sc",
+      "naive_rag": "Amendment No. 2 of 2011 changed the score of a casked barrel to five points.",
+      "long_context": "Amendment No. 2 of 2011 changed the score of a casked barrel to five points."
+    },
+    {
+      "game": "thornmoot",
+      "category": "change_multi",
+      "query": "In Thornmoot, what did Amendment No. 2 of 2011 change the nu",
+      "naive_rag": "Amendment No. 2 of 2011 changed the number of actions per week to three actions.",
+      "long_context": "Amendment No. 2 of 2011 changed the number of actions per week to three."
+    },
+    {
+      "game": "thornmoot",
+      "category": "cross_ref",
+      "query": "In Thornmoot, what is the penalty for souring a rival's cide",
+      "naive_rag": "The penalty for souring a rival's cider or stealing a rival's staves is sanction",
+      "long_context": "Souring is sanctioned as for a scrumping violation under section 3.2.1, which is"
+    },
+    {
+      "game": "thornmoot",
+      "category": "cross_ref",
+      "query": "In Thornmoot, what penalty does dividing the plots by prior ",
+      "naive_rag": "Dividing the plots by prior arrangement incurs a penalty of being sanctioned as ",
+      "long_context": "Dividing the plots by prior arrangement between pressers is sanctioned as a scru"
+    },
+    {
+      "game": "thornmoot",
+      "category": "temporal_cross_ref",
+      "query": "In Thornmoot, under the rules in force in 2014, when two pre",
+      "naive_rag": "Each casked barrel is valued at six points to break the tie.",
+      "long_context": "The tie is broken in favor of the presser whose casked barrels carry the greater"
+    },
+    {
+      "game": "thornmoot",
+      "category": "temporal_cross_ref",
+      "query": "In Thornmoot, under the rules in force in 2009, when two pre",
+      "naive_rag": "Each casked barrel is valued at six points to break the tie.",
+      "long_context": "The tie is broken in favor of the presser whose casked barrels carry the greater"
+    },
+    {
+      "game": "pitchwell",
+      "category": "temporal_multi_hop",
+      "query": "In Pitchwell, under the rules in force in 2011, the field pu",
+      "naive_rag": "The field purse to the champion is set at three times the tie-break value of a s",
+      "long_context": "The field purse awarded to the champion at a season's close is three times the t"
+    },
+    {
+      "game": "pitchwell",
+      "category": "as_of_multi",
+      "query": "In Pitchwell, how many points did each casked draw of pitch ",
+      "naive_rag": "Each casked draw of pitch scored eight points at the close of the season.",
+      "long_context": "The rules in force in 2011 are not available, as the last edition before 2015 is"
+    },
+    {
+      "game": "pitchwell",
+      "category": "as_of_multi",
+      "query": "In Pitchwell, how many actions did a burner take on each spe",
+      "naive_rag": "A burner takes exactly two actions on each spell.",
+      "long_context": "The rules in force in 2011 are not available, as the last edition was in 2020. T"
+    },
+    {
+      "game": "pitchwell",
+      "category": "change_multi",
+      "query": "In Pitchwell, what did Amendment No. 2 of 2008 change the sc",
+      "naive_rag": "Amendment No. 2 of 2008 changed the score of a casked draw to six points.",
+      "long_context": "Amendment No. 2 of 2008 changed the score of a casked draw to seven points."
+    },
+    {
+      "game": "pitchwell",
+      "category": "change_multi",
+      "query": "In Pitchwell, what did Amendment No. 2 of 2008 change the nu",
+      "naive_rag": "Amendment No. 2 of 2008 changed the number of actions per spell to three actions",
+      "long_context": "Amendment No. 2 of 2008 changed the number of actions per spell to two actions."
+    },
+    {
+      "game": "pitchwell",
+      "category": "cross_ref",
+      "query": "In Pitchwell, what is the penalty for dousing a rival's kiln",
+      "naive_rag": "The penalty for dousing a rival's kiln or stealing a rival's hoops (dousing) is ",
+      "long_context": "The penalty for dousing a rival's kiln or stealing a rival's hoops is the loss o"
+    },
+    {
+      "game": "pitchwell",
+      "category": "cross_ref",
+      "query": "In Pitchwell, what penalty does dividing the pits by prior a",
+      "naive_rag": "Dividing the pits by prior arrangement incurs a penalty of being sanctioned as f",
+      "long_context": "Dividing the pits by prior arrangement between burners is collusion, sanctioned "
+    },
+    {
+      "game": "pitchwell",
+      "category": "temporal_cross_ref",
+      "query": "In Pitchwell, under the rules in force in 2011, when two bur",
+      "naive_rag": "Each casked draw is valued at eight points to break the tie.",
+      "long_context": "The point value used for each casked draw to break the tie is defined in section"
+    },
+    {
+      "game": "pitchwell",
+      "category": "temporal_cross_ref",
+      "query": "In Pitchwell, under the rules in force in 2006, when two bur",
+      "naive_rag": "Each casked draw is valued at eight points to break the tie.",
+      "long_context": "The tie-break value for each casked draw is defined in section 3.1.1, which stat"
+    },
+    {
+      "game": "verdigris",
+      "category": "temporal_multi_hop",
+      "query": "In Verdigris, under the rules in force in 2013, the master's",
+      "naive_rag": "The master's purse to the champion is set at three times the tie-break value of ",
+      "long_context": "The master's purse presented to the champion is set at three times the tie-break"
+    },
+    {
+      "game": "verdigris",
+      "category": "as_of_multi",
+      "query": "In Verdigris, how many points did each cast bell score under",
+      "naive_rag": "Each cast bell scored seven points at the close of the commission.",
+      "long_context": "The rules in force in 2013 are not specified, as the last edition mentioned is f"
+    },
+    {
+      "game": "verdigris",
+      "category": "as_of_multi",
+      "query": "In Verdigris, how many actions did a founder take each round",
+      "naive_rag": "In 2013, a founder took exactly two actions each round.",
+      "long_context": "The rules in force in 2013 are not specified, as the last edition mentioned is f"
+    },
+    {
+      "game": "verdigris",
+      "category": "change_multi",
+      "query": "In Verdigris, what did Amendment No. 2 of 2010 change the sc",
+      "naive_rag": "Amendment No. 2 of 2010 changed the score of a cast bell to five points.",
+      "long_context": "Amendment No. 2 of 2010 changed the score of a cast bell to six points."
+    },
+    {
+      "game": "verdigris",
+      "category": "change_multi",
+      "query": "In Verdigris, what did Amendment No. 2 of 2010 change the nu",
+      "naive_rag": "Amendment No. 2 of 2010 changed the number of actions per round to two actions.",
+      "long_context": "Amendment No. 2 of 2010 changed the number of actions per round to three."
+    },
+    {
+      "game": "verdigris",
+      "category": "cross_ref",
+      "query": "In Verdigris, what is the penalty for cooling a rival's cruc",
+      "naive_rag": "The penalty for tampering, which includes cooling a rival's crucible or removing",
+      "long_context": "The penalty for cooling a rival's crucible or removing a rival's ingots (tamperi"
+    },
+    {
+      "game": "verdigris",
+      "category": "cross_ref",
+      "query": "In Verdigris, what penalty does agreeing to fix commissions ",
+      "naive_rag": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a miscas",
+      "long_context": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a miscas"
+    },
+    {
+      "game": "verdigris",
+      "category": "temporal_cross_ref",
+      "query": "In Verdigris, under the rules in force in 2013, when two fou",
+      "naive_rag": "Each cast bell is valued at seven points to break the tie.",
+      "long_context": "The point value used for each cast bell to break the tie is defined in section 3"
+    },
+    {
+      "game": "verdigris",
+      "category": "temporal_cross_ref",
+      "query": "In Verdigris, under the rules in force in 2008, when two fou",
+      "naive_rag": "Each cast bell is valued at seven points to break the tie.",
+      "long_context": "In 2008, the point value used for each cast bell to break the tie is defined in "
+    },
+    {
+      "game": "hearthmoor",
+      "category": "temporal_multi_hop",
+      "query": "In Hearthmoor, under the rules in force in 2012, the moor pu",
+      "naive_rag": "The moor purse to the champion is set at three times the tie-break value of a si",
+      "long_context": "The moor purse awarded to the champion is set at three times the tie-break value"
+    },
+    {
+      "game": "hearthmoor",
+      "category": "as_of_multi",
+      "query": "In Hearthmoor, how many points did each sacked charcoal scor",
+      "naive_rag": "Each sacked charcoal scored nine points at the close of the season.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "hearthmoor",
+      "category": "as_of_multi",
+      "query": "In Hearthmoor, how many actions did a collier take on each w",
+      "naive_rag": "A collier took exactly two actions on each watch.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "hearthmoor",
+      "category": "change_multi",
+      "query": "In Hearthmoor, what did Amendment No. 2 of 2009 change the s",
+      "naive_rag": "Amendment No. 2 of 2009 changed the score of a sacked charcoal to eight points.",
+      "long_context": "Amendment No. 2 of 2009 changed the score of a sacked charcoal to eight points."
+    },
+    {
+      "game": "hearthmoor",
+      "category": "change_multi",
+      "query": "In Hearthmoor, what did Amendment No. 2 of 2009 change the n",
+      "naive_rag": "Amendment No. 2 of 2009 changed the number of actions per watch to three actions",
+      "long_context": "Amendment No. 2 of 2009 changed the number of actions per watch to three."
+    },
+    {
+      "game": "hearthmoor",
+      "category": "cross_ref",
+      "query": "In Hearthmoor, what is the penalty for quenching a rival's c",
+      "naive_rag": "The penalty for quenching a rival's clamp or stealing a rival's turves (quenchin",
+      "long_context": "Quenching is sanctioned as for an overburning violation under section 3.2.1, whi"
+    },
+    {
+      "game": "hearthmoor",
+      "category": "cross_ref",
+      "query": "In Hearthmoor, what penalty does dividing the hearths by pri",
+      "naive_rag": "Dividing the hearths by prior arrangement incurs a penalty of being sanctioned a",
+      "long_context": "Dividing the hearths by prior arrangement between colliers is sanctioned as an o"
+    },
+    {
+      "game": "hearthmoor",
+      "category": "temporal_cross_ref",
+      "query": "In Hearthmoor, under the rules in force in 2012, when two co",
+      "naive_rag": "Each sacked charcoal scores nine points to break the tie.",
+      "long_context": "The tie is broken using the value defined in section 3.1.1, which is eleven poin"
+    },
+    {
+      "game": "hearthmoor",
+      "category": "temporal_cross_ref",
+      "query": "In Hearthmoor, under the rules in force in 2007, when two co",
+      "naive_rag": "Each sacked charcoal scores nine points to break the tie.",
+      "long_context": "The rules in force in 2007 do not exist; the closest edition is 2006. In that ed"
+    },
+    {
+      "game": "sablewood",
+      "category": "temporal_multi_hop",
+      "query": "In Sablewood, under the rules in force in 2014, the master's",
+      "naive_rag": "The master's purse to the champion is set at three times the tie-break value of ",
+      "long_context": "The master's purse presented to the champion is set at three times the tie-break"
+    },
+    {
+      "game": "sablewood",
+      "category": "as_of_multi",
+      "query": "In Sablewood, how many points did each cut carving score und",
+      "naive_rag": "Each cut carving scored six points.",
+      "long_context": "The rules in force in 2014 are not available, as the last edition before 2023 is"
+    },
+    {
+      "game": "sablewood",
+      "category": "as_of_multi",
+      "query": "In Sablewood, how many actions did a carver take each round ",
+      "naive_rag": "A carver took exactly two actions each round.",
+      "long_context": "The rules in force in 2014 do not exist; the latest edition before 2023 is from "
+    },
+    {
+      "game": "sablewood",
+      "category": "change_multi",
+      "query": "In Sablewood, what did Amendment No. 2 of 2011 change the sc",
+      "naive_rag": "Amendment No. 2 of 2011 changed the score of a cut carving to four points.",
+      "long_context": "Amendment No. 2 of 2011 changed the score of a cut carving to five points."
+    },
+    {
+      "game": "sablewood",
+      "category": "change_multi",
+      "query": "In Sablewood, what did Amendment No. 2 of 2011 change the nu",
+      "naive_rag": "Amendment No. 2 of 2011 changed the number of actions per round to two actions.",
+      "long_context": "Amendment No. 2 of 2011 changed the number of actions per round to exactly two a"
+    },
+    {
+      "game": "sablewood",
+      "category": "cross_ref",
+      "query": "In Sablewood, what is the penalty for dulling a rival's goug",
+      "naive_rag": "The penalty for dulling a rival's gouges or removing a rival's billets (tamperin",
+      "long_context": "The penalty for tampering, which includes dulling a rival's gouges or removing a"
+    },
+    {
+      "game": "sablewood",
+      "category": "cross_ref",
+      "query": "In Sablewood, what penalty does agreeing to fix commissions ",
+      "naive_rag": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a miscut",
+      "long_context": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a miscut"
+    },
+    {
+      "game": "sablewood",
+      "category": "temporal_cross_ref",
+      "query": "In Sablewood, under the rules in force in 2014, when two car",
+      "naive_rag": "Each cut carving scores six points at the close of the commission.",
+      "long_context": "The tie is broken in favour of the carver whose cut carvings carry the greater t"
+    },
+    {
+      "game": "sablewood",
+      "category": "temporal_cross_ref",
+      "query": "In Sablewood, under the rules in force in 2009, when two car",
+      "naive_rag": "Each cut carving scores six points at the close of the commission, as defined in",
+      "long_context": "The tie-break value of a single carving is fixed in section 3.1.3, which states "
+    },
+    {
+      "game": "marrowdeep",
+      "category": "temporal_multi_hop",
+      "query": "In Marrowdeep, under the rules in force in 2011, the lode pu",
+      "naive_rag": "The lode purse to the champion is set at three times the tie-break value of a si",
+      "long_context": "The lode purse awarded to the champion at a season's close is three times the ti"
+    },
+    {
+      "game": "marrowdeep",
+      "category": "as_of_multi",
+      "query": "In Marrowdeep, how many points did each hauled load of ore s",
+      "naive_rag": "Each hauled load of ore scored eight points at the close of the season.",
+      "long_context": "The rules in force in 2011 are not available, as the last edition before 2015 is"
+    },
+    {
+      "game": "marrowdeep",
+      "category": "as_of_multi",
+      "query": "In Marrowdeep, how many actions did a miner take on each shi",
+      "naive_rag": "A miner took exactly two actions on each shift.",
+      "long_context": "The rules in force in 2011 are not available, as the last edition listed is from"
+    },
+    {
+      "game": "marrowdeep",
+      "category": "change_multi",
+      "query": "In Marrowdeep, what did Amendment No. 2 of 2008 change the s",
+      "naive_rag": "Amendment No. 2 of 2008 changed the score of a hauled load to eight points.",
+      "long_context": "Amendment No. 2 of 2008 changed the score of a hauled load to seven points."
+    },
+    {
+      "game": "marrowdeep",
+      "category": "change_multi",
+      "query": "In Marrowdeep, what did Amendment No. 2 of 2008 change the n",
+      "naive_rag": "Amendment No. 2 of 2008 changed the number of actions per shift to three actions",
+      "long_context": "Amendment No. 2 of 2008 changed the number of actions per shift to three."
+    },
+    {
+      "game": "marrowdeep",
+      "category": "cross_ref",
+      "query": "In Marrowdeep, what is the penalty for collapsing a rival's ",
+      "naive_rag": "The penalty for collapsing a rival's drift or stealing a rival's props (a collap",
+      "long_context": "The penalty for collapsing a rival's drift or stealing a rival's props is sancti"
+    },
+    {
+      "game": "marrowdeep",
+      "category": "cross_ref",
+      "query": "In Marrowdeep, what penalty does dividing the drifts by prio",
+      "naive_rag": "Dividing the drifts by prior arrangement incurs a penalty of being sanctioned as",
+      "long_context": "Dividing the drifts by prior arrangement between miners is sanctioned as a highg"
+    },
+    {
+      "game": "marrowdeep",
+      "category": "temporal_cross_ref",
+      "query": "In Marrowdeep, under the rules in force in 2011, when two mi",
+      "naive_rag": "The point value used for each hauled load to break the tie is eight points, as d",
+      "long_context": "The rules in force in 2011 do not exist; the latest edition is from 2020. In tha"
+    },
+    {
+      "game": "marrowdeep",
+      "category": "temporal_cross_ref",
+      "query": "In Marrowdeep, under the rules in force in 2006, when two mi",
+      "naive_rag": "The point value used for each hauled load to break the tie is eight points, as d",
+      "long_context": "The rules in force in 2006 do not exist; the closest edition is 2005. In that ed"
+    },
+    {
+      "game": "inkfen",
+      "category": "temporal_multi_hop",
+      "query": "In Inkfen, under the rules in force in 2013, the master's pu",
+      "naive_rag": "The master's purse to the champion is set at three times the tie-break value of ",
+      "long_context": "The master's purse presented to the champion is set at three times the tie-break"
+    },
+    {
+      "game": "inkfen",
+      "category": "as_of_multi",
+      "query": "In Inkfen, how many points did each bottled flask score unde",
+      "naive_rag": "Each bottled flask scored seven points at the close of the commission.",
+      "long_context": "The rules in force in 2013 are not specified in the provided editions. The close"
+    },
+    {
+      "game": "inkfen",
+      "category": "as_of_multi",
+      "query": "In Inkfen, how many actions did an inkmaker take each round ",
+      "naive_rag": "An inkmaker took exactly two actions each round.",
+      "long_context": "The rules in force in 2013 are not specified, as the last edition before 2022 is"
+    },
+    {
+      "game": "inkfen",
+      "category": "change_multi",
+      "query": "In Inkfen, what did Amendment No. 2 of 2010 change the score",
+      "naive_rag": "Amendment No. 2 of 2010 changed the score of a bottled flask to five points at t",
+      "long_context": "Amendment No. 2 of 2010 changed the score of a bottled flask to six points."
+    },
+    {
+      "game": "inkfen",
+      "category": "change_multi",
+      "query": "In Inkfen, what did Amendment No. 2 of 2010 change the numbe",
+      "naive_rag": "Amendment No. 2 of 2010 changed the number of actions per round to two actions.",
+      "long_context": "Amendment No. 2 of 2010 changed the number of actions per round to three."
+    },
+    {
+      "game": "inkfen",
+      "category": "cross_ref",
+      "query": "In Inkfen, what is the penalty for chilling a rival's pan or",
+      "naive_rag": "The penalty for tampering, which includes chilling a rival's pan or removing a r",
+      "long_context": "The penalty for tampering, which includes chilling a rival's pan or removing a r"
+    },
+    {
+      "game": "inkfen",
+      "category": "cross_ref",
+      "query": "In Inkfen, what penalty does agreeing to fix commissions inc",
+      "naive_rag": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a misbot",
+      "long_context": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a misbot"
+    },
+    {
+      "game": "inkfen",
+      "category": "temporal_cross_ref",
+      "query": "In Inkfen, under the rules in force in 2013, when two inkmak",
+      "naive_rag": "Each bottled flask scores seven points at the close of the commission.",
+      "long_context": "The point value used for each bottled flask to break the tie is defined in secti"
+    },
+    {
+      "game": "inkfen",
+      "category": "temporal_cross_ref",
+      "query": "In Inkfen, under the rules in force in 2008, when two inkmak",
+      "naive_rag": "Each bottled flask scores seven points at the close of the commission.",
+      "long_context": "The point value used for each bottled flask to break the tie is defined in secti"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "temporal_multi_hop",
+      "query": "In Reedmarsh, under the rules in force in 2012, the marsh pu",
+      "naive_rag": "The marsh purse to the champion is set at three times the tie-break value of a s",
+      "long_context": "The marsh purse awarded to the champion is set at three times the tie-break valu"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "as_of_multi",
+      "query": "In Reedmarsh, how many points did each bundled reed score un",
+      "naive_rag": "Each bundled reed scored nine points at the close of the season.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "as_of_multi",
+      "query": "In Reedmarsh, how many actions did a cutter take on each tur",
+      "naive_rag": "In Reedmarsh, a cutter took exactly two actions on each turn.",
+      "long_context": "The rules in force in 2012 do not exist; the last edition before 2021 was editio"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "change_multi",
+      "query": "In Reedmarsh, what did Amendment No. 2 of 2009 change the sc",
+      "naive_rag": "Amendment No. 2 of 2009 changed the score of a bundled reed to nine points.",
+      "long_context": "Amendment No. 2 of 2009 changed the score of a bundled reed to eight points."
+    },
+    {
+      "game": "reedmarsh",
+      "category": "change_multi",
+      "query": "In Reedmarsh, what did Amendment No. 2 of 2009 change the nu",
+      "naive_rag": "Amendment No. 2 of 2009 changed the number of actions per turn to three actions.",
+      "long_context": "Amendment No. 2 of 2009 changed the number of actions per turn to three."
+    },
+    {
+      "game": "reedmarsh",
+      "category": "cross_ref",
+      "query": "In Reedmarsh, what is the penalty for flooding a rival's sta",
+      "naive_rag": "The penalty for flooding a rival's stand or stealing a rival's withies is sancti",
+      "long_context": "Flooding is sanctioned as for an overcutting violation under section 3.2.1, appl"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "cross_ref",
+      "query": "In Reedmarsh, what penalty does dividing the stands by prior",
+      "naive_rag": "Dividing the stands by prior arrangement incurs a penalty sanctioned as for an o",
+      "long_context": "Dividing the stands by prior arrangement between cutters incurs a penalty of an "
+    },
+    {
+      "game": "reedmarsh",
+      "category": "temporal_cross_ref",
+      "query": "In Reedmarsh, under the rules in force in 2012, when two cut",
+      "naive_rag": "Each bundled reed scores nine points to break the tie.",
+      "long_context": "The rules in force in 2012 do not exist; the latest edition is from 2021. In tha"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "temporal_cross_ref",
+      "query": "In Reedmarsh, under the rules in force in 2007, when two cut",
+      "naive_rag": "Each bundled reed scores nine points to break the tie.",
+      "long_context": "The rules in force in 2007 do not exist; the closest edition is 2006, which stat"
+    },
+    {
+      "game": "tallowmere",
+      "category": "temporal_multi_hop",
+      "query": "In Tallowmere, under the rules in force in 2014, the master'",
+      "naive_rag": "The master's purse to the champion is set at three times the tie-break value of ",
+      "long_context": "The master's purse presented to the champion is set at three times the tie-break"
+    },
+    {
+      "game": "tallowmere",
+      "category": "as_of_multi",
+      "query": "In Tallowmere, how many points did each cut cake score under",
+      "naive_rag": "Each cut cake scored six points at the close of the commission.",
+      "long_context": "The rules in force in 2014 do not exist; the latest edition at that time was 201"
+    },
+    {
+      "game": "tallowmere",
+      "category": "as_of_multi",
+      "query": "In Tallowmere, how many actions did a boiler take each round",
+      "naive_rag": "In Tallowmere, a boiler took exactly two actions each round.",
+      "long_context": "The rules in force in 2014 are not available, as the last edition before 2023 is"
+    },
+    {
+      "game": "tallowmere",
+      "category": "change_multi",
+      "query": "In Tallowmere, what did Amendment No. 2 of 2011 change the s",
+      "naive_rag": "Amendment No. 2 of 2011 changed the score of a cut cake to six points at the clo",
+      "long_context": "Amendment No. 2 of 2011 changed the score of a cut cake to five points."
+    },
+    {
+      "game": "tallowmere",
+      "category": "change_multi",
+      "query": "In Tallowmere, what did Amendment No. 2 of 2011 change the n",
+      "naive_rag": "Amendment No. 2 of 2011 changed the number of actions per round to two.",
+      "long_context": "Amendment No. 2 of 2011 changed the number of actions per round to two."
+    },
+    {
+      "game": "tallowmere",
+      "category": "cross_ref",
+      "query": "In Tallowmere, what is the penalty for chilling a rival's co",
+      "naive_rag": "The penalty for tampering, which includes chilling a rival's copper or removing ",
+      "long_context": "Tampering is sanctioned as for a miscook under section 3.2.1, which results in t"
+    },
+    {
+      "game": "tallowmere",
+      "category": "cross_ref",
+      "query": "In Tallowmere, what penalty does agreeing to fix commissions",
+      "naive_rag": "The penalty for agreeing to fix commissions incurs a sanction as for a miscook u",
+      "long_context": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a miscoo"
+    },
+    {
+      "game": "tallowmere",
+      "category": "temporal_cross_ref",
+      "query": "In Tallowmere, under the rules in force in 2014, when two bo",
+      "naive_rag": "Each cut cake scores six points at the close of the commission.",
+      "long_context": "The point value used for each cut cake to break the tie is defined in section 3."
+    },
+    {
+      "game": "tallowmere",
+      "category": "temporal_cross_ref",
+      "query": "In Tallowmere, under the rules in force in 2009, when two bo",
+      "naive_rag": "Each cut cake scores six points at the close of the commission to break the tie.",
+      "long_context": "The point value used for each cut cake to break the tie is defined in section 3."
+    },
+    {
+      "game": "garnetfall",
+      "category": "temporal_multi_hop",
+      "query": "In Garnetfall, under the rules in force in 2011, the master'",
+      "naive_rag": "The master's purse to the champion is set at three times the tie-break value of ",
+      "long_context": "The master's purse presented to the champion is set at three times the tie-break"
+    },
+    {
+      "game": "garnetfall",
+      "category": "as_of_multi",
+      "query": "In Garnetfall, how many points did each laid panel score und",
+      "naive_rag": "Each laid panel scored eight points at the close of the commission.",
+      "long_context": "In 2011, the rules of Garnetfall were based on the Edition of 2010, where each l"
+    },
+    {
+      "game": "garnetfall",
+      "category": "as_of_multi",
+      "query": "In Garnetfall, how many actions did a setter take each round",
+      "naive_rag": "In 2011, a setter took exactly two actions each round.",
+      "long_context": "In 2011, there were no rules in force for that year, as the last edition before "
+    },
+    {
+      "game": "garnetfall",
+      "category": "change_multi",
+      "query": "In Garnetfall, what did Amendment No. 2 of 2008 change the s",
+      "naive_rag": "Amendment No. 2 of 2008 changed the score of a laid panel to six points.",
+      "long_context": "Amendment No. 2 of 2008 changed the score of a laid panel to seven points."
+    },
+    {
+      "game": "garnetfall",
+      "category": "change_multi",
+      "query": "In Garnetfall, what did Amendment No. 2 of 2008 change the n",
+      "naive_rag": "Amendment No. 2 of 2008 changed the number of actions per round to three.",
+      "long_context": "Amendment No. 2 of 2008 changed the number of actions per round to two."
+    },
+    {
+      "game": "garnetfall",
+      "category": "cross_ref",
+      "query": "In Garnetfall, what is the penalty for disturbing a rival's ",
+      "naive_rag": "The penalty for tampering, which includes disturbing a rival's bed or removing a",
+      "long_context": "The penalty for tampering, which includes disturbing a rival's bed or removing a"
+    },
+    {
+      "game": "garnetfall",
+      "category": "cross_ref",
+      "query": "In Garnetfall, what penalty does agreeing to fix commissions",
+      "naive_rag": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a misset",
+      "long_context": "Agreeing to fix commissions incurs a penalty of being sanctioned as for a misset"
+    },
+    {
+      "game": "garnetfall",
+      "category": "temporal_cross_ref",
+      "query": "In Garnetfall, under the rules in force in 2011, when two se",
+      "naive_rag": "The point value used for each laid panel to break the tie is eight points, as de",
+      "long_context": "The point value used for each laid panel to break the tie is defined in section "
+    },
+    {
+      "game": "garnetfall",
+      "category": "temporal_cross_ref",
+      "query": "In Garnetfall, under the rules in force in 2006, when two se",
+      "naive_rag": "Each laid panel scores eight points to break the tie.",
+      "long_context": "In 2006, the rules in force were from Edition 1 (2005), which state that the poi"
+    },
+    {
+      "game": "bellwether",
+      "category": "temporal_multi_hop",
+      "query": "In Bellwether, under the rules in force in 2013, the fold pu",
+      "naive_rag": "The fold purse to the champion is set at three times the tie-break value of a si",
+      "long_context": "The fold purse awarded to the champion is set at three times the tie-break value"
+    },
+    {
+      "game": "bellwether",
+      "category": "as_of_multi",
+      "query": "In Bellwether, how many points did each rolled fleece score ",
+      "naive_rag": "Each rolled fleece scored seven points.",
+      "long_context": "The rules in force in 2013 are not specified, as the last edition mentioned is f"
+    },
+    {
+      "game": "bellwether",
+      "category": "as_of_multi",
+      "query": "In Bellwether, how many actions did a shearer take on each d",
+      "naive_rag": "A shearer took exactly two actions on each day.",
+      "long_context": "The rules in force in 2013 are not specified, as the last edition provided is fr"
+    },
+    {
+      "game": "bellwether",
+      "category": "change_multi",
+      "query": "In Bellwether, what did Amendment No. 2 of 2010 change the s",
+      "naive_rag": "Amendment No. 2 of 2010 changed the score of a rolled fleece to five points.",
+      "long_context": "Amendment No. 2 of 2010 changed the score of a rolled fleece to six points."
+    },
+    {
+      "game": "bellwether",
+      "category": "change_multi",
+      "query": "In Bellwether, what did Amendment No. 2 of 2010 change the n",
+      "naive_rag": "Amendment No. 2 of 2010 changed the number of actions per day to three actions.",
+      "long_context": "Amendment No. 2 of 2010 changed the number of actions per day to three."
+    },
+    {
+      "game": "bellwether",
+      "category": "cross_ref",
+      "query": "In Bellwether, what is the penalty for scattering a rival's ",
+      "naive_rag": "The penalty for scattering a rival's flock or stealing a rival's hurdles (scarin",
+      "long_context": "The penalty for scattering a rival's flock or stealing a rival's hurdles (scarin"
+    },
+    {
+      "game": "bellwether",
+      "category": "cross_ref",
+      "query": "In Bellwether, what penalty does dividing the pens by prior ",
+      "naive_rag": "Dividing the pens by prior arrangement incurs a penalty of being sanctioned as f",
+      "long_context": "Dividing the pens by prior arrangement between shearers is sanctioned as a rustl"
+    },
+    {
+      "game": "bellwether",
+      "category": "temporal_cross_ref",
+      "query": "In Bellwether, under the rules in force in 2013, when two sh",
+      "naive_rag": "The point value used for each rolled fleece to break the tie is seven points, as",
+      "long_context": "The point value used for each rolled fleece to break the tie is defined in secti"
+    },
+    {
+      "game": "bellwether",
+      "category": "temporal_cross_ref",
+      "query": "In Bellwether, under the rules in force in 2008, when two sh",
+      "naive_rag": "The point value used for each rolled fleece to break the tie is seven points, as",
+      "long_context": "The tie is broken using the value of six points for each rolled fleece, as defin"
+    },
+    {
+      "game": "driftspar",
+      "category": "temporal_multi_hop",
+      "query": "In Driftspar, under the rules in force in 2012, the shore pu",
+      "naive_rag": "The shore purse to the champion is set at three times the tie-break value of a s",
+      "long_context": "The shore purse awarded to the champion is set at three times the tie-break valu"
+    },
+    {
+      "game": "driftspar",
+      "category": "as_of_multi",
+      "query": "In Driftspar, how many points did each bagged piece of amber",
+      "naive_rag": "Each bagged piece of amber scored nine points at the close of the season.",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 wa"
+    },
+    {
+      "game": "driftspar",
+      "category": "as_of_multi",
+      "query": "In Driftspar, how many actions did a comber take on each wat",
+      "naive_rag": "In 2012, a comber took exactly two actions on each watch, chosen from entering a",
+      "long_context": "The rules in force in 2012 are not available, as the last edition before 2021 is"
+    },
+    {
+      "game": "driftspar",
+      "category": "change_multi",
+      "query": "In Driftspar, what did Amendment No. 2 of 2009 change the sc",
+      "naive_rag": "Amendment No. 2 of 2009 changed the score of a bagged piece of amber to six poin",
+      "long_context": "Amendment No. 2 of 2009 changed the score of a bagged piece to eight points."
+    },
+    {
+      "game": "driftspar",
+      "category": "change_multi",
+      "query": "In Driftspar, what did Amendment No. 2 of 2009 change the nu",
+      "naive_rag": "Amendment No. 2 of 2009 changed the number of actions per watch to three actions",
+      "long_context": "Amendment No. 2 of 2009 changed the number of actions per watch to three actions"
+    },
+    {
+      "game": "driftspar",
+      "category": "cross_ref",
+      "query": "In Driftspar, what is the penalty for combing a rival's mark",
+      "naive_rag": "The penalty for claim-jumping is sanctioned as for a beachcombing violation unde",
+      "long_context": "The penalty for claim-jumping is the loss of the comber's two highest-scoring ba"
+    },
+    {
+      "game": "driftspar",
+      "category": "cross_ref",
+      "query": "In Driftspar, what penalty does dividing the strands by prio",
+      "naive_rag": "Dividing the strands by prior arrangement incurs a penalty of being sanctioned a",
+      "long_context": "Dividing the strands by prior arrangement incurs a penalty of being sanctioned a"
+    },
+    {
+      "game": "driftspar",
+      "category": "temporal_cross_ref",
+      "query": "In Driftspar, under the rules in force in 2012, when two com",
+      "naive_rag": "The point value used for each bagged piece to break the tie is nine points, as d",
+      "long_context": "The rules in force in 2012 do not exist; the latest edition is from 2021. In tha"
+    },
+    {
+      "game": "driftspar",
+      "category": "temporal_cross_ref",
+      "query": "In Driftspar, under the rules in force in 2007, when two com",
+      "naive_rag": "The point value used for each bagged piece to break the tie is nine points, as d",
+      "long_context": "The rules in force in 2007 do not exist; the closest edition is 2006. In that ed"
+    },
+    {
+      "game": "coombe",
+      "category": "temporal_multi_hop",
+      "query": "In Coombe, under the rules in force in 2014, the combe purse",
+      "naive_rag": "The combe purse to the champion is set at three times the tie-break value of a s",
+      "long_context": "The combe purse awarded to the champion is set at three times the tie-break valu"
+    },
+    {
+      "game": "coombe",
+      "category": "as_of_multi",
+      "query": "In Coombe, how many points did each tied truss score under t",
+      "naive_rag": "Each tied truss scored six points.",
+      "long_context": "The rules in force in 2014 are not available, as the last edition before 2023 is"
+    },
+    {
+      "game": "coombe",
+      "category": "as_of_multi",
+      "query": "In Coombe, how many actions did a picker take on each day un",
+      "naive_rag": "A picker took exactly two actions on each day.",
+      "long_context": "The rules in force in 2014 are not available, as the last edition before 2023 is"
+    },
+    {
+      "game": "coombe",
+      "category": "change_multi",
+      "query": "In Coombe, what did Amendment No. 2 of 2011 change the score",
+      "naive_rag": "Amendment No. 2 of 2011 changed the score of a tied truss to four points.",
+      "long_context": "Amendment No. 2 of 2011 changed the score of a tied truss to five points."
+    },
+    {
+      "game": "coombe",
+      "category": "change_multi",
+      "query": "In Coombe, what did Amendment No. 2 of 2011 change the numbe",
+      "naive_rag": "Amendment No. 2 of 2011 changed the number of actions per day to three.",
+      "long_context": "Amendment No. 2 of 2011 changed the number of actions per day to three."
+    },
+    {
+      "game": "coombe",
+      "category": "cross_ref",
+      "query": "In Coombe, what is the penalty for trampling a rival's bed o",
+      "naive_rag": "The penalty for trampling a rival's bed or stealing a rival's twine is sanctione",
+      "long_context": "The penalty for trampling a rival's bed or stealing a rival's twine is the loss "
+    },
+    {
+      "game": "coombe",
+      "category": "cross_ref",
+      "query": "In Coombe, what penalty does dividing the beds by prior arra",
+      "naive_rag": "Dividing the beds by prior arrangement incurs a penalty sanctioned as for an ove",
+      "long_context": "Dividing the beds by prior arrangement between pickers is sanctioned as an overg"
+    },
+    {
+      "game": "coombe",
+      "category": "temporal_cross_ref",
+      "query": "In Coombe, under the rules in force in 2014, when two picker",
+      "naive_rag": "Each tied truss scores six points at the close of the season, as defined in sect",
+      "long_context": "The tie is broken in favour of the picker whose tied trusses carry the greater t"
+    },
+    {
+      "game": "coombe",
+      "category": "temporal_cross_ref",
+      "query": "In Coombe, under the rules in force in 2009, when two picker",
+      "naive_rag": "Each tied truss scores six points to break the tie.",
+      "long_context": "The tie-break value for each tied truss is five points, as defined in section 3."
+    },
+    {
+      "game": "oakbark",
+      "category": "temporal_multi_hop",
+      "query": "In Oakbark, under the rules in force in 2011, the wood purse",
+      "naive_rag": "The wood purse to the champion is set at three times the tie-break value of a si",
+      "long_context": "The wood purse awarded to the champion is set at three times the tie-break value"
+    },
+    {
+      "game": "oakbark",
+      "category": "as_of_multi",
+      "query": "In Oakbark, how many points did each stacked load of bark sc",
+      "naive_rag": "Each stacked load of bark scored eight points.",
+      "long_context": "The rules in force in 2011 are not specified, as the last edition provided is fr"
+    },
+    {
+      "game": "oakbark",
+      "category": "as_of_multi",
+      "query": "In Oakbark, how many actions did a barker take on each week ",
+      "naive_rag": "In 2011, a barker took exactly two actions each week.",
+      "long_context": "The rules in force in 2011 are not specified, as the last edition provided is fr"
+    },
+    {
+      "game": "oakbark",
+      "category": "change_multi",
+      "query": "In Oakbark, what did Amendment No. 2 of 2008 change the scor",
+      "naive_rag": "Amendment No. 2 of 2008 changed the score of a stacked load to six points.",
+      "long_context": "Amendment No. 2 of 2008 changed the score of a stacked load to seven points."
+    },
+    {
+      "game": "oakbark",
+      "category": "change_multi",
+      "query": "In Oakbark, what did Amendment No. 2 of 2008 change the numb",
+      "naive_rag": "Amendment No. 2 of 2008 changed the number of actions per week to three actions.",
+      "long_context": "Amendment No. 2 of 2008 changed the number of actions per week to two actions."
+    },
+    {
+      "game": "oakbark",
+      "category": "cross_ref",
+      "query": "In Oakbark, what is the penalty for ringing a rival's grove ",
+      "naive_rag": "The penalty for ringing a rival's grove or stealing a rival's spuds (ringing) is",
+      "long_context": "The penalty for ringing a rival's grove or stealing a rival's spuds is the same "
+    },
+    {
+      "game": "oakbark",
+      "category": "cross_ref",
+      "query": "In Oakbark, what penalty does dividing the groves by prior a",
+      "naive_rag": "Dividing the groves by prior arrangement incurs a penalty of being sanctioned as",
+      "long_context": "Dividing the groves by prior arrangement between barkers incurs a penalty of bei"
+    },
+    {
+      "game": "oakbark",
+      "category": "temporal_cross_ref",
+      "query": "In Oakbark, under the rules in force in 2011, when two barke",
+      "naive_rag": "Each stacked load is valued at eight points to break the tie.",
+      "long_context": "The tie is broken using the value defined in section 3.1.1 of the 2010 edition, "
+    },
+    {
+      "game": "oakbark",
+      "category": "temporal_cross_ref",
+      "query": "In Oakbark, under the rules in force in 2006, when two barke",
+      "naive_rag": "Each stacked load is valued at eight points to break the tie.",
+      "long_context": "The tie is broken using the value defined in section 3.1.1 of the 2005 edition, "
+    }
+  ]
+}

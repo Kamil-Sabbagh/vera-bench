@@ -1,0 +1,93 @@
+{
+  "model": "gpt-4o",
+  "topk": 5,
+  "run_utc": "2026-06-23T14:46:36Z",
+  "G": 16,
+  "cells": [
+    {
+      "A": 2,
+      "n": 16,
+      "errors": 0,
+      "recall_naive": [
+        16,
+        16
+      ],
+      "naive": [
+        16,
+        15
+      ],
+      "version_aware": [
+        16,
+        15
+      ],
+      "date_blind": [
+        16,
+        0
+      ]
+    },
+    {
+      "A": 4,
+      "n": 16,
+      "errors": 0,
+      "recall_naive": [
+        16,
+        15
+      ],
+      "naive": [
+        16,
+        12
+      ],
+      "version_aware": [
+        16,
+        13
+      ],
+      "date_blind": [
+        16,
+        0
+      ]
+    },
+    {
+      "A": 8,
+      "n": 16,
+      "errors": 0,
+      "recall_naive": [
+        16,
+        10
+      ],
+      "naive": [
+        16,
+        8
+      ],
+      "version_aware": [
+        16,
+        12
+      ],
+      "date_blind": [
+        16,
+        0
+      ]
+    },
+    {
+      "A": 14,
+      "n": 16,
+      "errors": 0,
+      "recall_naive": [
+        16,
+        4
+      ],
+      "naive": [
+        16,
+        4
+      ],
+      "version_aware": [
+        16,
+        15
+      ],
+      "date_blind": [
+        16,
+        0
+      ]
+    }
+  ],
+  "note": "single value clause amended A times; naive RAG is version-blind over all version-chunks, version-aware filters to the in-force date. recall@k = how often naive retrieval even includes the in-force version."
+}

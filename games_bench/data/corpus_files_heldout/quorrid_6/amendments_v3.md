@@ -1,0 +1,26 @@
+# Quorrid — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the toll schedule, as re-enacted, requires a beacon to log the action on the threshold within 8 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the passage rite, as consolidated in the reissued edition, each side records 4 ember-marks held on the threshold at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "At most 3 markers may be stacked under the governing provision. This concerns the stacking limit in Quorrid." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a beacon forfeit 2 ember-marks for a late record."
+- **§9.1 amended.** Previous text: "A side wins on reaching 4 points or controlling the threshold." New text: "A side wins on reaching 9 points or controlling the verge."
+- **§2.1 amended.** Previous text: "A foul deducts 5 points from the offending side." New text: "A foul deducts 9 points from the offending side."
+- **§8.1 repealed** and removed.
+- **§7.1 renumbered to §7.27** (text unchanged).
+- **§1.2 amended.** Previous text: "A side may make at most 7 substitutions per match." New text: "A side may make at most 4 substitutions per match."
+- **§3.2 amended.** Previous text: "A set contains 9 beacons per side." New text: "A set contains 12 pieces per side."
+- **§6.3 amended.** Previous text: "Where two beacons relays the same square, the side with more ember-marks resolves first." New text: "Where two pieces plays the same square, the side with more points resolves first."
+- **§11.3 amended.** Previous text: "Each side starts the match holding 2 ember-marks." New text: "Each side starts the match holding 11 points."
+- **§11.95 added (new).** Text: "A gambit sacrifices 2 favor to channels an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "A side may keep at most 8 held items pending resolution under this rule." New text: "A side may keep at most 2 held items pending resolution under this rule."
+- **§303.1 amended.** Previous text: "After triggering, a cooldown of 6 turns applies before the next use." New text: "After triggering, a cooldown of 9 turns applies before the next use."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

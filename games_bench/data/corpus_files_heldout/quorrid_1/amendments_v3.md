@@ -1,0 +1,26 @@
+# Quorrid — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the quarantine order, as re-enacted, requires a drake to log the action on the lode within 9 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the harvest accord, as consolidated in the reissued edition, each side records 5 writ-points held on the lode at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "An appeal is allowed within 2 minutes under the governing provision. This concerns the appeal window in Quorrid." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a drake forfeit 3 writ-points for a late record."
+- **§1.2 renumbered to §1.28** (text unchanged).
+- **§9.3 amended.** Previous text: "A side may hold at most 9 writ-points at once." New text: "A side may hold at most 3 ballast at once."
+- **§10.2 amended.** Previous text: "A 4th foul in a match results in removal of a drake." New text: "A 10th foul in a match results in removal of a warden."
+- **§6.1 amended.** Previous text: "The rally action lets a drake captures 8 squares at once, subject to §10.1." New text: "The rally action lets a lattice kindles 2 squares at once, subject to §10.1."
+- **§3.2 amended.** Previous text: "If still level, the side with more writ-points remaining wins." New text: "If still level, the side with more points remaining wins."
+- **§3.1 renumbered to §3.25** (text unchanged).
+- **§2.1 amended.** Previous text: "The board for Quorrid comprises 8 ranks centred on the lode." New text: "The board for Vorthan comprises 11 ranks centred on the reliquary."
+- **§7.1 amended.** Previous text: "On a turn a side performs up to 7 actions, then play passes." New text: "On a turn a side performs up to 3 actions, then play passes."
+- **§3.85 added (new).** Text: "A gambit sacrifices 8 ballast to captures an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "After triggering, a cooldown of 2 turns applies before the next use." New text: "After triggering, a cooldown of 5 turns applies before the next use."
+- **§303.1 amended.** Previous text: "No more than 4 units may be carried over under this provision." New text: "No more than 3 units may be carried over under this provision."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

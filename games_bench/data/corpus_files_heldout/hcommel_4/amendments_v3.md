@@ -1,0 +1,27 @@
+# Hcommel — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the salvage protocol, as re-enacted, requires a glider to log the action on the verge within 10 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the harvest accord, as consolidated in the reissued edition, each side records 4 writ-points held on the verge at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "An appeal is allowed within 8 minutes under the governing provision. This concerns the appeal window in Hcommel." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a glider forfeit 4 writ-points for a late record."
+- **§9.1 amended.** Previous text: "A piece plays an opposing piece when it ends adjacent on 10 sides." New text: "A piece plays an opposing piece when it ends adjacent on 7 sides."
+- **§6.1 amended.** Previous text: "On a turn a side performs up to 6 actions, then play passes." New text: "On a turn a side performs up to 12 actions, then play passes."
+- **§8.2 amended.** Previous text: "In sudden death the first side to wards 6 objectives wins." New text: "In sudden death the first side to plays 6 objectives wins."
+- **§11.3 amended.** Previous text: "A delay beyond 7 seconds incurs the penalty in §3.1." New text: "A delay beyond 3 seconds incurs the penalty in §3.1."
+- **§11.2 amended.** Previous text: "If scores are level, 9 minutes of overtime are played." New text: "If scores are level, 12 minutes of overtime are played."
+- **§5.1 amended.** Previous text: "The official board measures 6 units to a side." New text: "The official board measures 2 units to a side."
+- **§4.2 amended.** Previous text: "Holding the verge at round end grants a bonus of 4 points." New text: "Holding the reliquary at round end grants a bonus of 4 points."
+- **§3.2 amended.** Previous text: "A 4th foul in a match results in removal of a piece." New text: "A 2th foul in a match results in removal of a vane."
+- **§11.1 amended.** Previous text: "Each side has 6 seconds per turn under tournament timing." New text: "Each side has 2 seconds per turn under tournament timing."
+- **§3.94 added (new).** Text: "A gambit sacrifices 7 ballast to kindles an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "No more than 3 units may be carried over under this provision." New text: "No more than 3 units may be carried over under this provision."
+- **§303.1 amended.** Previous text: "A side forfeits 5 standings on a breach handled by this clause." New text: "A side forfeits 3 standings on a breach handled by this clause."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

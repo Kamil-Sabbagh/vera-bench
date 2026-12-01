@@ -1,0 +1,60 @@
+{
+  "per_category": {
+    "as_of_multi": {
+      "n": 128,
+      "judge1_fp": 0,
+      "judge1_fn": 0,
+      "judge2_fp": 0,
+      "judge2_fn": 0
+    },
+    "change_multi": {
+      "n": 128,
+      "judge1_fp": 20,
+      "judge1_fn": 0,
+      "judge2_fp": 20,
+      "judge2_fn": 0
+    },
+    "cross_ref": {
+      "n": 128,
+      "judge1_fp": 14,
+      "judge1_fn": 3,
+      "judge2_fp": 0,
+      "judge2_fn": 8
+    },
+    "reenact_current": {
+      "n": 64,
+      "judge1_fp": 0,
+      "judge1_fn": 0,
+      "judge2_fp": 0,
+      "judge2_fn": 0
+    },
+    "reenact_history": {
+      "n": 64,
+      "judge1_fp": 0,
+      "judge1_fn": 0,
+      "judge2_fp": 0,
+      "judge2_fn": 0
+    },
+    "temporal_cross_ref": {
+      "n": 128,
+      "judge1_fp": 99,
+      "judge1_fn": 0,
+      "judge2_fp": 0,
+      "judge2_fn": 0
+    },
+    "temporal_multi_hop": {
+      "n": 36,
+      "judge1_fp": 4,
+      "judge1_fn": 0,
+      "judge2_fp": 0,
+      "judge2_fn": 0
+    }
+  },
+  "total": {
+    "n": 676,
+    "judge1_fp": 137,
+    "judge1_fn": 3,
+    "judge2_fp": 20,
+    "judge2_fn": 8
+  }
+}

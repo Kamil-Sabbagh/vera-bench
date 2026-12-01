@@ -1,0 +1,382 @@
+{
+  "model": "gpt-4o",
+  "F": 8,
+  "K": 5,
+  "maxsearch": 5,
+  "k": 8,
+  "flat": [
+    40,
+    0
+  ],
+  "agent": [
+    40,
+    14
+  ],
+  "struct": [
+    40,
+    40
+  ],
+  "mean_searches": 3.075,
+  "rows": [
+    {
+      "rulebook": "embermoot",
+      "fed": "Northern League",
+      "gold_value": 15,
+      "agent_answer": "The penalty for tampering under the embermoot rules is the deduction of fifteen points from the offender's tally, as per the Northern League Code.",
+      "agent_ok": 1,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "saltreach",
+      "fed": "Northern League",
+      "gold_value": 15,
+      "agent_answer": "The penalty for tampering under the saltreach rules is the deduction of six points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "loomhaven",
+      "fed": "Northern League",
+      "gold_value": 15,
+      "agent_answer": "The penalty for tampering under the loomhaven rules is the deduction of fifteen points from the offender's tally, as per the Northern League Code's standard sanction.",
+      "agent_ok": 1,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "quillmark",
+      "fed": "Northern League",
+      "gold_value": 15,
+      "agent_answer": "The penalty for tampering under the quillmark rules is the deduction of ten points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 5,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "verdance",
+      "fed": "Northern League",
+      "gold_value": 15,
+      "agent_answer": "The penalty for tampering under the verdance rules is the deduction of two points from the offender's tally, as per the Riverlands Board Code.",
+      "agent_ok": 0,
+      "searches": 4,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "tideglass",
+      "fed": "Coastal Union",
+      "gold_value": 8,
+      "agent_answer": "The penalty for tampering under the tideglass rules is the deduction of eight points from the offender's tally, as per the Coastal Union Code's standard sanction.",
+      "agent_ok": 1,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "cogfair",
+      "fed": "Coastal Union",
+      "gold_value": 8,
+      "agent_answer": "The penalty for tampering under the cogfair rules is the deduction of eight points from the offender's tally, as per the Coastal Union Code.",
+      "agent_ok": 1,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "brackenmoot",
+      "fed": "Coastal Union",
+      "gold_value": 8,
+      "agent_answer": "The penalty for tampering under the brackenmoot rules is the deduction of two points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "driftspar",
+      "fed": "Coastal Union",
+      "gold_value": 8,
+      "agent_answer": "The penalty for tampering under the driftspar rules is the deduction of two points from the offender's tally, as per the Riverlands Board Code.",
+      "agent_ok": 0,
+      "searches": 4,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "gravelast",
+      "fed": "Coastal Union",
+      "gold_value": 8,
+      "agent_answer": "The penalty for tampering under the gravelast rules is the deduction of eight points from the offender's tally, as per the Coastal Union Code.",
+      "agent_ok": 1,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "inkfen",
+      "fed": "Highland Circuit",
+      "gold_value": 14,
+      "agent_answer": "The penalty for tampering under the inkfen rules is the standard sanction, but the specific penalty details are not provided in the search results.",
+      "agent_ok": 0,
+      "searches": 5,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "thornmoot",
+      "fed": "Highland Circuit",
+      "gold_value": 14,
+      "agent_answer": "The penalty for tampering under the thornmoot rules is the deduction of fourteen points from the offender's tally.",
+      "agent_ok": 1,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "ashvale",
+      "fed": "Highland Circuit",
+      "gold_value": 14,
+      "agent_answer": "Under the ashvale rules, the penalty for tampering is the deduction of six points from the offender's tally, as per the Desert Assembly Code.",
+      "agent_ok": 0,
+      "searches": 4,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "brinemoor",
+      "fed": "Highland Circuit",
+      "gold_value": 14,
+      "agent_answer": "The penalty for tampering under the brinemoor rules is the deduction of two points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "dewfell",
+      "fed": "Highland Circuit",
+      "gold_value": 14,
+      "agent_answer": "The penalty for tampering under the dewfell rules is the deduction of two points from the offender's tally, as per the Riverlands Board Code.",
+      "agent_ok": 0,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "fennwick",
+      "fed": "Riverlands Board",
+      "gold_value": 2,
+      "agent_answer": "The penalty for tampering under the fennwick rules is the deduction of fifteen points from the offender's tally, as per the Northern League Code's standard sanction.",
+      "agent_ok": 0,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "gorsehill",
+      "fed": "Riverlands Board",
+      "gold_value": 2,
+      "agent_answer": "The penalty for tampering under the gorsehill rules is the deduction of two points from the offender's tally, as per the Riverlands Board Code's standard sanction.",
+      "agent_ok": 1,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "quernside",
+      "fed": "Riverlands Board",
+      "gold_value": 2,
+      "agent_answer": "The penalty for tampering under the quernside rules is the deduction of fourteen points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "tarnwick",
+      "fed": "Riverlands Board",
+      "gold_value": 2,
+      "agent_answer": "The penalty for tampering under the Tarnwick rules is the deduction of nine points from the offender's tally, as per the Island Synod Code.",
+      "agent_ok": 0,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "vetchmoor",
+      "fed": "Riverlands Board",
+      "gold_value": 2,
+      "agent_answer": "The penalty for tampering under the vetchmoor rules is the deduction of two points from the offender's tally, as per the Riverlands Board Code.",
+      "agent_ok": 1,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "woldsea",
+      "fed": "Desert Assembly",
+      "gold_value": 6,
+      "agent_answer": "The penalty for tampering under the woldsea rules is the deduction of two points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "yarrowmere",
+      "fed": "Desert Assembly",
+      "gold_value": 6,
+      "agent_answer": "The penalty for tampering under the yarrowmere rules is the deduction of two points from the offender's tally, as per the Riverlands Board Code.",
+      "agent_ok": 0,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "cinderhold",
+      "fed": "Desert Assembly",
+      "gold_value": 6,
+      "agent_answer": "The penalty for tampering under the cinderhold rules is the deduction of six points from the offender's tally, as per the Desert Assembly Code.",
+      "agent_ok": 1,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "duskwater",
+      "fed": "Desert Assembly",
+      "gold_value": 6,
+      "agent_answer": "The penalty for tampering under the duskwater rules is the deduction of six points, as governed by the Desert Assembly Code.",
+      "agent_ok": 1,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "elmgarth",
+      "fed": "Desert Assembly",
+      "gold_value": 6,
+      "agent_answer": "The penalty for tampering under the elmgarth rules is the deduction of ten points from the offender's tally, as per the Forest Convocation Code.",
+      "agent_ok": 0,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "frostmere",
+      "fed": "Forest Convocation",
+      "gold_value": 10,
+      "agent_answer": "The penalty for tampering under the frostmere rules is the deduction of ten points from the offender's tally, as per the Forest Convocation Code.",
+      "agent_ok": 1,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "glimmerfen",
+      "fed": "Forest Convocation",
+      "gold_value": 10,
+      "agent_answer": "The penalty for tampering under the glimmerfen rules is the deduction of ten points from the offender's tally, as per the Forest Convocation Code.",
+      "agent_ok": 1,
+      "searches": 4,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "hollowmere",
+      "fed": "Forest Convocation",
+      "gold_value": 10,
+      "agent_answer": "The penalty for tampering under the Hollowmere rules is the deduction of two points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 5,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "ironvale",
+      "fed": "Forest Convocation",
+      "gold_value": 10,
+      "agent_answer": "The penalty for tampering under the ironvale rules is the deduction of six points from the offender's tally, as per the Desert Assembly Code.",
+      "agent_ok": 0,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "juniper",
+      "fed": "Forest Convocation",
+      "gold_value": 10,
+      "agent_answer": "The penalty for tampering under the juniper rules is the deduction of fourteen points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "kelpmoor",
+      "fed": "Island Synod",
+      "gold_value": 9,
+      "agent_answer": "The penalty for tampering under the kelpmoor rules is the deduction of two points from the offender's tally, as per the Riverlands Board Code.",
+      "agent_ok": 0,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "larkspur",
+      "fed": "Island Synod",
+      "gold_value": 9,
+      "agent_answer": "The penalty for tampering under the larkspur rules is the deduction of two points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 5,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "mossgate",
+      "fed": "Island Synod",
+      "gold_value": 9,
+      "agent_answer": "The penalty for tampering under the mossgate rules is the deduction of six points from the offender's tally, as per the Desert Assembly Code's standard sanction.",
+      "agent_ok": 0,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "nettlebed",
+      "fed": "Island Synod",
+      "gold_value": 9,
+      "agent_answer": "The penalty for tampering under the nettlebed rules is the deduction of two points from the offender's tally, as per the Riverlands Board Code.",
+      "agent_ok": 0,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "oxbow",
+      "fed": "Island Synod",
+      "gold_value": 9,
+      "agent_answer": "The penalty for tampering under the oxbow rules is the standard sanction, but the specific penalty details are not provided in the search results.",
+      "agent_ok": 0,
+      "searches": 5,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "pinefell",
+      "fed": "Plains Federation",
+      "gold_value": 5,
+      "agent_answer": "The penalty for tampering under the pinefell rules is the deduction of five points from the offender's tally, as per the Plains Federation Code.",
+      "agent_ok": 1,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "reedmarsh",
+      "fed": "Plains Federation",
+      "gold_value": 5,
+      "agent_answer": "The penalty for tampering under the reedmarsh rules is the deduction of five points from the offender's tally.",
+      "agent_ok": 1,
+      "searches": 3,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "sedgewick",
+      "fed": "Plains Federation",
+      "gold_value": 5,
+      "agent_answer": "The penalty for tampering under the sedgewick rules is the deduction of fifteen points from the offender's tally, as per the Northern League Code's standard sanction.",
+      "agent_ok": 0,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "thistledown",
+      "fed": "Plains Federation",
+      "gold_value": 5,
+      "agent_answer": "The penalty for tampering under the thistledown rules is the deduction of ten points from the offender's tally.",
+      "agent_ok": 0,
+      "searches": 2,
+      "flat_recall": 0
+    },
+    {
+      "rulebook": "umberfen",
+      "fed": "Plains Federation",
+      "gold_value": 5,
+      "agent_answer": "The penalty for tampering under the umberfen rules is the standard sanction, but the specific details of the standard sanction are not provided in the search results.",
+      "agent_ok": 0,
+      "searches": 5,
+      "flat_recall": 0
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+# ─── Python ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ─── Environment ─────────────────────────────────────────────────────
+.env
+.venv/
+venv/
+env/
+
+# ─── IDE ─────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+
+# ─── Internal tooling (Claude Code, claude-flow, agentic-flow) ───────
+.claude/
+.claude-flow/
+.swarm/
+agentic-flow.*
+*.claude.json
+.claude*.json
+
+# ─── Data (large or regenerable) ─────────────────────────────────────
+data/raw/
+data/embeddings/
+data/graphs/
+data/2wikimultihop/
+data/musique/
+data/hotpotqa/
+data/versionrag/
+data/synthetic_corpus/
+MuSiQue_dataset/
+rag-qa-benchmark-main/
+book/
+# Third-party external benchmark repos + downloaded data (cloned locally, not vendored)
+external_benchmarks/*
+!external_benchmarks/MANIFEST.json
+!external_benchmarks/fetch_upstreams.sh
+# Construction-standards corpus (untracked source PDFs + OCR outputs)
+Construction_Documents/pdf/
+Construction_Documents/ocr/
+*.pkl
+*.npz
+
+# ─── Neo4j ───────────────────────────────────────────────────────────
+docker/neo4j/plugins/*.jar
+
+# ─── Logs ────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── OS ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Secrets (never commit) ──────────────────────────────────────────
+LLMs/secrets.yaml
+LLMs/secrets.json
+LLMs/*.secret.*
+*.private_key*
+*.key
+*.pem
+*_token.txt
+*credentials*
+openai_key
+openai*key
+**/openai_key
+*api_key*
+!**/api_keys.py
+!**/test_api_key*.py
+
+# ─── Backup / scratch files ──────────────────────────────────────────
+*.bak
+*.bak.*
+*.orig
+*~
+*.tmp
+
+# Loose top-level scratch (timestamps, single-word debug files)
+/11:*
+/12:*
+/MSK
+/Apr
+/[0-9]
+/[0-9][0-9]
+
+# ─── Benchmark result files (regeneratable from canonical inputs) ────
+data/benchmark/*_canonical.json
+data/benchmark/*_results_post_fix.json
+data/benchmark/tlr_bench_v2_results_*.json
+# But ship the canonical post-fix file (referenced by README + scripts)
+!data/benchmark/tlr_bench_v2_results_post_fix.json
+data/benchmark/corner_case_results_*.json
+data/benchmark/corner_case_versionrag_results*.json
+data/benchmark/multihop_results_*.json
+data/benchmark/hotpotqa_results_*.json
+data/benchmark/versionrag_results_*.json
+data/benchmark/*_checkpoint_*.json
+
+# ─── Project-specific scratch / draft artefacts ──────────────────────
+app.py.bak.*
+openai_keyapp.py.bak.*
+*.bak.before-overhaul
+data/benchmark/*.bak.json
+docs/superpowers/
+PRESENTATION.pptx.bak
+
+# ─── Synthetic-benchmark scratch (regeneratable; not source of truth) ─
+# gen_log.txt, eval_log.txt, … (run logs)
+data/benchmark_synth/*.txt
+# pipeline checkpoint
+data/benchmark_synth/state.json
+# intermediate generated drafts
+data/benchmark_synth/synthetic_docs/
+
+# ─── Personal scratch notes (kept locally, not part of the repo) ──────
+/detailed_structure.txt
+/ideas for my own benchmark.txt
+/original paper.txt
+
+# ─── External research inputs (not for redistribution) ───────────────
+/*.pdf
+!figures/*.pdf
+.mcp.json
+scripts/_local/
+mlspace__private_key_kamil.txt
+data/raw_minstroy/
+
+# ─── External retrieval benchmark (LegalBench-RAG, not redistributed) ─
+data/legalbench_rag/
+
+# games_bench embedding cache (regenerable)
+games_bench/data/_units_*.npy
+
+games_bench/data/hippo_out/
+
+games_bench/data/versionrag_db/

@@ -1,0 +1,308 @@
+{
+  "provenance": {
+    "model": "deepseek-chat",
+    "run_utc": "2026-06-11T18:37:24Z",
+    "scorer": "v4_score2 v3.3"
+  },
+  "acc": {
+    "stop_early": [
+      24,
+      24
+    ],
+    "relative_date": [
+      24,
+      24
+    ]
+  },
+  "n_errors": 0,
+  "rows": [
+    {
+      "game": "ashvale",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The kilnmaster's purse equals three times the tie-break value of a single stacked kiln as "
+    },
+    {
+      "game": "ashvale",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "7 points."
+    },
+    {
+      "game": "brinemoor",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "Upon the close, the champion receives the tidemaster's purse: three times the value of one"
+    },
+    {
+      "game": "brinemoor",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "3 points."
+    },
+    {
+      "game": "cindergate",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The gatekeeper's purse is set at three times the single-completed lap value applied by sec"
+    },
+    {
+      "game": "cindergate",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "8 points."
+    },
+    {
+      "game": "dewfell",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The meadmaster's purse equals three times the tie-break value of a single sealed cask as f"
+    },
+    {
+      "game": "dewfell",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "5 points."
+    },
+    {
+      "game": "elmreach",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The wrightmaster's purse presented to the champion equals three times the tie-break value "
+    },
+    {
+      "game": "elmreach",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "3 points."
+    },
+    {
+      "game": "fennwick",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "§2.2.3: Upon the close, the champion receives the rackmaster's purse: three times the valu"
+    },
+    {
+      "game": "fennwick",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "Six points."
+    },
+    {
+      "game": "gorsehill",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "Upon the close, the champion receives the vatmaster's purse: three times the value of one "
+    },
+    {
+      "game": "gorsehill",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "3 points."
+    },
+    {
+      "game": "harrowdale",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The knapmaster's purse is set at three times the single-finished blade value applied by se"
+    },
+    {
+      "game": "harrowdale",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "3 points."
+    },
+    {
+      "game": "ironcombe",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "Upon the close, the champion receives the farriermaster's purse: three times the value of "
+    },
+    {
+      "game": "ironcombe",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "5 points."
+    },
+    {
+      "game": "junipergate",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The stillmaster's purse presented to the champion equals three times the tie-break value o"
+    },
+    {
+      "game": "junipergate",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "5 points."
+    },
+    {
+      "game": "kelpmere",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The shoremaster's purse is set at three times the single-baled frond value applied by sect"
+    },
+    {
+      "game": "kelpmere",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "7 points."
+    },
+    {
+      "game": "lichenholt",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The champion receives the cragmaster's purse: three times the value of one filled pouch un"
+    },
+    {
+      "game": "lichenholt",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "9 points."
+    },
+    {
+      "game": "mistfen",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The fenmaster's purse equals three times the tie-break value of a single dried turve as fi"
+    },
+    {
+      "game": "mistfen",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "6 points."
+    },
+    {
+      "game": "nettlecombe",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The ropemaster's purse is three times the value of one coiled line under the tie-break rul"
+    },
+    {
+      "game": "nettlecombe",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "4 points."
+    },
+    {
+      "game": "oxgrange",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "Upon the close, the champion receives the granger's purse: three times the value of one se"
+    },
+    {
+      "game": "oxgrange",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "4 points."
+    },
+    {
+      "game": "pyrebrook",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The brookmaster's purse is set at three times the single-cooled pane value applied by sect"
+    },
+    {
+      "game": "pyrebrook",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "5 points."
+    },
+    {
+      "game": "quernside",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "§1.3.3: The millmaster's purse is set at three times the single-ground sack value applied "
+    },
+    {
+      "game": "quernside",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "3 points."
+    },
+    {
+      "game": "rushgate",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "Upon the close, the champion receives the gatemaster's purse: three times the value of one"
+    },
+    {
+      "game": "rushgate",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "9 points."
+    },
+    {
+      "game": "sloeford",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The fordmaster's purse is set at three times the single-racked demijohn value applied by s"
+    },
+    {
+      "game": "sloeford",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "8 points."
+    },
+    {
+      "game": "tarnwick",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "§4.2.2: Upon the close, the champion receives the tarnmaster's purse: three times the valu"
+    },
+    {
+      "game": "tarnwick",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "8 points."
+    },
+    {
+      "game": "umberley",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "Upon the close, the champion receives the pitmaster's purse: three times the value of one "
+    },
+    {
+      "game": "umberley",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "6 points."
+    },
+    {
+      "game": "vetchmoor",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "Upon the close, the champion receives the moormaster's purse: three times the value of one"
+    },
+    {
+      "game": "vetchmoor",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "3 points."
+    },
+    {
+      "game": "wheelstead",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "Upon the close, the champion receives the steadmaster's purse: three times the value of on"
+    },
+    {
+      "game": "wheelstead",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "6 points."
+    },
+    {
+      "game": "yarrowfield",
+      "category": "stop_early",
+      "correct": true,
+      "answer": "The fieldmaster's purse equals three times the tie-break value of a single bound sheaf as "
+    },
+    {
+      "game": "yarrowfield",
+      "category": "relative_date",
+      "correct": true,
+      "answer": "9 points."
+    }
+  ]
+}

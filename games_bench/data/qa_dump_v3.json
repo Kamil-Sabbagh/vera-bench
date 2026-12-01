@@ -1,0 +1,693 @@
+{
+  "corpus_hash": "da0ea0007b6aaf75",
+  "embedder": "te3-small",
+  "version": "v3",
+  "metric": "text-match",
+  "n": 26,
+  "questions": [
+    {
+      "idx": 0,
+      "game": "tessellan",
+      "gtype": "point_in_time",
+      "anchor": "stalling-time penalty",
+      "query": "In Tessellan, as of 2018, what is the rule on the penalty for taking too long over a single turn?",
+      "router_version": 3,
+      "router_year": "2018",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a73.2.1] A side that takes longer than sixty seconds to complete a single turn commits a stalling violation, incurring a deduction of three points and a formal warning. A side may bank up to fifteen seconds of unused time from the previous turn against this limit.",
+      "gold_uid": "tessellan-3.2.1",
+      "gold_version": 3,
+      "ours_text": "[\u00a73.2.1] A side that takes longer than sixty seconds to complete a single turn commits a stalling violation, incurring a deduction of three points and a formal warning. A side may bank up to fifteen seconds of unused time from the previous turn against this limit.",
+      "ours_correct": true,
+      "ours_pred": [
+        "tessellan-3.2.1",
+        3
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.2.1] A side that takes longer than ninety seconds to complete a single turn commits a stalling violation, incurring a deduction of two points and a formal warning. The time limit is measured per turn and resets at the start of each turn.",
+      "tier2_correct": false,
+      "tier2_pred": [
+        "tessellan-3.2.1",
+        0
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 1,
+      "game": "tessellan",
+      "gtype": "point_in_time",
+      "anchor": "actions per turn",
+      "query": "In Tessellan, under the 2003 edition, how many actions may a side take on each turn and what are they?",
+      "router_version": 0,
+      "router_year": "2003",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a72.1.1] On each turn a side performs exactly two actions, chosen from placing a tile, moving a glider, or activating a beacon. The same action may be taken twice in one turn unless a specific rule forbids it.",
+      "gold_uid": "tessellan-2.1.1",
+      "gold_version": 0,
+      "ours_text": "[\u00a72.1.1] On each turn a side performs exactly two actions, chosen from placing a tile, moving a glider, or activating a beacon. The same action may be taken twice in one turn unless a specific rule forbids it.",
+      "ours_correct": true,
+      "ours_pred": [
+        "tessellan-2.1.1",
+        0
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a72.1.1] On each turn a side performs exactly two actions, chosen from placing a tile, moving a glider, or activating a beacon. The same action may be taken twice in one turn unless a specific rule forbids it.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "tessellan-2.1.1",
+        0
+      ],
+      "tier2_exact_edition": true
+    },
+    {
+      "idx": 2,
+      "game": "tessellan",
+      "gtype": "point_in_time",
+      "anchor": "score cap per round",
+      "query": "In Tessellan, as of 2013, what limit applies to the points a side may bank in a single round?",
+      "router_version": 2,
+      "router_year": "2013",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a73.1.2] No side may bank more than forty points in a single round; points earned beyond this cap are forfeited. From this edition the cap may be raised by five for a round in which no foul is committed.",
+      "gold_uid": "tessellan-3.1.2",
+      "gold_version": 2,
+      "ours_text": "[\u00a73.1.2] No side may bank more than forty points in a single round; points earned beyond this cap are forfeited. From this edition the cap may be raised by five for a round in which no foul is committed.",
+      "ours_correct": true,
+      "ours_pred": [
+        "tessellan-3.1.2",
+        2
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.1.2] No side may bank more than thirty points in a single round; points earned beyond this cap are forfeited. The cap is assessed independently each round and unused capacity does not carry over.",
+      "tier2_correct": false,
+      "tier2_pred": [
+        "tessellan-3.1.2",
+        0
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 3,
+      "game": "tessellan",
+      "gtype": "point_in_time",
+      "anchor": "foul for displacing an anchor",
+      "query": "In Tessellan, as of 2008, what is the penalty for deliberately displacing an opponent's anchor tile?",
+      "router_version": 1,
+      "router_year": "2008",
+      "category_kind": "retrieval",
+      "version_sensitive": false,
+      "gold_text": "[\u00a73.2.2] Deliberately displacing an opponent's anchor tile is a foul, penalised by a deduction of four points and the immediate removal of the offending side's most recently placed tile. Accidental contact that is corrected before the turn ends is not a foul.",
+      "gold_uid": "tessellan-3.2.2",
+      "gold_version": 1,
+      "ours_text": "[\u00a73.2.2] Deliberately displacing an opponent's anchor tile is a foul, penalised by a deduction of four points and the immediate removal of the offending side's most recently placed tile. Accidental contact that is corrected before the turn ends is not a foul.",
+      "ours_correct": true,
+      "ours_pred": [
+        "tessellan-3.2.2",
+        1
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.2.2] Deliberately displacing an opponent's anchor tile is a foul, penalised by a deduction of four points and the immediate removal of the offending side's most recently placed tile. Accidental contact that is corrected before the turn ends is not a foul.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "tessellan-3.2.2",
+        0
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 4,
+      "game": "tessellan",
+      "gtype": "change",
+      "anchor": "stalling-time penalty",
+      "query": "In Tessellan, what did Amendment No. 3 of 2016 change about the penalty for an over-long turn?",
+      "router_version": 3,
+      "router_year": "2018",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a73.2.1] A side that takes longer than sixty seconds to complete a single turn commits a stalling violation, incurring a deduction of three points and a formal warning. A side may bank up to fifteen seconds of unused time from the previous turn against this limit.",
+      "gold_uid": "tessellan-3.2.1",
+      "gold_version": 3,
+      "ours_text": "[\u00a73.2.1] A side that takes longer than sixty seconds to complete a single turn commits a stalling violation, incurring a deduction of three points and a formal warning. A side may bank up to fifteen seconds of unused time from the previous turn against this limit.",
+      "ours_correct": true,
+      "ours_pred": [
+        "tessellan-3.2.1",
+        3
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.2.1] A side that takes longer than sixty seconds to complete a single turn commits a stalling violation, incurring a deduction of three points and a formal warning. A side may bank up to fifteen seconds of unused time from the previous turn against this limit.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "tessellan-3.2.1",
+        4
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 5,
+      "game": "tessellan",
+      "gtype": "change",
+      "anchor": "actions per turn",
+      "query": "In Tessellan, how did Amendment No. 1 of 2006 change the count of placing, moving, and activating actions a side performs each turn?",
+      "router_version": 1,
+      "router_year": "2008",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a72.1.1] On each turn a side performs exactly three actions, chosen from placing a tile, moving a glider, or activating a beacon. No more than two of the three actions in a turn may be beacon activations.",
+      "gold_uid": "tessellan-2.1.1",
+      "gold_version": 1,
+      "ours_text": "[\u00a72.1.1] On each turn a side performs exactly three actions, chosen from placing a tile, moving a glider, or activating a beacon. No more than two of the three actions in a turn may be beacon activations.",
+      "ours_correct": true,
+      "ours_pred": [
+        "tessellan-2.1.1",
+        1
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a72.1.1] On each turn a side performs exactly two actions, chosen from placing a tile, moving a glider, or activating a beacon. The same action may be taken twice in one turn unless a specific rule forbids it.",
+      "tier2_correct": false,
+      "tier2_pred": [
+        "tessellan-2.1.1",
+        0
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 6,
+      "game": "tessellan",
+      "gtype": "provenance",
+      "anchor": "long-range relocation",
+      "query": "In Tessellan, in which edition was the rule permitting a long-range relocation of a glider first introduced?",
+      "router_version": null,
+      "router_year": null,
+      "category_kind": "provenance",
+      "version_sensitive": true,
+      "gold_text": "first introduced in the 2013 edition",
+      "gold_year": "2013",
+      "ours_text": "predicted first edition: 2013",
+      "ours_correct": true,
+      "tier2_text": null,
+      "tier2_correct": null
+    },
+    {
+      "idx": 7,
+      "game": "halcyon",
+      "gtype": "point_in_time",
+      "anchor": "acceleration limit",
+      "query": "In Halcyon Drift, under the 2001 edition, by how much may a craft increase its speed in one turn?",
+      "router_version": 0,
+      "router_year": "2001",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a72.1.1] A craft may increase its speed by at most three segments per turn. Speed may be reduced without limit, but a craft may never move backward along the circuit.",
+      "gold_uid": "halcyon-2.1.1",
+      "gold_version": 0,
+      "ours_text": "[\u00a72.1.1] A craft may increase its speed by at most three segments per turn. Speed may be reduced without limit, but a craft may never move backward along the circuit.",
+      "ours_correct": true,
+      "ours_pred": [
+        "halcyon-2.1.1",
+        0
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a72.1.1] A craft may increase its speed by at most three segments per turn. Speed may be reduced without limit, but a craft may never move backward along the circuit.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "halcyon-2.1.1",
+        0
+      ],
+      "tier2_exact_edition": true
+    },
+    {
+      "idx": 8,
+      "game": "halcyon",
+      "gtype": "point_in_time",
+      "anchor": "fuel allowance",
+      "query": "In Halcyon Drift, as of 2017, what fuel allowance does each craft start a heat with?",
+      "router_version": 3,
+      "router_year": "2017",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a71.2.2] Each craft starts a heat with a fuel allowance of twenty-four fuel cells. One cell is consumed for each segment of acceleration, and unused fuel does not carry between heats.",
+      "gold_uid": "halcyon-1.2.2",
+      "gold_version": 3,
+      "ours_text": "[\u00a71.2.2] Each craft starts a heat with a fuel allowance of twenty-four fuel cells. One cell is consumed for each segment of acceleration, and unused fuel does not carry between heats.",
+      "ours_correct": true,
+      "ours_pred": [
+        "halcyon-1.2.2",
+        3
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a71.2.2] Each craft starts a heat with a fuel allowance of twenty-four fuel cells. One cell is consumed for each segment of acceleration, and unused fuel does not carry between heats.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "halcyon-1.2.2",
+        3
+      ],
+      "tier2_exact_edition": true
+    },
+    {
+      "idx": 9,
+      "game": "halcyon",
+      "gtype": "point_in_time",
+      "anchor": "collision setback penalty",
+      "query": "In Halcyon Drift, as of 2022, what is the penalty for a pilot who causes a collision?",
+      "router_version": 4,
+      "router_year": "2022",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a73.2.1] A pilot who causes a collision by entering a segment already occupied by an opposing craft is set back six segments and loses the slipstream for two turns. A repeat collision in the same heat adds a one-lap penalty.",
+      "gold_uid": "halcyon-3.2.1",
+      "gold_version": 4,
+      "ours_text": "[\u00a73.2.1] A pilot who causes a collision by entering a segment already occupied by an opposing craft is set back six segments and loses the slipstream for two turns. A repeat collision in the same heat adds a one-lap penalty.",
+      "ours_correct": true,
+      "ours_pred": [
+        "halcyon-3.2.1",
+        4
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.2.1] A pilot who causes a collision by entering a segment already occupied by an opposing craft is set back six segments and loses the slipstream for two turns. A repeat collision in the same heat adds a one-lap penalty.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "halcyon-3.2.1",
+        4
+      ],
+      "tier2_exact_edition": true
+    },
+    {
+      "idx": 10,
+      "game": "halcyon",
+      "gtype": "point_in_time",
+      "anchor": "slipstream bonus",
+      "query": "In Halcyon Drift, as of 2012, what advantage does a craft gain by following directly behind another?",
+      "router_version": 2,
+      "router_year": "2012",
+      "category_kind": "retrieval",
+      "version_sensitive": false,
+      "gold_text": "[\u00a72.2.1] A craft positioned directly behind another within one segment gains a slipstream, adding two segments to its next move. The slipstream is lost if the trailing craft changes lanes before moving.",
+      "gold_uid": "halcyon-2.2.1",
+      "gold_version": 2,
+      "ours_text": "[\u00a72.2.1] A craft positioned directly behind another within one segment gains a slipstream, adding two segments to its next move. The slipstream is lost if the trailing craft changes lanes before moving.",
+      "ours_correct": true,
+      "ours_pred": [
+        "halcyon-2.2.1",
+        2
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a72.2.1] A craft positioned directly behind another within one segment gains a slipstream, adding two segments to its next move. The slipstream is lost if the trailing craft changes lanes before moving.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "halcyon-2.2.1",
+        0
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 11,
+      "game": "halcyon",
+      "gtype": "change",
+      "anchor": "points award",
+      "query": "In Halcyon Drift, how did Amendment No. 2 of 2010 change the points awarded for finishing positions?",
+      "router_version": 2,
+      "router_year": "2012",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a73.1.2] The winner of a heat receives twelve points, second place eight points, third place four points, and fourth place one point.",
+      "gold_uid": "halcyon-3.1.2",
+      "gold_version": 2,
+      "ours_text": "[\u00a73.1.2] The winner of a heat receives twelve points, second place eight points, third place four points, and fourth place one point.",
+      "ours_correct": true,
+      "ours_pred": [
+        "halcyon-3.1.2",
+        2
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.1.2] The winner of a heat receives ten points, second place six points, and third place three points. No points are awarded below third place.",
+      "tier2_correct": false,
+      "tier2_pred": [
+        "halcyon-3.1.2",
+        0
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 12,
+      "game": "halcyon",
+      "gtype": "provenance",
+      "anchor": "drafting overtake limit",
+      "query": "In Halcyon Drift, in which edition was the limit on slipstream-assisted overtakes per lap first introduced?",
+      "router_version": null,
+      "router_year": null,
+      "category_kind": "provenance",
+      "version_sensitive": true,
+      "gold_text": "first introduced in the 2012 edition",
+      "gold_year": "2012",
+      "ours_text": "predicted first edition: 2012",
+      "ours_correct": true,
+      "tier2_text": null,
+      "tier2_correct": null
+    },
+    {
+      "idx": 13,
+      "game": "rootbound",
+      "gtype": "point_in_time",
+      "anchor": "growth rate",
+      "query": "In Rootbound, under the 2005 edition, to how many plots may a grove spread in one growth phase?",
+      "router_version": 0,
+      "router_year": "2005",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a72.1.1] A grove spreads to at most two adjacent orthogonal plots per growth phase. A grove may not spread into a barren corner or off the edge of the field.",
+      "gold_uid": "rootbound-2.1.1",
+      "gold_version": 0,
+      "ours_text": "[\u00a72.1.1] A grove spreads to at most two adjacent orthogonal plots per growth phase. A grove may not spread into a barren corner or off the edge of the field.",
+      "ours_correct": true,
+      "ours_pred": [
+        "rootbound-2.1.1",
+        0
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a72.1.1] A grove spreads to at most three adjacent orthogonal plots per growth phase. A grove may not spread into a barren corner, off the edge, or into a plot harvested in the same season.",
+      "tier2_correct": false,
+      "tier2_pred": [
+        "rootbound-2.1.1",
+        1
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 14,
+      "game": "rootbound",
+      "gtype": "point_in_time",
+      "anchor": "surplus limit",
+      "query": "In Rootbound, as of 2014, how much unspent surplus may a grower carry between seasons?",
+      "router_version": 2,
+      "router_year": "2014",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a73.1.2] A grower may carry at most twenty points of unspent surplus between seasons; surplus beyond this limit is lost at season's end. Surplus may be spent to revive dormant groves or to claim a contested plot.",
+      "gold_uid": "rootbound-3.1.2",
+      "gold_version": 2,
+      "ours_text": "[\u00a73.1.2] A grower may carry at most twenty points of unspent surplus between seasons; surplus beyond this limit is lost at season's end. Surplus may be spent to revive dormant groves or to claim a contested plot.",
+      "ours_correct": true,
+      "ours_pred": [
+        "rootbound-3.1.2",
+        2
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.1.2] A grower may carry at most fifteen points of unspent surplus between seasons; surplus beyond this limit is lost at season's end. Surplus may be spent to revive dormant groves.",
+      "tier2_correct": false,
+      "tier2_pred": [
+        "rootbound-3.1.2",
+        0
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 15,
+      "game": "rootbound",
+      "gtype": "point_in_time",
+      "anchor": "spore reserve",
+      "query": "In Rootbound, as of 2024, what reserve of spore tokens does each grower hold?",
+      "router_version": 4,
+      "router_year": "2024",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a71.2.2] Each grower holds a reserve of ten spore tokens. Spores are spent to claim contested plots and to revive dormant groves, and are not replenished except by completing a full harvest.",
+      "gold_uid": "rootbound-1.2.2",
+      "gold_version": 4,
+      "ours_text": "[\u00a71.2.2] Each grower holds a reserve of ten spore tokens. Spores are spent to claim contested plots and to revive dormant groves, and are not replenished except by completing a full harvest.",
+      "ours_correct": true,
+      "ours_pred": [
+        "rootbound-1.2.2",
+        4
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a71.2.2] Each grower holds a reserve of ten spore tokens. Spores are spent to claim contested plots and to revive dormant groves, and are not replenished except by completing a full harvest.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "rootbound-1.2.2",
+        3
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 16,
+      "game": "rootbound",
+      "gtype": "point_in_time",
+      "anchor": "over-spreading penalty",
+      "query": "In Rootbound, as of 2009, what is the penalty for spreading a grove beyond the permitted number of plots?",
+      "router_version": 1,
+      "router_year": "2009",
+      "category_kind": "retrieval",
+      "version_sensitive": false,
+      "gold_text": "[\u00a73.2.1] Spreading a grove beyond the permitted two plots in a single growth phase is over-spreading, penalised by forfeiting that grower's entire harvest for the season. The excess grove plots are also removed.",
+      "gold_uid": "rootbound-3.2.1",
+      "gold_version": 1,
+      "ours_text": "[\u00a73.2.1] Spreading a grove beyond the permitted two plots in a single growth phase is over-spreading, penalised by forfeiting that grower's entire harvest for the season. The excess grove plots are also removed.",
+      "ours_correct": true,
+      "ours_pred": [
+        "rootbound-3.2.1",
+        1
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.2.1] Spreading a grove beyond the permitted two plots in a single growth phase is over-spreading, penalised by forfeiting that grower's entire harvest for the season. The excess grove plots are also removed.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "rootbound-3.2.1",
+        2
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 17,
+      "game": "rootbound",
+      "gtype": "change",
+      "anchor": "seed-tampering penalty",
+      "query": "In Rootbound, how did Amendment No. 4 of 2022 change the penalty for removing an opponent's seed token?",
+      "router_version": 4,
+      "router_year": "2024",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a73.2.2] Removing or displacing an opponent's seed token is seed tampering, penalised by the surrender of five spore tokens to the supply. A second offence forfeits the next two growth phases.",
+      "gold_uid": "rootbound-3.2.2",
+      "gold_version": 4,
+      "ours_text": "[\u00a73.2.2] Removing or displacing an opponent's seed token is seed tampering, penalised by the surrender of five spore tokens to the supply. A second offence forfeits the next two growth phases.",
+      "ours_correct": true,
+      "ours_pred": [
+        "rootbound-3.2.2",
+        4
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.2.2] Removing or displacing an opponent's seed token is seed tampering, penalised by the surrender of five spore tokens to the supply. A second offence forfeits the next two growth phases.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "rootbound-3.2.2",
+        4
+      ],
+      "tier2_exact_edition": true
+    },
+    {
+      "idx": 18,
+      "game": "rootbound",
+      "gtype": "provenance",
+      "anchor": "fallow rotation",
+      "query": "In Rootbound, in which edition was the rule allowing a plot to be declared fallow first introduced?",
+      "router_version": null,
+      "router_year": null,
+      "category_kind": "provenance",
+      "version_sensitive": true,
+      "gold_text": "first introduced in the 2014 edition",
+      "gold_year": "2014",
+      "ours_text": "predicted first edition: 2014",
+      "ours_correct": true,
+      "tier2_text": null,
+      "tier2_correct": null
+    },
+    {
+      "idx": 19,
+      "game": "cinderwell",
+      "gtype": "point_in_time",
+      "anchor": "bid increment",
+      "query": "In Cinderwell, under the 2000 edition, by how much must each new bid on a vault exceed the standing bid?",
+      "router_version": 0,
+      "router_year": "2000",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a72.1.1] Each new bid on a vault must exceed the standing bid by no fewer than two cinders. A player may not bid more cinders than they currently hold in stake.",
+      "gold_uid": "cinderwell-2.1.1",
+      "gold_version": 0,
+      "ours_text": "[\u00a72.1.1] Each new bid on a vault must exceed the standing bid by no fewer than two cinders. A player may not bid more cinders than they currently hold in stake.",
+      "ours_correct": true,
+      "ours_pred": [
+        "cinderwell-2.1.1",
+        0
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a72.1.1] Each new bid on a vault must exceed the standing bid by no fewer than two cinders. A player may not bid more cinders than they currently hold in stake.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "cinderwell-2.1.1",
+        0
+      ],
+      "tier2_exact_edition": true
+    },
+    {
+      "idx": 20,
+      "game": "cinderwell",
+      "gtype": "point_in_time",
+      "anchor": "stake cap",
+      "query": "In Cinderwell, as of 2010, what is the maximum number of cinders a player may hold at any time?",
+      "router_version": 2,
+      "router_year": "2010",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a73.1.2] No player may hold more than fifty cinders at any time; cinders gained beyond this cap are returned to the bank. The cap is checked after each auction resolves and at the end of the round.",
+      "gold_uid": "cinderwell-3.1.2",
+      "gold_version": 2,
+      "ours_text": "[\u00a73.1.2] No player may hold more than fifty cinders at any time; cinders gained beyond this cap are returned to the bank. The cap is checked after each auction resolves and at the end of the round.",
+      "ours_correct": true,
+      "ours_pred": [
+        "cinderwell-3.1.2",
+        2
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.1.2] No player may hold more than fifty cinders at any time; cinders gained beyond this cap are returned to the bank. The cap is checked after each auction resolves and at the end of the round.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "cinderwell-3.1.2",
+        2
+      ],
+      "tier2_exact_edition": true
+    },
+    {
+      "idx": 21,
+      "game": "cinderwell",
+      "gtype": "point_in_time",
+      "anchor": "starting stake",
+      "query": "In Cinderwell, as of 2016, what starting stake of cinders does each player begin the round with?",
+      "router_version": 3,
+      "router_year": "2016",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a71.2.2] Each player begins the round with a stake of twelve cinders. Cinders are spent on bids and are recovered only by claiming a vault whose value exceeds the winning bid.",
+      "gold_uid": "cinderwell-1.2.2",
+      "gold_version": 3,
+      "ours_text": "[\u00a71.2.2] Each player begins the round with a stake of twelve cinders. Cinders are spent on bids and are recovered only by claiming a vault whose value exceeds the winning bid.",
+      "ours_correct": true,
+      "ours_pred": [
+        "cinderwell-1.2.2",
+        3
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a71.2.2] Each player begins the round with a stake of twelve cinders. Cinders are spent on bids and are recovered only by claiming a vault whose value exceeds the winning bid.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "cinderwell-1.2.2",
+        3
+      ],
+      "tier2_exact_edition": true
+    },
+    {
+      "idx": 22,
+      "game": "cinderwell",
+      "gtype": "point_in_time",
+      "anchor": "collusion penalty",
+      "query": "In Cinderwell, as of 2004, what is the penalty for coordinated bidding between players?",
+      "router_version": 1,
+      "router_year": "2004",
+      "category_kind": "retrieval",
+      "version_sensitive": false,
+      "gold_text": "[\u00a73.2.2] Coordinated bidding or signalling between players is collusion, penalised by forfeiture of all vaults claimed in that round by the colluding players. A second offence ends the round for those players.",
+      "gold_uid": "cinderwell-3.2.2",
+      "gold_version": 1,
+      "ours_text": "[\u00a73.2.2] Coordinated bidding or signalling between players is collusion, penalised by forfeiture of all vaults claimed in that round by the colluding players. A second offence ends the round for those players.",
+      "ours_correct": true,
+      "ours_pred": [
+        "cinderwell-3.2.2",
+        1
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.2.2] Coordinated bidding or signalling between players is collusion, penalised by forfeiture of all vaults claimed in that round by the colluding players. A second offence ends the round for those players.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "cinderwell-3.2.2",
+        0
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 23,
+      "game": "cinderwell",
+      "gtype": "change",
+      "anchor": "bid-retraction penalty",
+      "query": "In Cinderwell, what did Amendment No. 4 of 2018 change about the penalty for retracting a declared bid?",
+      "router_version": 4,
+      "router_year": "2021",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a73.2.1] Retracting a declared bid is penalised by the forfeiture of eight cinders and the loss of the right to bid again on that vault. A second retraction in a round forfeits the player's lowest-value claimed vault.",
+      "gold_uid": "cinderwell-3.2.1",
+      "gold_version": 4,
+      "ours_text": "[\u00a73.2.1] Retracting a declared bid is penalised by the forfeiture of eight cinders and the loss of the right to bid again on that vault. A second retraction in a round forfeits the player's lowest-value claimed vault.",
+      "ours_correct": true,
+      "ours_pred": [
+        "cinderwell-3.2.1",
+        4
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a73.2.1] Retracting a declared bid is penalised by the forfeiture of five cinders and the loss of the right to bid again on that vault. The auction then continues from the previous standing bid.",
+      "tier2_correct": false,
+      "tier2_pred": [
+        "cinderwell-3.2.1",
+        2
+      ],
+      "tier2_exact_edition": false
+    },
+    {
+      "idx": 24,
+      "game": "cinderwell",
+      "gtype": "change",
+      "anchor": "starting stake",
+      "query": "In Cinderwell, how did Amendment No. 3 of 2013 change each player's starting stake of cinders?",
+      "router_version": 3,
+      "router_year": "2016",
+      "category_kind": "retrieval",
+      "version_sensitive": true,
+      "gold_text": "[\u00a71.2.2] Each player begins the round with a stake of twelve cinders. Cinders are spent on bids and are recovered only by claiming a vault whose value exceeds the winning bid.",
+      "gold_uid": "cinderwell-1.2.2",
+      "gold_version": 3,
+      "ours_text": "[\u00a71.2.2] Each player begins the round with a stake of twelve cinders. Cinders are spent on bids and are recovered only by claiming a vault whose value exceeds the winning bid.",
+      "ours_correct": true,
+      "ours_pred": [
+        "cinderwell-1.2.2",
+        3
+      ],
+      "ours_exact_edition": true,
+      "tier2_text": "[\u00a71.2.2] Each player begins the round with a stake of twelve cinders. Cinders are spent on bids and are recovered only by claiming a vault whose value exceeds the winning bid.",
+      "tier2_correct": true,
+      "tier2_pred": [
+        "cinderwell-1.2.2",
+        3
+      ],
+      "tier2_exact_edition": true
+    },
+    {
+      "idx": 25,
+      "game": "cinderwell",
+      "gtype": "provenance",
+      "anchor": "reserve bid",
+      "query": "In Cinderwell, in which edition was the sealed reserve bid first introduced?",
+      "router_version": null,
+      "router_year": null,
+      "category_kind": "provenance",
+      "version_sensitive": true,
+      "gold_text": "first introduced in the 2010 edition",
+      "gold_year": "2010",
+      "ours_text": "predicted first edition: 2010",
+      "ours_correct": true,
+      "tier2_text": null,
+      "tier2_correct": null
+    }
+  ]
+}

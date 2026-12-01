@@ -1,0 +1,748 @@
+[
+  {
+    "game": "tessellan",
+    "gtype": "point_in_time",
+    "anchor": "stalling-time penalty",
+    "query": "In Tessellan, as of 2018, what is the rule on the penalty for taking too long over a single turn?",
+    "target_uid": "tessellan-3.2.1",
+    "version": 3,
+    "gold_units": [
+      [
+        "tessellan-3.2.1",
+        3
+      ]
+    ],
+    "gold_answer": "A side that takes longer than sixty seconds to complete a single turn commits a stalling violation, incurring a deduction of three points and a formal warning. A side may bank up to fifteen seconds of unused time from the previous turn against this limit."
+  },
+  {
+    "game": "tessellan",
+    "gtype": "point_in_time",
+    "anchor": "actions per turn",
+    "query": "In Tessellan, under the 2003 edition, how many actions may a side take on each turn and what are they?",
+    "target_uid": "tessellan-2.1.1",
+    "version": 0,
+    "gold_units": [
+      [
+        "tessellan-2.1.1",
+        0
+      ]
+    ],
+    "gold_answer": "On each turn a side performs exactly two actions, chosen from placing a tile, moving a glider, or activating a beacon. The same action may be taken twice in one turn unless a specific rule forbids it."
+  },
+  {
+    "game": "tessellan",
+    "gtype": "point_in_time",
+    "anchor": "score cap per round",
+    "query": "In Tessellan, as of 2013, what limit applies to the points a side may bank in a single round?",
+    "target_uid": "tessellan-3.1.2",
+    "version": 2,
+    "gold_units": [
+      [
+        "tessellan-3.1.2",
+        2
+      ]
+    ],
+    "gold_answer": "No side may bank more than forty points in a single round; points earned beyond this cap are forfeited. From this edition the cap may be raised by five for a round in which no foul is committed."
+  },
+  {
+    "game": "tessellan",
+    "gtype": "point_in_time",
+    "anchor": "foul for displacing an anchor",
+    "query": "In Tessellan, as of 2008, what is the penalty for deliberately displacing an opponent's anchor tile?",
+    "target_uid": "tessellan-3.2.2",
+    "version": 1,
+    "gold_units": [
+      [
+        "tessellan-3.2.2",
+        1
+      ]
+    ],
+    "gold_answer": "Deliberately displacing an opponent's anchor tile is a foul, penalised by a deduction of four points and the immediate removal of the offending side's most recently placed tile. Accidental contact that is corrected before the turn ends is not a foul."
+  },
+  {
+    "game": "tessellan",
+    "gtype": "change",
+    "anchor": "stalling-time penalty",
+    "query": "In Tessellan, what did Amendment No. 3 of 2016 change about the penalty for an over-long turn?",
+    "target_uid": "tessellan-3.2.1",
+    "version": 3,
+    "gold_units": [
+      [
+        "tessellan-3.2.1",
+        3
+      ]
+    ],
+    "gold_answer": "A side that takes longer than sixty seconds to complete a single turn commits a stalling violation, incurring a deduction of three points and a formal warning. A side may bank up to fifteen seconds of unused time from the previous turn against this limit.",
+    "gold_before": "A side that takes longer than ninety seconds to complete a single turn commits a stalling violation, incurring a deduction of two points and a formal warning. The time limit is measured per turn and resets at the start of each turn.",
+    "amendment": {
+      "version": 3
+    }
+  },
+  {
+    "game": "tessellan",
+    "gtype": "change",
+    "anchor": "actions per turn",
+    "query": "In Tessellan, how did Amendment No. 1 of 2006 change how many actions a side performs each turn, chosen from placing a tile, moving a glider, or activating a beacon?",
+    "target_uid": "tessellan-2.1.1",
+    "version": 1,
+    "gold_units": [
+      [
+        "tessellan-2.1.1",
+        1
+      ]
+    ],
+    "gold_answer": "On each turn a side performs exactly three actions, chosen from placing a tile, moving a glider, or activating a beacon. No more than two of the three actions in a turn may be beacon activations.",
+    "gold_before": "On each turn a side performs exactly two actions, chosen from placing a tile, moving a glider, or activating a beacon. The same action may be taken twice in one turn unless a specific rule forbids it.",
+    "amendment": {
+      "version": 1
+    }
+  },
+  {
+    "game": "tessellan",
+    "gtype": "provenance",
+    "anchor": "long-range relocation",
+    "query": "In Tessellan, in which edition was the rule permitting a long-range relocation of a glider first introduced?",
+    "target_uid": "tessellan-2.2.3",
+    "gold_units": [],
+    "gold_answer": "2013"
+  },
+  {
+    "game": "halcyon",
+    "gtype": "point_in_time",
+    "anchor": "acceleration limit",
+    "query": "In Halcyon Drift, under the 2001 edition, by how much may a craft increase its speed in one turn?",
+    "target_uid": "halcyon-2.1.1",
+    "version": 0,
+    "gold_units": [
+      [
+        "halcyon-2.1.1",
+        0
+      ]
+    ],
+    "gold_answer": "A craft may increase its speed by at most three segments per turn. Speed may be reduced without limit, but a craft may never move backward along the circuit."
+  },
+  {
+    "game": "halcyon",
+    "gtype": "point_in_time",
+    "anchor": "fuel allowance",
+    "query": "In Halcyon Drift, as of 2017, what fuel allowance does each craft start a heat with?",
+    "target_uid": "halcyon-1.2.2",
+    "version": 3,
+    "gold_units": [
+      [
+        "halcyon-1.2.2",
+        3
+      ]
+    ],
+    "gold_answer": "Each craft starts a heat with a fuel allowance of twenty-four fuel cells. One cell is consumed for each segment of acceleration, and unused fuel does not carry between heats."
+  },
+  {
+    "game": "halcyon",
+    "gtype": "point_in_time",
+    "anchor": "collision setback penalty",
+    "query": "In Halcyon Drift, as of 2022, what is the penalty for a pilot who causes a collision?",
+    "target_uid": "halcyon-3.2.1",
+    "version": 4,
+    "gold_units": [
+      [
+        "halcyon-3.2.1",
+        4
+      ]
+    ],
+    "gold_answer": "A pilot who causes a collision by entering a segment already occupied by an opposing craft is set back six segments and loses the slipstream for two turns. A repeat collision in the same heat adds a one-lap penalty."
+  },
+  {
+    "game": "halcyon",
+    "gtype": "point_in_time",
+    "anchor": "slipstream bonus",
+    "query": "In Halcyon Drift, as of 2012, what advantage does a craft gain by following directly behind another?",
+    "target_uid": "halcyon-2.2.1",
+    "version": 2,
+    "gold_units": [
+      [
+        "halcyon-2.2.1",
+        2
+      ]
+    ],
+    "gold_answer": "A craft positioned directly behind another within one segment gains a slipstream, adding two segments to its next move. The slipstream is lost if the trailing craft changes lanes before moving."
+  },
+  {
+    "game": "halcyon",
+    "gtype": "change",
+    "anchor": "points award",
+    "query": "In Halcyon Drift, how did Amendment No. 2 of 2010 change the points awarded for finishing positions?",
+    "target_uid": "halcyon-3.1.2",
+    "version": 2,
+    "gold_units": [
+      [
+        "halcyon-3.1.2",
+        2
+      ]
+    ],
+    "gold_answer": "The winner of a heat receives twelve points, second place eight points, third place four points, and fourth place one point.",
+    "gold_before": "The winner of a heat receives ten points, second place six points, and third place three points. No points are awarded below third place.",
+    "amendment": {
+      "version": 2
+    }
+  },
+  {
+    "game": "halcyon",
+    "gtype": "provenance",
+    "anchor": "drafting overtake limit",
+    "query": "In Halcyon Drift, in which edition was the limit on slipstream-assisted overtakes per lap first introduced?",
+    "target_uid": "halcyon-2.2.3",
+    "gold_units": [],
+    "gold_answer": "2012"
+  },
+  {
+    "game": "rootbound",
+    "gtype": "point_in_time",
+    "anchor": "growth rate",
+    "query": "In Rootbound, under the 2005 edition, to how many plots may a grove spread in one growth phase?",
+    "target_uid": "rootbound-2.1.1",
+    "version": 0,
+    "gold_units": [
+      [
+        "rootbound-2.1.1",
+        0
+      ]
+    ],
+    "gold_answer": "A grove spreads to at most two adjacent orthogonal plots per growth phase. A grove may not spread into a barren corner or off the edge of the field."
+  },
+  {
+    "game": "rootbound",
+    "gtype": "point_in_time",
+    "anchor": "surplus limit",
+    "query": "In Rootbound, as of 2014, how much unspent surplus may a grower carry between seasons?",
+    "target_uid": "rootbound-3.1.2",
+    "version": 2,
+    "gold_units": [
+      [
+        "rootbound-3.1.2",
+        2
+      ]
+    ],
+    "gold_answer": "A grower may carry at most twenty points of unspent surplus between seasons; surplus beyond this limit is lost at season's end. Surplus may be spent to revive dormant groves or to claim a contested plot."
+  },
+  {
+    "game": "rootbound",
+    "gtype": "point_in_time",
+    "anchor": "spore reserve",
+    "query": "In Rootbound, as of 2024, what reserve of spore tokens does each grower hold?",
+    "target_uid": "rootbound-1.2.2",
+    "version": 4,
+    "gold_units": [
+      [
+        "rootbound-1.2.2",
+        4
+      ]
+    ],
+    "gold_answer": "Each grower holds a reserve of ten spore tokens. Spores are spent to claim contested plots and to revive dormant groves, and are not replenished except by completing a full harvest."
+  },
+  {
+    "game": "rootbound",
+    "gtype": "point_in_time",
+    "anchor": "over-spreading penalty",
+    "query": "In Rootbound, as of 2009, what is the penalty for spreading a grove beyond the permitted number of plots?",
+    "target_uid": "rootbound-3.2.1",
+    "version": 1,
+    "gold_units": [
+      [
+        "rootbound-3.2.1",
+        1
+      ]
+    ],
+    "gold_answer": "Spreading a grove beyond the permitted two plots in a single growth phase is over-spreading, penalised by forfeiting that grower's entire harvest for the season. The excess grove plots are also removed."
+  },
+  {
+    "game": "rootbound",
+    "gtype": "change",
+    "anchor": "seed-tampering penalty",
+    "query": "In Rootbound, how did Amendment No. 4 of 2022 change the penalty for removing an opponent's seed token?",
+    "target_uid": "rootbound-3.2.2",
+    "version": 4,
+    "gold_units": [
+      [
+        "rootbound-3.2.2",
+        4
+      ]
+    ],
+    "gold_answer": "Removing or displacing an opponent's seed token is seed tampering, penalised by the surrender of five spore tokens to the supply. A second offence forfeits the next two growth phases.",
+    "gold_before": "Removing or displacing an opponent's seed token is seed tampering, penalised by the surrender of three spore tokens to the supply. A second offence forfeits the next growth phase.",
+    "amendment": {
+      "version": 4
+    }
+  },
+  {
+    "game": "rootbound",
+    "gtype": "provenance",
+    "anchor": "fallow rotation",
+    "query": "In Rootbound, in which edition was the rule allowing a plot to be declared fallow first introduced?",
+    "target_uid": "rootbound-2.2.3",
+    "gold_units": [],
+    "gold_answer": "2014"
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "point_in_time",
+    "anchor": "bid increment",
+    "query": "In Cinderwell, under the 2000 edition, by how much must each new bid on a vault exceed the standing bid?",
+    "target_uid": "cinderwell-2.1.1",
+    "version": 0,
+    "gold_units": [
+      [
+        "cinderwell-2.1.1",
+        0
+      ]
+    ],
+    "gold_answer": "Each new bid on a vault must exceed the standing bid by no fewer than two cinders. A player may not bid more cinders than they currently hold in stake."
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "point_in_time",
+    "anchor": "stake cap",
+    "query": "In Cinderwell, as of 2010, what is the maximum number of cinders a player may hold at any time?",
+    "target_uid": "cinderwell-3.1.2",
+    "version": 2,
+    "gold_units": [
+      [
+        "cinderwell-3.1.2",
+        2
+      ]
+    ],
+    "gold_answer": "No player may hold more than fifty cinders at any time; cinders gained beyond this cap are returned to the bank. The cap is checked after each auction resolves and at the end of the round."
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "point_in_time",
+    "anchor": "starting stake",
+    "query": "In Cinderwell, as of 2016, what starting stake of cinders does each player begin the round with?",
+    "target_uid": "cinderwell-1.2.2",
+    "version": 3,
+    "gold_units": [
+      [
+        "cinderwell-1.2.2",
+        3
+      ]
+    ],
+    "gold_answer": "Each player begins the round with a stake of twelve cinders. Cinders are spent on bids and are recovered only by claiming a vault whose value exceeds the winning bid."
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "point_in_time",
+    "anchor": "collusion penalty",
+    "query": "In Cinderwell, as of 2004, what is the penalty for coordinated bidding between players?",
+    "target_uid": "cinderwell-3.2.2",
+    "version": 1,
+    "gold_units": [
+      [
+        "cinderwell-3.2.2",
+        1
+      ]
+    ],
+    "gold_answer": "Coordinated bidding or signalling between players is collusion, penalised by forfeiture of all vaults claimed in that round by the colluding players. A second offence ends the round for those players."
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "change",
+    "anchor": "bid-retraction penalty",
+    "query": "In Cinderwell, what did Amendment No. 4 of 2018 change about the penalty for retracting a declared bid?",
+    "target_uid": "cinderwell-3.2.1",
+    "version": 4,
+    "gold_units": [
+      [
+        "cinderwell-3.2.1",
+        4
+      ]
+    ],
+    "gold_answer": "Retracting a declared bid is penalised by the forfeiture of eight cinders and the loss of the right to bid again on that vault. A second retraction in a round forfeits the player's lowest-value claimed vault.",
+    "gold_before": "Retracting a declared bid is penalised by the forfeiture of five cinders and the loss of the right to bid again on that vault. The auction then continues from the previous standing bid.",
+    "amendment": {
+      "version": 4
+    }
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "change",
+    "anchor": "starting stake",
+    "query": "In Cinderwell, how did Amendment No. 3 of 2013 change each player's starting stake of cinders?",
+    "target_uid": "cinderwell-1.2.2",
+    "version": 3,
+    "gold_units": [
+      [
+        "cinderwell-1.2.2",
+        3
+      ]
+    ],
+    "gold_answer": "Each player begins the round with a stake of twelve cinders. Cinders are spent on bids and are recovered only by claiming a vault whose value exceeds the winning bid.",
+    "gold_before": "Each player begins the round with a stake of ten cinders. Cinders are spent on bids and are recovered only by claiming a vault whose value exceeds the winning bid.",
+    "amendment": {
+      "version": 3
+    }
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "provenance",
+    "anchor": "reserve bid",
+    "query": "In Cinderwell, in which edition was the sealed reserve bid first introduced?",
+    "target_uid": "cinderwell-2.2.3",
+    "gold_units": [],
+    "gold_answer": "2010"
+  },
+  {
+    "game": "tessellan",
+    "gtype": "point_in_time",
+    "anchor": "provisional opening-tempo handicap",
+    "query": "In Tessellan, as of 2008, what is the rule on the temporary handicap given to the side that placed the second anchor during setup?",
+    "target_uid": "tessellan-2.1.3",
+    "version": 1,
+    "gold_units": [
+      [
+        "tessellan-2.1.3",
+        1
+      ]
+    ],
+    "gold_answer": "As a provisional measure for the first three full turns of every match, the side that placed the second anchor tile during setup is granted one bonus action on each of those turns, used solely to place a tile. This transitional handicap exists to offset the documented first-mover advantage of the opening side, and expires automatically after the third full turn. No points may be scored using a bonus action, and a bonus action may never be used to activate a beacon or capture a tile."
+  },
+  {
+    "game": "tessellan",
+    "gtype": "removed",
+    "anchor": "provisional opening-tempo handicap",
+    "query": "In Tessellan, as of 2018, what is the rule on the temporary handicap given to the side that placed the second anchor during setup?",
+    "target_uid": "tessellan-2.1.3",
+    "version": 3,
+    "gold_units": [],
+    "gold_answer": "__REMOVED__",
+    "dateless": false,
+    "repealed_at_version": 2,
+    "repealed_in_year": "2013"
+  },
+  {
+    "game": "tessellan",
+    "gtype": "removed",
+    "anchor": "provisional opening-tempo handicap",
+    "query": "In Tessellan, what is the current rule on the temporary handicap given to the side that placed the second anchor during setup?",
+    "target_uid": "tessellan-2.1.3",
+    "version": 4,
+    "gold_units": [],
+    "gold_answer": "__REMOVED__",
+    "dateless": true,
+    "repealed_at_version": 2,
+    "repealed_in_year": "2013"
+  },
+  {
+    "game": "halcyon",
+    "gtype": "point_in_time",
+    "anchor": "provisional rolling-start grace lap",
+    "query": "In Halcyon Drift, as of 2006, what is the rule on the opening grace lap run with a rolling start?",
+    "target_uid": "halcyon-2.1.3",
+    "version": 1,
+    "gold_units": [
+      [
+        "halcyon-2.1.3",
+        1
+      ]
+    ],
+    "gold_answer": "As a transitional provision, the opening lap of every heat is run as a rolling-start grace lap during which no craft may be set back for a collision and the acceleration limit is suspended entirely. Pilots use this grace lap to settle into their lanes before competitive racing begins on the second lap. Fuel is still consumed normally during the grace lap, and a craft may not finish the heat while the grace lap is in effect. This measure is provisional and applies only until standard timing equipment is installed at every circuit."
+  },
+  {
+    "game": "halcyon",
+    "gtype": "removed",
+    "anchor": "provisional rolling-start grace lap",
+    "query": "In Halcyon Drift, as of 2017, what is the rule on the opening grace lap run with a rolling start?",
+    "target_uid": "halcyon-2.1.3",
+    "version": 3,
+    "gold_units": [],
+    "gold_answer": "__REMOVED__",
+    "dateless": false,
+    "repealed_at_version": 2,
+    "repealed_in_year": "2012"
+  },
+  {
+    "game": "halcyon",
+    "gtype": "removed",
+    "anchor": "provisional rolling-start grace lap",
+    "query": "In Halcyon Drift, what is the current rule on the opening grace lap run with a rolling start?",
+    "target_uid": "halcyon-2.1.3",
+    "version": 4,
+    "gold_units": [],
+    "gold_answer": "__REMOVED__",
+    "dateless": true,
+    "repealed_at_version": 2,
+    "repealed_in_year": "2012"
+  },
+  {
+    "game": "rootbound",
+    "gtype": "point_in_time",
+    "anchor": "provisional starter-soil enrichment",
+    "query": "In Rootbound, as of 2014, what is the rule on treating a grower's home half as enriched starter soil in the early seasons?",
+    "target_uid": "rootbound-2.1.3",
+    "version": 2,
+    "gold_units": [
+      [
+        "rootbound-2.1.3",
+        2
+      ]
+    ],
+    "gold_answer": "As a provisional concession during the establishment of the field, every grower's home half is treated as enriched starter soil for the first two seasons, allowing each grove there to spread one extra plot per growth phase beyond the normal limit. This transitional enrichment is intended to accelerate early growth while the field matures, and lapses at the start of the third season. Enriched spreading may not cross into the opponent's home half, and any plot gained this way still counts normally toward harvest yield."
+  },
+  {
+    "game": "rootbound",
+    "gtype": "removed",
+    "anchor": "provisional starter-soil enrichment",
+    "query": "In Rootbound, as of 2024, what is the rule on treating a grower's home half as enriched starter soil in the early seasons?",
+    "target_uid": "rootbound-2.1.3",
+    "version": 4,
+    "gold_units": [],
+    "gold_answer": "__REMOVED__",
+    "dateless": false,
+    "repealed_at_version": 3,
+    "repealed_in_year": "2019"
+  },
+  {
+    "game": "rootbound",
+    "gtype": "removed",
+    "anchor": "provisional starter-soil enrichment",
+    "query": "In Rootbound, what is the current rule on treating a grower's home half as enriched starter soil in the early seasons?",
+    "target_uid": "rootbound-2.1.3",
+    "version": 4,
+    "gold_units": [],
+    "gold_answer": "__REMOVED__",
+    "dateless": true,
+    "repealed_at_version": 3,
+    "repealed_in_year": "2019"
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "point_in_time",
+    "anchor": "provisional newcomer bidding rebate",
+    "query": "In Cinderwell, as of 2010, what is the rule on the rebate granted to a player competing in their debut round?",
+    "target_uid": "cinderwell-2.1.3",
+    "version": 2,
+    "gold_units": [
+      [
+        "cinderwell-2.1.3",
+        2
+      ]
+    ],
+    "gold_answer": "As a provisional welcome measure, any player participating in their first sanctioned round is granted a rebate of two cinders for every auction they enter but do not win, refunded from the bank at the close of the round. This transitional rebate is meant to soften the cost of inexperience for newcomers and is available only during a player's debut round. The rebate may never reduce a winning bid, and a player who commits collusion in their debut round forfeits all rebates earned that round."
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "removed",
+    "anchor": "provisional newcomer bidding rebate",
+    "query": "In Cinderwell, as of 2021, what is the rule on the rebate granted to a player competing in their debut round?",
+    "target_uid": "cinderwell-2.1.3",
+    "version": 4,
+    "gold_units": [],
+    "gold_answer": "__REMOVED__",
+    "dateless": false,
+    "repealed_at_version": 3,
+    "repealed_in_year": "2016"
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "removed",
+    "anchor": "provisional newcomer bidding rebate",
+    "query": "In Cinderwell, what is the current rule on the rebate granted to a player competing in their debut round?",
+    "target_uid": "cinderwell-2.1.3",
+    "version": 4,
+    "gold_units": [],
+    "gold_answer": "__REMOVED__",
+    "dateless": true,
+    "repealed_at_version": 3,
+    "repealed_in_year": "2016"
+  },
+  {
+    "game": "tessellan",
+    "gtype": "point_in_time",
+    "anchor": "stalling-time penalty",
+    "query": "In Tessellan, what is the current rule on the penalty for taking too long over a single turn?",
+    "target_uid": "tessellan-3.2.1",
+    "version": 4,
+    "gold_units": [
+      [
+        "tessellan-3.2.1",
+        4
+      ]
+    ],
+    "gold_answer": "A side that takes longer than sixty seconds to complete a single turn commits a stalling violation, incurring a deduction of three points and a formal warning. A side may bank up to fifteen seconds of unused time from the previous turn against this limit.",
+    "dateless": true
+  },
+  {
+    "game": "halcyon",
+    "gtype": "point_in_time",
+    "anchor": "collision setback penalty",
+    "query": "In Halcyon Drift, what is the current penalty for a pilot who causes a collision?",
+    "target_uid": "halcyon-3.2.1",
+    "version": 4,
+    "gold_units": [
+      [
+        "halcyon-3.2.1",
+        4
+      ]
+    ],
+    "gold_answer": "A pilot who causes a collision by entering a segment already occupied by an opposing craft is set back six segments and loses the slipstream for two turns. A repeat collision in the same heat adds a one-lap penalty.",
+    "dateless": true
+  },
+  {
+    "game": "rootbound",
+    "gtype": "point_in_time",
+    "anchor": "seed-tampering penalty",
+    "query": "In Rootbound, what is the current penalty for removing an opponent's seed token?",
+    "target_uid": "rootbound-3.2.2",
+    "version": 4,
+    "gold_units": [
+      [
+        "rootbound-3.2.2",
+        4
+      ]
+    ],
+    "gold_answer": "Removing or displacing an opponent's seed token is seed tampering, penalised by the surrender of five spore tokens to the supply. A second offence forfeits the next two growth phases.",
+    "dateless": true
+  },
+  {
+    "game": "tessellan",
+    "gtype": "amendment_id",
+    "anchor": "stalling-time penalty",
+    "query": "In Tessellan, which amendment changed the rule on the penalty for taking too long over a single turn?",
+    "target_uid": "tessellan-3.2.1",
+    "version": 3,
+    "gold_units": [
+      [
+        "tessellan-3.2.1",
+        3
+      ]
+    ],
+    "gold_answer": "Amendment No. 3 of 2016",
+    "gold_number": 3,
+    "gold_year": 2016,
+    "gold_label": "3.2.1"
+  },
+  {
+    "game": "tessellan",
+    "gtype": "amendment_id",
+    "anchor": "actions per turn",
+    "query": "In Tessellan, which numbered amendment, and in what year, changed how many actions a side performs each turn (chosen from placing a tile, moving a glider, or activating a beacon)?",
+    "target_uid": "tessellan-2.1.1",
+    "version": 1,
+    "gold_units": [
+      [
+        "tessellan-2.1.1",
+        1
+      ]
+    ],
+    "gold_answer": "Amendment No. 1 of 2006",
+    "gold_number": 1,
+    "gold_year": 2006,
+    "gold_label": "2.1.1"
+  },
+  {
+    "game": "halcyon",
+    "gtype": "amendment_id",
+    "anchor": "points award",
+    "query": "In Halcyon Drift, which amendment changed the points awarded for finishing positions?",
+    "target_uid": "halcyon-3.1.2",
+    "version": 2,
+    "gold_units": [
+      [
+        "halcyon-3.1.2",
+        2
+      ]
+    ],
+    "gold_answer": "Amendment No. 2 of 2010",
+    "gold_number": 2,
+    "gold_year": 2010,
+    "gold_label": "3.1.2"
+  },
+  {
+    "game": "halcyon",
+    "gtype": "amendment_id",
+    "anchor": "fuel allowance",
+    "query": "In Halcyon Drift, which numbered amendment, and in what year, changed how many fuel cells of starting allowance each craft is granted at the beginning of a heat?",
+    "target_uid": "halcyon-1.2.2",
+    "version": 3,
+    "gold_units": [
+      [
+        "halcyon-1.2.2",
+        3
+      ]
+    ],
+    "gold_answer": "Amendment No. 3 of 2015",
+    "gold_number": 3,
+    "gold_year": 2015,
+    "gold_label": "1.2.2"
+  },
+  {
+    "game": "rootbound",
+    "gtype": "amendment_id",
+    "anchor": "growth rate",
+    "query": "In Rootbound, which amendment changed how many adjacent orthogonal plots a grove is allowed to spread into during a single growth phase?",
+    "target_uid": "rootbound-2.1.1",
+    "version": 1,
+    "gold_units": [
+      [
+        "rootbound-2.1.1",
+        1
+      ]
+    ],
+    "gold_answer": "Amendment No. 1 of 2007",
+    "gold_number": 1,
+    "gold_year": 2007,
+    "gold_label": "2.1.1"
+  },
+  {
+    "game": "rootbound",
+    "gtype": "amendment_id",
+    "anchor": "seed-tampering penalty",
+    "query": "In Rootbound, which numbered amendment, and in what year, changed the penalty for removing an opponent's seed token?",
+    "target_uid": "rootbound-3.2.2",
+    "version": 4,
+    "gold_units": [
+      [
+        "rootbound-3.2.2",
+        4
+      ]
+    ],
+    "gold_answer": "Amendment No. 4 of 2022",
+    "gold_number": 4,
+    "gold_year": 2022,
+    "gold_label": "3.2.2"
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "amendment_id",
+    "anchor": "starting stake",
+    "query": "In Cinderwell, which amendment changed each player's starting stake of cinders at the beginning of a round?",
+    "target_uid": "cinderwell-1.2.2",
+    "version": 3,
+    "gold_units": [
+      [
+        "cinderwell-1.2.2",
+        3
+      ]
+    ],
+    "gold_answer": "Amendment No. 3 of 2013",
+    "gold_number": 3,
+    "gold_year": 2013,
+    "gold_label": "1.2.2"
+  },
+  {
+    "game": "cinderwell",
+    "gtype": "amendment_id",
+    "anchor": "bid-retraction penalty",
+    "query": "In Cinderwell, which numbered amendment, and in what year, changed the penalty for retracting a declared bid?",
+    "target_uid": "cinderwell-3.2.1",
+    "version": 4,
+    "gold_units": [
+      [
+        "cinderwell-3.2.1",
+        4
+      ]
+    ],
+    "gold_answer": "Amendment No. 4 of 2018",
+    "gold_number": 4,
+    "gold_year": 2018,
+    "gold_label": "3.2.1"
+  }
+]

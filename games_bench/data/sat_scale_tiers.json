@@ -1,0 +1,81 @@
+{
+  "tiers": [
+    "S",
+    "M",
+    "L"
+  ],
+  "k": 5,
+  "tau": 0.5,
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "reader": "merged",
+  "reader_window": 128000,
+  "locked_out": [
+    "L"
+  ],
+  "n_focus": 4,
+  "tier_tokens": {
+    "S": 7920,
+    "M": 111104,
+    "L": 876985
+  },
+  "recall": {
+    "structured": {
+      "S": 1.0,
+      "M": 1.0,
+      "L": 1.0
+    },
+    "flat@5": {
+      "S": 0.9167,
+      "M": 0.775,
+      "L": 0.7
+    },
+    "full-context": {
+      "S": 0.8,
+      "M": 0.4083,
+      "L": null
+    }
+  },
+  "cost_tokens": {
+    "structured": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "flat@5": {
+      "S": 156,
+      "M": 150,
+      "L": 150
+    },
+    "full-context": {
+      "S": 7920,
+      "M": 111104,
+      "L": 876985
+    }
+  },
+  "n_items": {
+    "structured": {
+      "S": 120,
+      "M": 120,
+      "L": 120
+    },
+    "flat@5": {
+      "S": 120,
+      "M": 120,
+      "L": 120
+    },
+    "full-context": {
+      "S": 120,
+      "M": 120,
+      "L": 0
+    }
+  },
+  "effective_corpus_size": {
+    "structured": 876985,
+    "flat@5": 876985,
+    "full-context": 7920
+  }
+}

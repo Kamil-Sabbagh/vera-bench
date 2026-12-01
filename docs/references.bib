@@ -1,0 +1,464 @@
+% References for "A Contamination-Free Benchmark for Temporal Versioned-Rule QA"
+% NOTE: every entry below is a real, well-known publication. Exact page numbers,
+% volume/venue strings, and arXiv IDs should be verified against the original
+% source before camera-ready submission.
+
+% ---------- Retrieval-augmented generation & dense retrieval ----------
+@inproceedings{lewis2020rag,
+  title={Retrieval-Augmented Generation for Knowledge-Intensive {NLP} Tasks},
+  author={Lewis, Patrick and Perez, Ethan and Piktus, Aleksandra and Petroni, Fabio and Karpukhin, Vladimir and Goyal, Naman and K{\"u}ttler, Heinrich and Lewis, Mike and Yih, Wen-tau and Rockt{\"a}schel, Tim and Riedel, Sebastian and Kiela, Douwe},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)}, year={2020}}
+
+@inproceedings{karpukhin2020dpr,
+  title={Dense Passage Retrieval for Open-Domain Question Answering},
+  author={Karpukhin, Vladimir and O{\u{g}}uz, Barlas and Min, Sewon and Lewis, Patrick and Wu, Ledell and Edunov, Sergey and Chen, Danqi and Yih, Wen-tau},
+  booktitle={EMNLP}, year={2020}}
+
+@inproceedings{petroni2021kilt,
+  title={{KILT}: A Benchmark for Knowledge Intensive Language Tasks},
+  author={Petroni, Fabio and Piktus, Aleksandra and Fan, Angela and Lewis, Patrick and Yazdani, Majid and De Cao, Nicola and Thorne, James and Jernite, Yacine and Karpukhin, Vladimir and Maillard, Jean and others},
+  booktitle={NAACL}, year={2021}}
+
+% ---------- Agentic / iterative / query-reformulation retrieval ----------
+@inproceedings{press2023selfask,
+  title={Measuring and Narrowing the Compositionality Gap in Language Models},
+  author={Press, Ofir and Zhang, Muru and Min, Sewon and Schmidt, Ludwig and Smith, Noah A. and Lewis, Mike},
+  booktitle={Findings of EMNLP}, year={2023}}
+
+@inproceedings{yao2023react,
+  title={{ReAct}: Synergizing Reasoning and Acting in Language Models},
+  author={Yao, Shunyu and Zhao, Jeffrey and Yu, Dian and Du, Nan and Shafran, Izhak and Narasimhan, Karthik and Cao, Yuan},
+  booktitle={ICLR}, year={2023}}
+
+@inproceedings{trivedi2023ircot,
+  title={Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions},
+  author={Trivedi, Harsh and Balasubramanian, Niranjan and Khot, Tushar and Sabharwal, Ashish},
+  booktitle={ACL}, year={2023}}
+
+@inproceedings{gao2023hyde,
+  title={Precise Zero-Shot Dense Retrieval without Relevance Labels},
+  author={Gao, Luyu and Ma, Xueguang and Lin, Jimmy and Callan, Jamie},
+  booktitle={ACL}, year={2023}}
+
+% ---------- Graph-based RAG ----------
+@article{edge2024graphrag,
+  title={From Local to Global: A Graph {RAG} Approach to Query-Focused Summarization},
+  author={Edge, Darren and Trinh, Ha and Cheng, Newman and Bradley, Joshua and Chao, Alex and Mody, Apurva and Truitt, Steven and Larson, Jonathan},
+  journal={arXiv preprint arXiv:2404.16130}, year={2024}}
+
+@inproceedings{gutierrez2024hipporag,
+  title={{HippoRAG}: Neurobiologically Inspired Long-Term Memory for Large Language Models},
+  author={Guti{\'e}rrez, Bernal Jim{\'e}nez and Shu, Yiheng and Gu, Yu and Yasunaga, Michihiro and Su, Yu},
+  booktitle={NeurIPS}, year={2024}}
+
+% ---------- Text-to-SQL / structured QA ----------
+@inproceedings{yu2018spider,
+  title={{Spider}: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-{SQL} Task},
+  author={Yu, Tao and Zhang, Rui and Yang, Kai and Yasunaga, Michihiro and Wang, Dongxu and Li, Zifan and Ma, James and Li, Irene and Yao, Qingning and Roman, Shanelle and Zhang, Zilin and Radev, Dragomir},
+  booktitle={EMNLP}, year={2018}}
+
+@inproceedings{li2023bird,
+  title={Can {LLM} Already Serve as a Database Interface? A Big Bench for Large-Scale Database Grounded Text-to-{SQL}s},
+  author={Li, Jinyang and Hui, Binyuan and Qu, Ge and Yang, Jiaxi and Li, Binhua and Li, Bowen and Wang, Bailin and Qin, Bowen and Geng, Ruiying and Huo, Nan and others},
+  booktitle={NeurIPS Datasets and Benchmarks}, year={2023}}
+
+% ---------- Temporal QA / time-aware models / temporal KGQA ----------
+@inproceedings{chen2021timeqa,
+  title={A Dataset for Answering Time-Sensitive Questions},
+  author={Chen, Wenhu and Wang, Xinyi and Wang, William Yang},
+  booktitle={NeurIPS Datasets and Benchmarks}, year={2021}}
+
+@inproceedings{liska2022streamingqa,
+  title={{StreamingQA}: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models},
+  author={Li{\v{s}}ka, Adam and Ko{\v{c}}isk{\'y}, Tom{\'a}{\v{s}} and Gribovskaya, Elena and Terzi, Tayfun and Sezener, Eren and Agrawal, Devang and others},
+  booktitle={ICML}, year={2022}}
+
+@article{dhingra2022templama,
+  title={Time-Aware Language Models as Temporal Knowledge Bases},
+  author={Dhingra, Bhuwan and Cole, Jeremy R. and Eisenschlos, Julian Martin and Gillick, Daniel and Eisenstein, Jacob and Cohen, William W.},
+  journal={Transactions of the ACL (TACL)}, year={2022}}
+
+@inproceedings{zhang2021situatedqa,
+  title={{SituatedQA}: Incorporating Extra-Linguistic Contexts into {QA}},
+  author={Zhang, Michael J.Q. and Choi, Eunsol}, booktitle={EMNLP}, year={2021}}
+
+@inproceedings{saxena2021cronkgqa,
+  title={Question Answering over Temporal Knowledge Graphs},
+  author={Saxena, Apoorv and Chakrabarti, Soumen and Talukdar, Partha},
+  booktitle={ACL}, year={2021}}
+
+% ---------- Multi-hop QA & reasoning-shortcut / fair-baseline critiques ----------
+@inproceedings{yang2018hotpotqa,
+  title={{HotpotQA}: A Dataset for Diverse, Explainable Multi-hop Question Answering},
+  author={Yang, Zhilin and Qi, Peng and Zhang, Saizheng and Bengio, Yoshua and Cohen, William W. and Salakhutdinov, Ruslan and Manning, Christopher D.},
+  booktitle={EMNLP}, year={2018}}
+
+@inproceedings{ho2020wikimultihop,
+  title={Constructing A Multi-hop {QA} Dataset for Comprehensive Evaluation of Reasoning Steps},
+  author={Ho, Xanh and Nguyen, Anh-Khoa Duong and Sugawara, Saku and Aizawa, Akiko},
+  booktitle={COLING}, year={2020}}
+
+@article{trivedi2022musique,
+  title={{MuSiQue}: Multihop Questions via Single-hop Question Composition},
+  author={Trivedi, Harsh and Balasubramanian, Niranjan and Khot, Tushar and Sabharwal, Ashish},
+  journal={Transactions of the ACL (TACL)}, year={2022}}
+
+@inproceedings{min2019compositional,
+  title={Compositional Questions Do Not Necessitate Multi-hop Reasoning},
+  author={Min, Sewon and Wallace, Eric and Singh, Sameer and Gardner, Matt and Hajishirzi, Hannaneh and Zettlemoyer, Luke},
+  booktitle={ACL}, year={2019}}
+
+@inproceedings{trivedi2020dire,
+  title={Is Multihop {QA} in {DiRe} Condition? Measuring and Reducing Disconnected Reasoning},
+  author={Trivedi, Harsh and Balasubramanian, Niranjan and Khot, Tushar and Sabharwal, Ashish},
+  booktitle={EMNLP}, year={2020}}
+
+@inproceedings{chen2019multihop,
+  title={Understanding Dataset Design Choices for Multi-hop Reasoning},
+  author={Chen, Jifan and Durrett, Greg}, booktitle={NAACL}, year={2019}}
+
+@article{liu2024lostmiddle,
+  title={Lost in the Middle: How Language Models Use Long Contexts},
+  author={Liu, Nelson F. and Lin, Kevin and Hewitt, John and Paranjape, Ashwin and Bevilacqua, Michele and Petroni, Fabio and Liang, Percy},
+  journal={Transactions of the ACL (TACL)}, year={2024}}
+
+% ---------- Data contamination / memorization ----------
+@inproceedings{carlini2023memorization,
+  title={Quantifying Memorization Across Neural Language Models},
+  author={Carlini, Nicholas and Ippolito, Daphne and Jagielski, Matthew and Lee, Katherine and Tram{\`e}r, Florian and Zhang, Chiyuan},
+  booktitle={ICLR}, year={2023}}
+
+@inproceedings{magar2022contamination,
+  title={Data Contamination: From Memorization to Exploitation},
+  author={Magar, Inbal and Schwartz, Roy}, booktitle={ACL}, year={2022}}
+
+@inproceedings{golchin2024timetravel,
+  title={Time Travel in {LLMs}: Tracing Data Contamination in Large Language Models},
+  author={Golchin, Shahriar and Surdeanu, Mihai}, booktitle={ICLR}, year={2024}}
+
+@inproceedings{jacovi2023contamination,
+  title={Stop Uploading Test Data in Plain Text: Practical Strategies for Mitigating Data Contamination by Evaluation Benchmarks},
+  author={Jacovi, Alon and Caciularu, Avi and Goldman, Omer and Goldberg, Yoav},
+  booktitle={EMNLP}, year={2023}}
+
+% ---------- Controllable / synthetic reasoning benchmarks ----------
+@article{weston2015babi,
+  title={Towards {AI}-Complete Question Answering: A Set of Prerequisite Toy Tasks},
+  author={Weston, Jason and Bordes, Antoine and Chopra, Sumit and Rush, Alexander M. and van Merri{\"e}nboer, Bart and Joulin, Armand and Mikolov, Tomas},
+  journal={arXiv preprint arXiv:1502.05698}, year={2015}}
+
+@inproceedings{sinha2019clutrr,
+  title={{CLUTRR}: A Diagnostic Benchmark for Inductive Reasoning from Text},
+  author={Sinha, Koustuv and Sodhani, Shagun and Dong, Jin and Pineau, Joelle and Hamilton, William L.},
+  booktitle={EMNLP}, year={2019}}
+
+@inproceedings{clark2020ruletaker,
+  title={Transformers as Soft Reasoners over Language},
+  author={Clark, Peter and Tafjord, Oyvind and Richardson, Kyle},
+  booktitle={IJCAI}, year={2020}}
+
+@inproceedings{tafjord2021proofwriter,
+  title={{ProofWriter}: Generating Implications, Proofs, and Abductive Statements over Natural Language},
+  author={Tafjord, Oyvind and Dalvi, Bhavana and Clark, Peter},
+  booktitle={Findings of ACL-IJCNLP}, year={2021}}
+
+% ---------- Legal NLP / legal RAG benchmarks ----------
+@inproceedings{guha2023legalbench,
+  title={{LegalBench}: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models},
+  author={Guha, Neel and Nyarko, Julian and Ho, Daniel E. and R{\'e}, Christopher and Chilton, Adam and Narayana, Aditya and Chohlas-Wood, Alex and others},
+  booktitle={NeurIPS Datasets and Benchmarks}, year={2023}}
+
+@inproceedings{hendrycks2021cuad,
+  title={{CUAD}: An Expert-Annotated {NLP} Dataset for Legal Contract Review},
+  author={Hendrycks, Dan and Burns, Collin and Chen, Anya and Ball, Spencer},
+  booktitle={NeurIPS Datasets and Benchmarks}, year={2021}}
+
+@inproceedings{koreeda2021contractnli,
+  title={{ContractNLI}: A Dataset for Document-level Natural Language Inference for Contracts},
+  author={Koreeda, Yuta and Manning, Christopher D.},
+  booktitle={Findings of EMNLP}, year={2021}}
+
+@article{pipitone2024legalbenchrag,
+  title={{LegalBench-RAG}: A Benchmark for Retrieval-Augmented Generation in the Legal Domain},
+  author={Pipitone, Nicholas and Alami, Ghita Houir},
+  journal={arXiv preprint arXiv:2408.10343}, year={2024}}
+
+% ---------- Evaluation methodology (EM scoring, LLM-as-judge) ----------
+@inproceedings{rajpurkar2016squad,
+  title={{SQuAD}: 100,000+ Questions for Machine Comprehension of Text},
+  author={Rajpurkar, Pranav and Zhang, Jian and Lopyrev, Konstantin and Liang, Percy},
+  booktitle={EMNLP}, year={2016}}
+
+@inproceedings{zheng2023judge,
+  title={Judging {LLM}-as-a-Judge with {MT-Bench} and Chatbot Arena},
+  author={Zheng, Lianmin and Chiang, Wei-Lin and Sheng, Ying and Zhuang, Siyuan and Wu, Zhanghao and Zhuang, Yonghao and Lin, Zi and Li, Zhuohan and Li, Dacheng and Xing, Eric P. and Zhang, Hao and Gonzalez, Joseph E. and Stoica, Ion},
+  booktitle={NeurIPS Datasets and Benchmarks}, year={2023}}
+
+% ---------- Long-context evaluation & "effective context length" ----------
+@inproceedings{hsieh2024ruler,
+  title={{RULER}: What's the Real Context Size of Your Long-Context Language Models?},
+  author={Hsieh, Cheng-Ping and Sun, Simeng and Kriman, Samuel and Acharya, Shantanu and Rekesh, Dima and Jia, Fei and Ginsburg, Boris},
+  booktitle={Conference on Language Modeling (COLM)}, year={2024}}
+
+@inproceedings{modarressi2025nolima,
+  title={{NoLiMa}: Long-Context Evaluation Beyond Literal Matching},
+  author={Modarressi, Ali and Deilamsalehy, Hanieh and Dernoncourt, Franck and Bui, Trung and Rossi, Ryan A. and Yoon, Seunghyun and Sch{\"u}tze, Hinrich},
+  booktitle={International Conference on Machine Learning (ICML)}, year={2025}}
+
+@inproceedings{yen2025helmet,
+  title={{HELMET}: How to Evaluate Long-Context Language Models Effectively and Thoroughly},
+  author={Yen, Howard and Gao, Tianyu and Hou, Minmin and Ding, Ke and Fleischer, Daniel and Izsak, Peter and Wasserblat, Moshe and Chen, Danqi},
+  booktitle={ICLR}, year={2025}}
+
+@inproceedings{zhang2024infinitebench,
+  title={$\infty$Bench: Extending Long Context Evaluation Beyond 100K Tokens},
+  author={Zhang, Xinrong and Chen, Yingfa and Hu, Shengding and Xu, Zihang and Chen, Junhao and Hao, Moo Khai and Han, Xu and Thai, Zhen Leng and Wang, Shuo and Liu, Zhiyuan and Sun, Maosong},
+  booktitle={ACL}, year={2024}}
+
+@inproceedings{bai2024longbench,
+  title={{LongBench}: A Bilingual, Multitask Benchmark for Long Context Understanding},
+  author={Bai, Yushi and Lv, Xin and Zhang, Jiajie and Lyu, Hongchang and Tang, Jiankai and Huang, Zhidian and Du, Zhengxiao and Liu, Xiao and Zeng, Aohan and Hou, Lei and Dong, Yuxiao and Tang, Jie and Li, Juanzi},
+  booktitle={ACL}, year={2024}}
+
+@article{vodrahalli2024michelangelo,
+  title={Michelangelo: Long Context Evaluations Beyond Haystacks via Latent Structure Queries},
+  author={Vodrahalli, Kiran and Onta{\~n}{\'o}n, Santiago and Tripuraneni, Nilesh and Xu, Kelvin and Jain, Sanil and Shivanna, Rakesh and Hui, Jeffrey and Dikkala, Nishanth and Kazemi, Mehran and Fatemi, Bahare and others},
+  journal={arXiv preprint arXiv:2409.12640}, year={2024}}
+
+% ---------- Living / contamination-resistant leaderboards & holistic evaluation ----------
+@inproceedings{white2025livebench,
+  title={{LiveBench}: A Challenging, Contamination-Free {LLM} Benchmark},
+  author={White, Colin and Dooley, Samuel and Roberts, Manley and Pal, Arka and Feuer, Ben and Jain, Siddhartha and Shwartz-Ziv, Ravid and Jain, Neel and Saifullah, Khalid and Naidu, Siddartha and Hegde, Chinmay and LeCun, Yann and Goldstein, Tom and Neiswanger, Willie and Goldblum, Micah},
+  booktitle={ICLR}, year={2025}}
+
+@inproceedings{jain2025livecodebench,
+  title={{LiveCodeBench}: Holistic and Contamination-Free Evaluation of Large Language Models for Code},
+  author={Jain, Naman and Han, King and Gu, Alex and Li, Wen-Ding and Yan, Fanjia and Zhang, Tianjun and Wang, Sida and Solar-Lezama, Armando and Sen, Koushik and Stoica, Ion},
+  booktitle={ICLR}, year={2025}}
+
+@inproceedings{kiela2021dynabench,
+  title={{Dynabench}: Rethinking Benchmarking in {NLP}},
+  author={Kiela, Douwe and Bartolo, Max and Nie, Yixin and Kaushik, Divyansh and Geiger, Atticus and Wu, Zhengxuan and Vidgen, Bertie and Prasad, Grusha and Singh, Amanpreet and Ringshia, Pratik and Ma, Zhiyi and Thrush, Tristan and Riedel, Sebastian and Waseem, Zeerak and Stenetorp, Pontus and Jia, Robin and Bansal, Mohit and Potts, Christopher and Williams, Adina},
+  booktitle={NAACL}, year={2021}}
+
+@article{liang2023helm,
+  title={Holistic Evaluation of Language Models},
+  author={Liang, Percy and Bommasani, Rishi and Lee, Tony and Tsipras, Dimitris and Soylu, Dilara and Yasunaga, Michihiro and Zhang, Yian and Narayanan, Deepak and Wu, Yuhuai and Kumar, Ananya and others},
+  journal={Transactions on Machine Learning Research (TMLR)}, year={2023}}
+
+% ---------- RAG evaluation & retrieval benchmarks ----------
+@inproceedings{thakur2021beir,
+  title={{BEIR}: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models},
+  author={Thakur, Nandan and Reimers, Nils and R{\"u}ckl{\'e}, Andreas and Srivastava, Abhishek and Gurevych, Iryna},
+  booktitle={NeurIPS Datasets and Benchmarks}, year={2021}}
+
+@inproceedings{es2024ragas,
+  title={{RAGAS}: Automated Evaluation of Retrieval Augmented Generation},
+  author={Es, Shahul and James, Jithin and Espinosa-Anke, Luis and Schockaert, Steven},
+  booktitle={EACL (System Demonstrations)}, year={2024}}
+
+@inproceedings{saadfalcon2024ares,
+  title={{ARES}: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems},
+  author={Saad-Falcon, Jon and Khattab, Omar and Potts, Christopher and Zaharia, Matei},
+  booktitle={NAACL}, year={2024}}
+
+@inproceedings{chen2024rgb,
+  title={Benchmarking Large Language Models in Retrieval-Augmented Generation},
+  author={Chen, Jiawei and Lin, Hongyu and Han, Xianpei and Sun, Le},
+  booktitle={AAAI}, year={2024}}
+
+@inproceedings{yang2024crag,
+  title={{CRAG}: Comprehensive {RAG} Benchmark},
+  author={Yang, Xiao and Sun, Kai and Xin, Hao and Xu, Yushi and others},
+  booktitle={NeurIPS Datasets and Benchmarks}, year={2024}}
+
+@inproceedings{vu2024freshllms,
+  title={{FreshLLMs}: Refreshing Large Language Models with Search Engine Augmentation},
+  author={Vu, Tu and Iyyer, Mohit and Wang, Xuezhi and Constant, Noah and Wei, Jerry and Wei, Jason and Tar, Chris and Sung, Yun-Hsuan and Zhou, Denny and Le, Quoc and Luong, Thang},
+  booktitle={Findings of ACL}, year={2024}}
+
+% ---------- Version-aware RAG prototype (third-party, run natively as a probe) ----------
+@misc{huwiler_versionrag,
+  title={{VersionRAG}: Versioned Document Retrieval-Augmented Generation},
+  author={Huwiler, Daniel},
+  howpublished={Prototype implementation (bachelor's thesis), \url{https://github.com/danielhuwiler/versionrag}},
+  note={Version-aware RAG prototype: version graph + change vectors over per-edition documents}}
+
+% ---------- Concurrent work (long-horizon / KG-driven difficulty) ----------
+@article{zhao2026lohosearch,
+  title={{LoHoSearch}: Benchmarking Long-Horizon Search Agents Beyond the Human Difficulty Ceiling},
+  author={Zhao, Jiarui and Zhang, Rongzhi and Liu, Lingchuan and Yang, Hao and Cai, Xunliang and Su, Xi},
+  journal={arXiv preprint arXiv:2606.12837}, year={2026}}
+
+% ---------- Added for the WSDM 2027 draft (WSDM_PAPER_DRAFT.md) ----------
+% Subject system + graph families
+@article{han2025tgrag,
+  title={{RAG} Meets Temporal Graphs: Time-Sensitive Modeling and Retrieval for Evolving Knowledge},
+  author={Han, Jiale and Cheung, Austin and Wei, Yubai and Yu, Zheng and Wang, Xusheng and Zhu, Bing and Yang, Yi},
+  journal={arXiv preprint arXiv:2510.13590}, year={2025}}
+
+@inproceedings{gutierrez2025hipporag2,
+  title={From {RAG} to Memory: Non-Parametric Continual Learning for Large Language Models},
+  author={Guti{\'e}rrez, Bernal Jim{\'e}nez and Shu, Yiheng and Qi, Weijian and Zhou, Sizhe and Su, Yu},
+  booktitle={Proceedings of the 42nd International Conference on Machine Learning (ICML)}, year={2025},
+  note={arXiv:2502.14802}}
+
+@article{guo2024lightrag,
+  title={{LightRAG}: Simple and Fast Retrieval-Augmented Generation},
+  author={Guo, Zirui and Xia, Lianghao and Yu, Yanhua and Ao, Tu and Huang, Chao},
+  journal={arXiv preprint arXiv:2410.05779}, year={2024}}
+
+@inproceedings{sarthi2024raptor,
+  title={{RAPTOR}: Recursive Abstractive Processing for Tree-Organized Retrieval},
+  author={Sarthi, Parth and Abdullah, Salman and Tuli, Aditi and Khanna, Shubh and Goldie, Anna and Manning, Christopher D.},
+  booktitle={International Conference on Learning Representations (ICLR)}, year={2024}}
+
+@article{huwiler2025versionrag,
+  title={{VersionRAG}: Version-Aware Retrieval-Augmented Generation for Evolving Documents},
+  author={Huwiler, Daniel and Stockinger, Kurt and F{\"u}rst, Jonathan},
+  journal={arXiv preprint arXiv:2510.08109}, year={2025}}
+
+% Graph-RAG re-evaluation wave
+@article{han2025ragvsgraphrag,
+  title={{RAG} vs. {GraphRAG}: A Systematic Evaluation and Key Insights},
+  author={Han, Haoyu and Wang, Yu and Shomer, Harry and Guo, Kai and Ding, Jiayuan and Lei, Yongjia and others},
+  journal={arXiv preprint arXiv:2502.11371}, year={2025}}
+
+@article{zhou2025unified,
+  title={In-depth Analysis of Graph-based {RAG} in a Unified Framework},
+  author={Zhou, Yingli and Su, Yaodong and Sun, Youran and Wang, Shu and Wang, Taotao and He, Runyuan and Zhang, Yongwei and Liang, Sicong and Liu, Xilin and Ma, Yuchi and Fang, Yixiang},
+  journal={Proceedings of the VLDB Endowment}, volume={18}, year={2025},
+  note={arXiv:2503.04338}}
+
+@article{han2026whengraphs,
+  title={When to use Graphs in {RAG}: A Comprehensive Analysis for Graph Retrieval-Augmented Generation},
+  author={Han, Haoyu and others},
+  journal={arXiv preprint arXiv:2506.05690}, year={2026},
+  note={ICLR 2026}}
+
+@article{xiao2025graphragbench,
+  title={{GraphRAG-Bench}: Challenging Domain-Specific Reasoning for Evaluating Graph Retrieval-Augmented Generation},
+  author={Xiao, Yilin and Dong, Junnan and Zhou, Chuang and Dong, Su and Zhang, Qian-wen and Yin, Di and Sun, Xing and Huang, Xiao},
+  journal={arXiv preprint arXiv:2506.02404}, year={2025}}
+
+@article{fan2026agentic,
+  title={Do We Still Need {GraphRAG}? Benchmarking {RAG} and {GraphRAG} for Agentic Search Systems},
+  author={Fan, Dongzhe and Xue, Zheyi and Liu, Siyuan and Tan, Qiaoyu},
+  journal={arXiv preprint arXiv:2604.09666}, year={2026}}
+
+@inproceedings{shao2020graphstructure,
+  title={Is Graph Structure Necessary for Multi-hop Question Answering?},
+  author={Shao, Nan and Cui, Yiming and Liu, Ting and Wang, Shijin and Hu, Guoping},
+  booktitle={Proceedings of EMNLP}, year={2020}}
+
+% Temporal QA / temporal IR
+@inproceedings{tan2023tempreason,
+  title={Towards Benchmarking and Improving the Temporal Reasoning Capability of Large Language Models},
+  author={Tan, Qingyu and Ng, Hwee Tou and Bing, Lidong},
+  booktitle={Proceedings of ACL}, year={2023}}
+
+@inproceedings{wei2023menatqa,
+  title={{MenatQA}: A New Dataset for Testing the Temporal Comprehension and Reasoning Abilities of Large Language Models},
+  author={Wei, Yifan and Su, Yisong and Ma, Huanhuan and Yu, Xiaoyan and Lei, Fangyu and Zhang, Yuanzhe and Zhao, Jun and Liu, Kang},
+  booktitle={Findings of EMNLP}, year={2023}}
+
+@inproceedings{jia2021exaqt,
+  title={Complex Temporal Question Answering on Knowledge Graphs},
+  author={Jia, Zhen and Pramanik, Soumajit and Saha Roy, Rishiraj and Weikum, Gerhard},
+  booktitle={Proceedings of CIKM}, year={2021}}
+
+@article{campos2014temporalir,
+  title={Survey of Temporal Information Retrieval and Related Applications},
+  author={Campos, Ricardo and Dias, Ga{\"e}l and Jorge, Al{\'i}pio M{\'a}rio and Jatowt, Adam},
+  journal={ACM Computing Surveys}, volume={47}, number={2}, year={2014}}
+
+@inproceedings{zhang2025mrag,
+  title={{MRAG}: A Modular Retrieval Framework for Time-Sensitive Question Answering},
+  author={Zhang, Siyue and Xue, Yuxiang and Zhang, Yiming and Wu, Xiaobao and Luu, Anh Tuan and Zhao, Chen},
+  booktitle={Findings of EMNLP}, year={2025},
+  note={arXiv:2412.15540}}
+
+% Contamination & synthetic generation
+@inproceedings{sainz2023contamination,
+  title={{NLP} Evaluation in trouble: On the Need to Measure {LLM} Data Contamination for each Benchmark},
+  author={Sainz, Oscar and Campos, Jon Ander and Garc{\'i}a-Ferrero, Iker and Etxaniz, Julen and Lopez de Lacalle, Oier and Agirre, Eneko},
+  booktitle={Findings of EMNLP}, year={2023}}
+
+@inproceedings{li2024contamination,
+  title={An Open-Source Data Contamination Report for Large Language Models},
+  author={Li, Yucheng and Guo, Yunhao and Guerin, Frank and Lin, Chenghua},
+  booktitle={Findings of EMNLP}, year={2024},
+  note={arXiv:2310.17589}}
+
+@inproceedings{zhu2024dyval,
+  title={{DyVal}: Dynamic Evaluation of Large Language Models for Reasoning Tasks},
+  author={Zhu, Kaijie and Chen, Jiaao and Wang, Jindong and Gong, Neil Zhenqiang and Yang, Diyi and Xie, Xing},
+  booktitle={International Conference on Learning Representations (ICLR)}, year={2024}}
+
+@article{srivastava2024functional,
+  title={Functional Benchmarks for Robust Evaluation of Reasoning Performance, and the Reasoning Gap},
+  author={Srivastava, Saurabh and others},
+  journal={arXiv preprint arXiv:2402.19450}, year={2024}}
+
+@inproceedings{lei2024s3eval,
+  title={{S3Eval}: A Synthetic, Scalable, Systematic Evaluation Suite for Large Language Models},
+  author={Lei, Fangyu and Liu, Qian and Huang, Yiming and He, Shizhu and Zhao, Jun and Liu, Kang},
+  booktitle={Proceedings of NAACL}, year={2024},
+  note={arXiv:2310.15147}}
+
+@inproceedings{gong2025phantomwiki,
+  title={{PhantomWiki}: On-Demand Datasets for Reasoning and Retrieval Evaluation},
+  author={Gong, Albert and others},
+  booktitle={Proceedings of the 42nd International Conference on Machine Learning (ICML)}, year={2025},
+  note={arXiv:2502.20377}}
+
+% Evaluation methodology: weak baselines, judges, statistics
+@inproceedings{armstrong2009improvements,
+  title={Improvements That Don't Add Up: Ad-hoc Retrieval Results Since 1998},
+  author={Armstrong, Timothy G. and Moffat, Alistair and Webber, William and Zobel, Justin},
+  booktitle={Proceedings of CIKM}, year={2009}}
+
+@article{lin2019neuralhype,
+  title={The Neural Hype and Comparisons Against Weak Baselines},
+  author={Lin, Jimmy},
+  journal={ACM SIGIR Forum}, volume={52}, number={2}, year={2019}}
+
+@inproceedings{dacrema2019worrying,
+  title={Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recommendation Approaches},
+  author={Ferrari Dacrema, Maurizio and Cremonesi, Paolo and Jannach, Dietmar},
+  booktitle={Proceedings of RecSys}, year={2019}}
+
+@inproceedings{panickssery2024selfpreference,
+  title={{LLM} Evaluators Recognize and Favor Their Own Generations},
+  author={Panickssery, Arjun and Bowman, Samuel R. and Feng, Shi},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)}, year={2024}}
+
+@article{chen2024notbiasedrag,
+  title={{LLMs} are Biased Evaluators But Not Biased for Retrieval Augmented Generation},
+  author={Chen, Yen-Shan and Jin, Jing and Kuo, Peng-Ting and Huang, Chao-Wei and Chen, Yun-Nung},
+  journal={arXiv preprint arXiv:2410.20833}, year={2024}}
+
+@article{roytburg2026narcissists,
+  title={Are {LLM} Evaluators Really Narcissists? Sanity Checking Self-Preference Evaluations},
+  author={Roytburg, Dani and Bozoukov, Matthew and Nguyen, Matthew and Barzdukas, Jou and Puig-Hall, Mackenzie and Oozeer, Narmeen},
+  journal={arXiv preprint arXiv:2601.22548}, year={2026}}
+
+@inproceedings{dror2018hitchhiker,
+  title={The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing},
+  author={Dror, Rotem and Baumer, Gili and Shlomov, Segev and Reichart, Roi},
+  booktitle={Proceedings of ACL}, year={2018}}
+
+@article{schuirmann1987tost,
+  title={A comparison of the two one-sided tests procedure and the power approach for assessing the equivalence of average bioavailability},
+  author={Schuirmann, Donald J.},
+  journal={Journal of Pharmacokinetics and Biopharmaceutics}, volume={15}, number={6}, pages={657--680}, year={1987}}
+
+@article{lakens2017equivalence,
+  title={Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses},
+  author={Lakens, Dani{\"e}l},
+  journal={Social Psychological and Personality Science}, volume={8}, number={4}, pages={355--362}, year={2017}}
+
+@inproceedings{card2020power,
+  title={With Little Power Comes Great Responsibility},
+  author={Card, Dallas and Henderson, Peter and Khandelwal, Urvashi and Jia, Robin and Mahowald, Kyle and Jurafsky, Dan},
+  booktitle={Proceedings of EMNLP}, year={2020}}

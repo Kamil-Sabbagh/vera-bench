@@ -1,0 +1,24 @@
+# Cantor — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the escort mandate, as re-enacted, requires a thrall to log the action on the redoubt within 12 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the harvest accord, as consolidated in the reissued edition, each side records 5 ember-marks held on the redoubt at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "At most 2 markers may be stacked under the governing provision. This concerns the stacking limit in Cantor." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a thrall forfeit 4 ember-marks for a late record."
+- **§10.1 amended.** Previous text: "The official board measures 4 units to a side." New text: "The official board measures 3 units to a side."
+- **§9.2 repealed** and removed.
+- **§8.2 renumbered to §8.25** (text unchanged).
+- **§10.2 split into §10.2, §10.79.**
+- **§11.2 repealed** and removed.
+- **§2.3 amended.** Previous text: "No side may score more than 7 points in a single round." New text: "No side may score more than 8 points in a single round."
+- **§7.90 added (new).** Text: "A gambit sacrifices 3 ballast to siphons an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "After triggering, a cooldown of 4 turns applies before the next use." New text: "After triggering, a cooldown of 8 turns applies before the next use."
+- **§303.1 amended.** Previous text: "No more than 5 units may be carried over under this provision." New text: "No more than 8 units may be carried over under this provision."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

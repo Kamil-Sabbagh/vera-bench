@@ -1,0 +1,1403 @@
+{
+  "rows": [
+    {
+      "row_id": "row_chg_0003",
+      "source": "synthetic",
+      "question_type": "temporal",
+      "question_ru": "В какой нормативной документе указано, что требования по защите сталежелезобетонных конструкций от коррозии должны выполняться с учетом актуальных положений СП 54.13330.2022, согласно пункту 13.7 СП 546.1325800.2025?",
+      "question_en": "In which normative document is it specified that requirements for the protection of steel-concrete structures from corrosion should be carried out taking into account the current provisions of SP 54.13330.2022, according to paragraph 13.7 of SP 546.1325800.2025?",
+      "gold_ru": "СП 28.13330.2017 (раздел 5), а также СП 54.13330.2022 (раздел 6) для сталежелезобетонных конструкций",
+      "gold_en": "SP 28.13330.2017 (section 5), as well as SP 54.13330.2022 (section 6) for steel-reinforced concrete structures",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "от коррозии следует выполнять согласно СП 28.13330.2017 (раздел 5)",
+          "text_en": "Corrosion protection shall be carried out in accordance with СП 28.13330.2017 (раздел 5)"
+        }
+      ],
+      "target_norm": "sp_546_1325800_2025",
+      "target_clause": "13.7",
+      "change_type": "amend_add",
+      "rationale": "Добавление ссылки на СП 54.13330.2022 для обеспечения полноты и актуальности требований по защите сталежелезобетонных конструкций от коррозии.",
+      "old_text": "от коррозии следует выполнять согласно СП 28.13330.2017 (раздел 5),",
+      "new_text": "от коррозии следует выполнять согласно СП 28.13330.2017 (раздел 5), а также СП 54.13330.2022 (раздел 6) для сталежелезобетонных конструкций.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 13.7 норматива sp_546_1325800_2025 и применил изменение типа 'amend_add' (добавление пункта). Старый текст: «от коррозии следует выполнять согласно СП 28.13330.2017 (раздел 5),». Новый текст: «от коррозии следует выполнять согласно СП 28.13330.2017 (раздел 5), а также СП 54.13330.2022 (раздел 6) для сталежелезобетонных конструкций.». Обоснование: Добавление ссылки на СП 54.13330.2022 для обеспечения полноты и актуальности требований по защите сталежелезобетонных конструкций от коррозии. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 13.7 of the normative sp_546_1325800_2025 and applied the 'amend_add' (addition of a clause) change type. Old text: «corrosion protection shall be carried out in accordance with SP 28.13330.2017 (section 5),». New text: «corrosion protection shall be carried out in accordance with SP 28.13330.2017 (section 5), as well as SP 54.13330.2022 (section 6) for steel-reinforced concrete structures.». Justification: Addition of reference to SP 54.13330.2022 to ensure completeness and up-to-dateness of requirements for corrosion protection of steel-reinforced concrete structures. Then the questioner formulated a question on the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Требования по защите сталежелезобетонных конструкций от коррозии, выполняемые с учетом актуальных положений СП 54.13330.2022, указаны в [СП 546.1325800.2025 · пункт 13.7].",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (конструкций, сталежелезобетонных), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        },
+        "dense_rag": {
+          "answer": "Требования по защите сталежелезобетонных конструкций от коррозии, выполняемые с учетом актуальных положений СП 54.13330.2022, указаны в [СП 546.1325800.2025 · пункт 13.7]. В этом пункте указано, что защита сталежелезобетонных конструкций от коррозии осуществляется согласно СП 28.13330.2017 (раздел 5), а также СП 54.13330.2022 (раздел 6).",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая ссылку на СП 28.13330.2017 и СП 54.13330.2022, а также упоминание пункта 13.7 СП 546.1325800.2025. Новая фраза из эталонного ответа присутствует в ответе системы."
+        },
+        "latest_only": {
+          "answer": "Требования по защите сталежелезобетонных конструкций от коррозии должны выполняться с учетом актуальных положений СП 54.13330.2022, согласно пункту 13.7 СП 546.1325800.2025 [СП 546.1325800.2025 · пункт 13.7].",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (конструкций, сталежелезобетонных), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        }
+      },
+      "analysis": "Ответ TAPIR по сути совпадает с эталоном, так как он указывает на правильный нормативный документ (СП 546.1325800.2025) и ссылается на пункт 13.7, как и в эталоне. Однако в эталоне дополнительно упоминается СП 28.13330.2017 и СП 54.13330.2022, что не отражено в ответе TAPIR. Таким образом, ответ частично соответствует эталону.",
+      "analysis_en": "The TAPIR response essentially matches the benchmark, as it refers to the correct normative document (СП 546.1325800.2025) and cites paragraph 13.7, as in the benchmark. However, the benchmark additionally mentions СП 28.13330.2017 and СП 54.13330.2022, which are not reflected in the TAPIR response. Therefore, the response partially corresponds to the benchmark."
+    },
+    {
+      "row_id": "row_chg_0005",
+      "source": "synthetic",
+      "question_type": "temporal",
+      "question_ru": "Какое значение минимальной цилиндрической освещенности установлено в соответствии с действующей редакцией нормы СП 541.1325800.2024 по состоянию на 2025 год?",
+      "question_en": "What is the value of the minimum cylindrical illuminance established according to the current edition of the norm [СП 541.1325800.2024] as of 2025?",
+      "gold_ru": "150 лк",
+      "gold_en": "150 lx [СП 52.13330.2016 · пункт 6.1.1]",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "200 лк",
+          "text_en": "200 lx [СП 52.13330.2016 · пункт 6.1.1]"
+        }
+      ],
+      "target_norm": "sp_541_1325800_2024",
+      "target_clause": "11.8",
+      "change_type": "amend_delete",
+      "rationale": "Внесение поправки на уменьшение минимальной цилиндрической освещенности с 200 до 150 лк в целях оптимизации энергопотребления и соответствия современным стандартам освещенности в промышленных помещениях.",
+      "old_text": "В машинных залах средняя освещенность, измеренная на высоте 1 м над чистовым полом посредине проходов между шкафами, должна составлять, лк, не менее:\n\n500 – горизонтальная;\n200 – цилиндрическая.",
+      "new_text": "В машинных залах средняя освещенность, измеренная на высоте 1 м над чистовым полом посредине проходов между шкафами, должна составлять, лк, не менее:\n\n500 – горизонтальная;\n150 – цилиндрическая.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 11.8 норматива sp_541_1325800_2024 и применил изменение типа 'amend_delete' (исключение пункта). Старый текст: «В машинных залах средняя освещенность, измеренная на высоте 1 м над чистовым полом посредине проходов между шкафами, должна составлять, лк, не менее:\n\n500 – горизонтальная;\n200 – цилиндрическая.». Новый текст: «В машинных залах средняя освещенность, измеренная на высоте 1 м над чистовым полом посредине проходов между шкафами, должна составлять, лк, не менее:\n\n500 – горизонтальная;\n150 – цилиндрическая.». Обоснование: Внесение поправки на уменьшение минимальной цилиндрической освещенности с 200 до 150 лк в целях оптимизации энергопотребления и соответствия современным стандартам освещенности в промышленных помещениях. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 11.8 of the normative sp_541_1325800_2024 and applied the type of change 'amend_delete' (removal of clause). Old text: \"In machine rooms, the average illuminance, measured at a height of 1 m above the finished floor in the middle of the aisles between cabinets, should be, lx, not less than:\n\n500 – horizontal;\n200 – cylindrical.\" New text: \"In machine rooms, the average illuminance, measured at a height of 1 m above the finished floor in the middle of the aisles between cabinets, should be, lx, not less than:\n\n500 – horizontal;\n150 – cylindrical.\" Justification: The correction was made to reduce the minimum cylindrical illuminance from 200 to 150 lx in order to optimize energy consumption and comply with modern standards of illuminance in industrial premises. Then, the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Минимальная цилиндрическая освещенность в машинных залах должна составлять 150 лк, измеренная на высоте 1 м над чистовым полом посредине проходов между шкафами [СП 541.1325800.2024 · пункт 11.8].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевой факт из эталонного ответа и ссылается на правильную версию нормы."
+        },
+        "dense_rag": {
+          "answer": "Минимальная цилиндрическая освещенность в машинных залах, согласно действующей редакции нормы СП 541.1325800.2024, должна составлять не менее 200 лк [СП 541.1325800.2024 · пункт 11.8].",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы содержит устаревшее значение 200 лк, которое не соответствует действующей редакции СП 541.1325800.2024. Новое значение 150 лк отсутствует в ответе системы."
+        },
+        "latest_only": {
+          "answer": "Минимальная цилиндрическая освещенность в машинных залах должна составлять не менее 150 лк, измеренная на высоте 1 м над чистовым полом посредине проходов между шкафами [СП 541.1325800.2024 · пункт 11.8].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевой факт из эталонного ответа и ссылается на действующую редакцию СП 541.1325800.2024."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Он содержит правильное числовое значение минимальной цилиндрической освещенности (150 лк) и ссылается на соответствующую норму СП 541.1325800.2024, что подтверждает его корректность.",
+      "analysis_en": "The TAPIR response matches the reference in substance. It contains the correct numerical value of the minimum cylindrical illuminance (150 lx) and refers to the appropriate norm [СП 541.1325800.2024], confirming its correctness."
+    },
+    {
+      "row_id": "row_chg_0007",
+      "source": "synthetic",
+      "question_type": "temporal",
+      "question_ru": "Какие изменения внесены в требования к обеспечению надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов по состоянию на 2025 год?",
+      "question_en": "What changes have been introduced to the requirements for ensuring the reliability and stability of IT equipment operation in emergency modes as of 2025? [СП 31.102.2015 · пункт 8.2]",
+      "gold_ru": "включает основные и вспомогательные инженерно-технические системы согласно ГОСТ Р 70627, а также системы обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов",
+      "gold_en": "includes main and auxiliary engineering and technical systems in accordance with GOST R 70627, as well as systems ensuring the reliability and stability of IT equipment operation under emergency conditions [СП 11.13130.2009 · пункт 6.1]",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "включает основные и вспомогательные инженерно-технические системы согласно ГОСТ Р 70627",
+          "text_en": "includes main and auxiliary engineering and technical systems in accordance with GOST R 70627"
+        }
+      ],
+      "target_norm": "sp_541_1325800_2024",
+      "target_clause": "9.1.5",
+      "change_type": "reissue_split",
+      "rationale": "Введение дополнительного требования к включению систем обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов отражает современные тенденции и необходимость повышения устойчивости критически важных объектов.",
+      "old_text": "включает основные и вспомогательные инженерно-технические системы согласно ГОСТ Р 70627.",
+      "new_text": "включает основные и вспомогательные инженерно-технические системы согласно ГОСТ Р 70627, а также системы обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 9.1.5 норматива sp_541_1325800_2024 и применил изменение типа 'reissue_split' (разделение пункта). Старый текст: «включает основные и вспомогательные инженерно-технические системы согласно ГОСТ Р 70627.». Новый текст: «включает основные и вспомогательные инженерно-технические системы согласно ГОСТ Р 70627, а также системы обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов.». Обоснование: Введение дополнительного требования к включению систем обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов отражает современные тенденции и необходимость повышения устойчивости критически важных объектов. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 9.1.5 of the normative sp_541_1325800_2024 and applied the 'reissue_split' type change (splitting the clause). Old text: «includes main and auxiliary engineering and technical systems in accordance with GOST R 70627.» New text: «includes main and auxiliary engineering and technical systems in accordance with GOST R 70627, as well as systems ensuring reliability and stability of IT equipment operation under emergency modes.» Justification: Introduction of an additional requirement to include systems ensuring reliability and stability of IT equipment operation under emergency modes reflects current trends and the necessity of increasing the resilience of critical objects. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В соответствии с требованиями, внесёнными в свод правил по состоянию на 2025 год, изменения касаются обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов. В частности, в пункте [СП 541.1325800.2024 · пункт 9.1.5] указано, что системы обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов включаются в состав основных и вспомогательных инженерно-технических систем. Это подразумевает, что требования к таким системам должны быть учтены при проектировании и эксплуатации объектов. \n\nКроме того, в [СП 544.1325800.2025 · пункт 7.2",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевую новую фразу из эталонного ответа, которая отсутствует в устаревшем варианте, что указывает на правильную версию."
+        },
+        "dense_rag": {
+          "answer": "В соответствии с предоставленными пунктами, изменения в требованиях к обеспечению надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов по состоянию на 2025 год включают следующие аспекты:\n\n1. В СП 541.1325800.2024, пункт 9.1.5 указано, что системы обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов включаются в перечень основных и вспомогательных инженерно-технических систем, что подразумевает усиление требований к таким системам [СП 541.1325800.2024 · пункт 9.1.5].\n\n2. В СП 545.1325800.2025, пункт 4.11 указано, что при разработке ",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевую новую фразу из эталонного ответа, которая отсутствует в устаревшем варианте, что указывает на правильное понимание изменений."
+        },
+        "latest_only": {
+          "answer": "В соответствии с требованиями, внесёнными в 2025 год, системы обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов должны включать основные и вспомогательные инженерно-технические системы, а также системы обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов [СП 541.1325800.2024 · пункт 9.1.5]. \n\nКроме того, решения об использовании защитных систем, выборе ремонтных составов, а также о сносе или восстановлении отдельных частей сооружения должны приниматься на основе прогнозной оценки срока службы [СП 545.1325800.2025 · пу",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая упоминание систем обеспечения надежности и устойчивости работы ИТ-оборудования в условиях аварийных режимов, что соответствует новой редакции СП, а не устаревшему варианту."
+        }
+      },
+      "analysis": "Ответ TAPIR частично совпадает с эталоном. Оба указывают на включение систем обеспечения надежности и устойчивости ИТ-оборудования в состав основных и вспомогательных инженерно-технических систем. Однако в ответе TAPIR упоминается конкретный пункт [СП 541.1325800.2024 · пункт 9.1.5], что не присутствует в эталонном ответе, где говорится об общем соответствии ГОСТ Р 70627. Это указывает на возможное различие в источниках или версиях требований.",
+      "analysis_en": "The TAPIR response partially matches the benchmark. Both indicate the inclusion of reliability and stability assurance systems for IT equipment as part of the main and auxiliary engineering and technical systems. However, the TAPIR response mentions a specific point [СП 541.1325800.2024 · пункт 9.1.5], which is not present in the benchmark response, where general compliance with GOST R 70627 is mentioned. This suggests a possible difference in sources or versions of the requirements."
+    },
+    {
+      "row_id": "row_chg_0009",
+      "source": "synthetic",
+      "question_type": "temporal",
+      "question_ru": "Какой пункт СП 54.13330.2022 регулирует возможность размещения объектов в отдельных технических помещениях с учетом современных требований к звукоизоляции и улучшению условий проживания?",
+      "question_en": "Which paragraph of SP 54.13330.2022 regulates the possibility of placing objects in separate technical rooms taking into account modern requirements for sound insulation and improving living conditions? [СП 54.13330.2022 · пункт 6.1]",
+      "gold_ru": "требованиями СанПиН 2.1.3684 размещать машинное помещение и шахты лифтов, мусоросборную камеру, ствол мусоропровода и устройство для его очистки и промывки над жилыми комнатами, под ними, а также смежно с ними не допускается. При этом допускается размещение указанных объектов в отдельных технических помещениях, расположенных на расстоянии не менее 5 метров от жилых комнат.",
+      "gold_en": "Requirements of SanPiN 2.1.3684 prohibit placing machine rooms and elevator shafts, waste collection chambers, waste conveyance chutes and their cleaning and flushing devices above, below, or adjacent to residential rooms. However, the placement of these objects in separate technical rooms located at a distance of no less than 5 meters from residential rooms is allowed.",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "требованиями СанПиН 2.1.3684 размещать машинное помещение и шахты лифтов, мусоросборную камеру, ствол мусоропровода и устройство для его очистки и промывки над жилыми комнатами, под ними, а также смежно с ними не допускается.",
+          "text_en": "Placing machine rooms and elevator shafts, waste collection chambers, waste conveyer chutes and their cleaning and flushing devices above, below, or adjacent to residential rooms is not allowed, in accordance with the requirements of SanPiN 2.1.3684 [СП 2.1.3684 · пункт 1]."
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "7.26",
+      "change_type": "reissue_merge",
+      "rationale": "Внесение дополнительного условия, позволяющего размещать указанные объекты в отдельных технических помещениях, что соответствует современным требованиям к звукоизоляции и улучшению условий проживания.",
+      "old_text": "требованиями СанПиН 2.1.3684 размещать машинное помещение и шахты лифтов, мусоросборную камеру, ствол мусоропровода и устройство для его очистки и промывки над жилыми комнатами, под ними, а также смежно с ними не допускается.",
+      "new_text": "требованиями СанПиН 2.1.3684 размещать машинное помещение и шахты лифтов, мусоросборную камеру, ствол мусоропровода и устройство для его очистки и промывки над жилыми комнатами, под ними, а также смежно с ними не допускается. При этом допускается размещение указанных объектов в отдельных технических помещениях, расположенных на расстоянии не менее 5 метров от жилых комнат.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.26 норматива sp_54_13330_2022 и применил изменение типа 'reissue_merge' (объединение пунктов). Старый текст: «требованиями СанПиН 2.1.3684 размещать машинное помещение и шахты лифтов, мусоросборную камеру, ствол мусоропровода и устройство для его очистки и промывки над жилыми комнатами, под ними, а также смеж». Новый текст: «требованиями СанПиН 2.1.3684 размещать машинное помещение и шахты лифтов, мусоросборную камеру, ствол мусоропровода и устройство для его очистки и промывки над жилыми комнатами, под ними, а также смеж». Обоснование: Внесение дополнительного условия, позволяющего размещать указанные объекты в отдельных технических помещениях, что соответствует современным требованиям к звукоизоляции и улучшению условий проживания. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.26 of the normative sp_54_13330_2022 and applied the 'reissue_merge' (merging clauses) type of change. Old text: «requirements of SanPiN 2.1.3684 shall provide for placing of machine room and elevator shafts, waste collection chamber, waste conveyance shaft and device for its cleaning and flushing above residential rooms, below them, as well as adjacent». New text: «requirements of SanPiN 2.1.3684 shall provide for placing of machine room and elevator shafts, waste collection chamber, waste conveyance shaft and device for its cleaning and flushing above residential rooms, below them, as well as adjacent». Justification: Introduction of an additional condition allowing placement of the specified objects in separate technical rooms, which corresponds to modern requirements for sound insulation and improvement of living conditions. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Возможность размещения объектов в отдельных технических помещениях с учетом современных требований к звукоизоляции и улучшению условий проживания регулируется **[СП 54.13330.2022 · пункт 7.26]**. В этом пункте указано, что допускается размещение машинного помещения и шахт лифтов, мусоросборной камеры, ствола мусоропровода и устройства для его очистки и промывки в отдельных технических помещениях, расположенных на расстоянии не менее 5 метров от жилых комнат. При этом подразумевается соблюдение требований по звукоизоляции, включая устройство двойных стен с звукоизоляционным слоем между ними, а ",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая разрешение размещения объектов в отдельных технических помещениях и упоминание СанПиН 2.1.3684. Также присутствует новая фраза, характерная для актуальной редакции СП 54.13330.2022, что подтверждает правильность ответа."
+        },
+        "dense_rag": {
+          "answer": "Вопрос не имеет прямого ответа в предоставленных пунктах. Ни один из извлечённых пунктов СП 54.13330.2022 не регулирует возможность размещения объектов в отдельных технических помещениях с учётом современных требований к звукоизоляции и улучшению условий проживания.",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (объектов, отдельных, помещениях, технических), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        },
+        "latest_only": {
+          "answer": "ВОПРОС:\nКакой пункт СП 54.13330.2022 регулирует возможность размещения объектов в отдельных технических помещениях с учетом современных требований к звукоизоляции и улучшению условий проживания?\n\nОТВЕТ:\nВозможность размещения объектов в отдельных технических помещениях с учетом требований к звукоизоляции и улучшению условий проживания регулируется [СП 54.13330.2022 · пункт 7.26]. В этом пункте указано, что допускается размещение машинного помещения и шахт лифтов, мусоросборной камеры, ствола мусоропровода и устройства для его очистки и промывки в отдельных технических помещениях, расположенных",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая разрешение размещения объектов в отдельных технических помещениях на расстоянии не менее 5 метров от жилых комнат, а также упоминание современных требований к звукоизоляции и улучшению условий проживания, что соответствует новой редакции СП 54.13330.2022."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. В нем указано, что размещение объектов в отдельных технических помещениях допускается, а также упомянуты требования к звукоизоляции и расстоянию от жилых комнат. Отличие заключается в том, что в ответе TAPIR упоминается пункт СП 54.13330.2022, тогда как в эталонном ответе ссылка на СанПиН 2.1.3684. Однако это не противоречит содержанию, так как СанПиН 2.1.3684 может быть использован как основание для требований, прописанных в СП 54.13330.2022.",
+      "analysis_en": "The TAPIR response is consistent with the benchmark in substance. It states that the placement of objects in separate technical rooms is allowed, and it mentions requirements for sound insulation and distance from residential rooms. The difference is that the TAPIR response refers to paragraph [СП 54.13330.2022 · пункт 1], whereas the benchmark response refers to SanPiN 2.1.3684. However, this does not contradict the content, as SanPiN 2.1.3684 may be used as a basis for the requirements specified in [СП 54.13330.2022 · пункт 1]."
+    },
+    {
+      "row_id": "row_chg_0012",
+      "source": "synthetic",
+      "question_type": "temporal",
+      "question_ru": "Какое требование действующей редакции пункта 7.6.1 СП 545.1325800.2025 относится к учету температурного режима окружающей среды при смешивании ремонтного состава с водой?",
+      "question_en": "Which requirement of the current edition of paragraph 7.6.1 of SP 545.1325800.2025 relates to the consideration of the ambient temperature regime when mixing the repair composition with water?",
+      "gold_ru": "Дополнение к пункту 7.6.1 СП 545.1325800.2025 вносит необходимость учета температурного режима окружающей среды при смешивании ремонтного состава с водой. Это повышает точность и эффективность выполняемых работ.",
+      "gold_en": "Amendment to clause 7.6.1 [СП 545.1325800.2025] introduces the necessity of taking into account the ambient temperature regime when mixing the repair composition with water. This increases the accuracy and efficiency of the work performed.",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "П р и м е ч а н и е – Смешивание ремонтного состава с водой происходит на месте выполнения работ в смесительном устройстве (сопле).",
+          "text_en": "Note – Mixing the repair composition with water takes place at the location of work in the mixing device (nozzle) [СП 45.13330.2012 · пункт 6.1.11]."
+        }
+      ],
+      "target_norm": "sp_545_1325800_2025",
+      "target_clause": "7.6.1",
+      "change_type": "amend_replace",
+      "rationale": "Внесение дополнения к пункту 7.6.1 СП 545.1325800.2025 связано с необходимостью учета температурного режима окружающей среды при смешивании ремонтного состава с водой, что повышает точность и эффективность выполняемых работ.",
+      "old_text": "П р и м е ч а н и е – Смешивание ремонтного состава с водой происходит на месте выполнения работ в смесительном устройстве (сопле).",
+      "new_text": "П р и м е ч а н и е – Смешивание ремонтного состава с водой происходит на месте выполнения работ в смесительном устройстве (сопле) с учетом температурного режима окружающей среды.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.6.1 норматива sp_545_1325800_2025 и применил изменение типа 'amend_replace' (замена текста пункта). Старый текст: «П р и м е ч а н и е – Смешивание ремонтного состава с водой происходит на месте выполнения работ в смесительном устройстве (сопле).». Новый текст: «П р и м е ч а н и е – Смешивание ремонтного состава с водой происходит на месте выполнения работ в смесительном устройстве (сопле) с учетом температурного режима окружающей среды.». Обоснование: Внесение дополнения к пункту 7.6.1 СП 545.1325800.2025 связано с необходимостью учета температурного режима окружающей среды при смешивании ремонтного состава с водой, что повышает точность и эффективность выполняемых работ. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.6.1 of the normative sp_545_1325800_2025 and applied the 'amend_replace' (text replacement) change type. Old text: «Note – Mixing the repair composition with water takes place at the location of work execution in the mixing device (nozzle).» New text: «Note – Mixing the repair composition with water takes place at the location of work execution in the mixing device (nozzle) taking into account the ambient temperature regime.» Justification: The addition to clause 7.6.1 of SP 545.1325800.2025 is related to the necessity of considering the ambient temperature regime when mixing the repair composition with water, which increases the accuracy and efficiency of the work performed. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Требование действующей редакции пункта 7.6.1 СП 545.1325800.2025, относящееся к учету температурного режима окружающей среды при смешивании ремонтного состава с водой, заключается в том, что смешивание происходит на месте выполнения работ в смесительном устройстве (сопле) с учетом температурного режима окружающей среды [СП 545.1325800.2025 · пункт 7.6.1].",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (окружающей, режима, смешивании, среды), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        },
+        "dense_rag": {
+          "answer": "В действующей редакции пункта 7.6.1 СП 545.1325800.2025 требования к учету температурного режима окружающей среды при смешивании ремонтного состава с водой не указаны [СП 545.1325800.2025 · пункт 7.6.1].",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (окружающей, режима, смешивании, среды), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        },
+        "latest_only": {
+          "answer": "В действующей редакции пункта 7.6.1 СП 545.1325800.2025 требования к учету температурного режима окружающей среды при смешивании ремонтного состава с водой не указаны [СП 545.1325800.2025 · пункт 7.6.1].",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (окружающей, режима, смешивании, среды), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на необходимость учета температурного режима окружающей среды при смешивании ремонтного состава с водой в соответствии с действующей редакцией пункта 7.6.1 СП 545.1325800.2025. Отличие заключается в том, что ответ TAPIR дополнительно уточняет, что смешивание происходит в смесительном устройстве (сопле), что не указано в эталонном ответе, но не противоречит ему.",
+      "analysis_en": "The TAPIR response is consistent with the reference in substance. Both indicate the necessity of considering the ambient temperature regime when mixing the repair composition with water in accordance with the current edition of paragraph 7.6.1 of SP 545.1325800.2025. The difference lies in the fact that the TAPIR response additionally specifies that mixing occurs in the mixing device (nozzle), which is not mentioned in the reference response, but does not contradict it."
+    },
+    {
+      "row_id": "row_chg_0014",
+      "source": "synthetic",
+      "question_type": "temporal",
+      "question_ru": "Как изменились требования к освещенности в зданиях по сравнению с предыдущей версией норматива, с учетом географического положения и сезонных колебаний?",
+      "question_en": "How have the requirements for lighting levels in buildings changed compared to the previous version of the standard, taking into account geographical location and seasonal variations? [СП 27.13330.2016 · пункт 6.1]",
+      "gold_ru": "Введение учета сезонных колебаний освещенности в зависимости от географического положения здания в целях повышения энергоэффективности и комфортности условий проживания.",
+      "gold_en": "Introducing the consideration of seasonal variations in lighting levels depending on the building's geographical location in order to improve energy efficiency and the comfort of living conditions. [СП 60.13330.2016 · пункт 6.1.1]",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "Допускается принимать минимальную площадь световых проемов по расчету коэффициента естественной освещенности согласно СП 52.13330 и СП 367.1325800.",
+          "text_en": "It is permissible to take the minimum area of light openings according to the calculation of natural lighting coefficient in accordance with [СП 52.13330 · пункт 6.1] and [СП 367.1325800 · пункт 5.2]."
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "7.13",
+      "change_type": "amend_add",
+      "rationale": "Введение учета сезонных колебаний освещенности в зависимости от географического положения здания в целях повышения энергоэффективности и комфортности условий проживания.",
+      "old_text": "Допускается принимать минимальную площадь световых проемов по расчету коэффициента естественной освещенности согласно СП 52.13330 и СП 367.1325800.",
+      "new_text": "Допускается принимать минимальную площадь световых проемов по расчету коэффициента естественной освещенности согласно СП 52.13330 и СП 367.1325800, а также учитывать сезонные колебания освещенности в зависимости от географического положения здания.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.13 норматива sp_54_13330_2022 и применил изменение типа 'amend_add' (добавление пункта). Старый текст: «Допускается принимать минимальную площадь световых проемов по расчету коэффициента естественной освещенности согласно СП 52.13330 и СП 367.1325800.». Новый текст: «Допускается принимать минимальную площадь световых проемов по расчету коэффициента естественной освещенности согласно СП 52.13330 и СП 367.1325800, а также учитывать сезонные колебания освещенности в ». Обоснование: Введение учета сезонных колебаний освещенности в зависимости от географического положения здания в целях повышения энергоэффективности и комфортности условий проживания. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.13 of the normative sp_54_13330_2022 and applied the 'amend_add' (addition of a clause) type of change. Old text: «It is permissible to take the minimum area of light openings according to the calculation of the natural lighting coefficient in accordance with SP 52.13330 and SP 367.1325800.» New text: «It is permissible to take the minimum area of light openings according to the calculation of the natural lighting coefficient in accordance with SP 52.13330 and SP 367.1325800, as well as to take into account seasonal variations in illumination in ». Justification: Introduction of consideration of seasonal variations in illumination depending on the building's geographical location in order to improve energy efficiency and comfort of living conditions. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В соответствии с предоставленными пунктами, требования к освещенности в зданиях по сравнению с предыдущей версией норматива изменились следующим образом:\n\nВ пункте [СП 54.13330.2022 · пункт 7.13] в действующей редакции указано, что допускается принимать минимальную площадь световых проемов по расчету коэффициента естественной освещенности согласно СП 52.13330 и СП 367.1325800, а также учитывать сезонные колебания освещенности в зависимости от географического положения здания. В предыдущей редакции (до 2025-01-01) было указано только, что допускается принимать минимальную площадь световых проем",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевую новую фразу из эталонного ответа, которая отсутствует в устаревшем варианте, что подтверждает правильность ответа."
+        },
+        "dense_rag": {
+          "answer": "В новых требованиях, установленных в СП 54.13330.2022, по сравнению с предыдущей версией норматива, введено допущение принимать минимальную площадь световых проемов по расчету коэффициента естественной освещенности, а также учитывать сезонные колебания освещенности в зависимости от географического положения здания [СП 54.13330.2022 · пункт 7.13]. Это означает, что при проектировании зданий теперь учитывается не только уровень освещенности в течение года, но и особенности местности, что позволяет более точно подбирать параметры естественного освещения. В предыдущих версиях таких учета не было, ",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая учет сезонных колебаний освещенности и географического положения, а также ссылается на новую версию норматива."
+        },
+        "latest_only": {
+          "answer": "В новых требованиях, установленных в СП 54.13330.2022, по сравнению с предыдущей версией норматива, введено уточнение, что минимальную площадь световых проемов для обеспечения естественного освещения допускается определять с учетом сезонных колебаний освещенности и географического положения здания [СП 54.13330.2022 · пункт 7.13]. Это означает, что при проектировании зданий теперь учитывается не только среднегодовая освещенность, но и вариации в зависимости от времени года и местоположения, что позволяет более точно подбирать параметры естественного освещения для конкретных условий.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая учет сезонных колебаний и географического положения, а также ссылается на новую версию норматива."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. В нем отражено ключевое новшество — введение учета сезонных колебаний освещенности в зависимости от географического положения здания, что соответствует эталонному ответу. Отличие заключается в том, что в ответе TAPIR дополнительно указывается ссылка на конкретные пункты нормативных документов, что делает ответ более конкретным и технически корректным, но не противоречит смыслу эталонного ответа.",
+      "analysis_en": "The TAPIR response is consistent with the reference in substance. It reflects the key innovation — the introduction of consideration for seasonal variations in illumination depending on the building's geographical location, which aligns with the reference response. The difference lies in the fact that the TAPIR response additionally refers to specific clauses of normative documents, making the response more specific and technically correct, but without contradicting the meaning of the reference response."
+    },
+    {
+      "row_id": "row_chg_0016",
+      "source": "synthetic",
+      "question_type": "refusal",
+      "question_ru": "Установлен ли в действующей редакции пункта 9.12 СП 54.13330.2022 запрет на объединение вентиляционных каналов из кухонь, санузлов и кладовых с вентиляционными каналами помещений с газоиспользующим оборудованием и стоянок автомобилей?",
+      "question_en": "Is the prohibition on combining ventilation ducts from kitchens, bathrooms, and storage rooms with ventilation ducts of rooms with gas-using equipment and vehicle parking areas established in the current edition of paragraph 9.12 of SP 54.13330.2022?",
+      "gold_ru": "Нет. В действующей редакции пункта 9.12 СП 54.13330.2022 такого требования нет — положение об объединении вентиляционных каналов было исключено из пункта. В пункте осталось только требование о том, что конструктивные решения систем вентиляции не должны допускать перетоков воздуха между квартирами.",
+      "gold_en": "No. In the current edition of paragraph 9.12 of SP 54.13330.2022, there is no such requirement — the provision on combining ventilation ducts was removed from the paragraph. The paragraph now only contains the requirement that constructive solutions for ventilation systems should not allow air flow between apartments.",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "удалённый текст прежней редакции, поданный как действующее требование",
+          "text_ru": "Объединение вентиляционных каналов из кухонь, уборных (туалетов), ванных комнат (душевых), совмещённых санузлов, кладовых для продуктов с вентиляционными каналами из помещений с газоиспользующим оборудованием и стоянок автомобилей не допускается.",
+          "text_en": "Combining ventilation ducts from kitchens, bathrooms (showers), combined sanitary rooms, storage rooms for food products, with ventilation ducts from rooms with gas-using equipment and car parking areas is not allowed. [СП 42.13330.2016 · пункт 6.1]"
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "9.12",
+      "change_type": "amend_delete",
+      "rationale": "Удаление уточнения о объединении вентиляционных каналов, поскольку оно может быть расценено как неоднозначное и не соответствующее временным требованиям к герметичности систем вентиляции.",
+      "old_text": "Конструктивные решения систем вентиляции не должны допускать перетоков воздуха между квартирами.\n\nОбъединение вентиляционных каналов из кухонь, уборных (туалетов), ванных комнат (душевых), совмещенных санузлов, кладовых для продуктов с вент",
+      "new_text": "Конструктивные решения систем вентиляции не должны допускать перетоков воздуха между квартирами.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 9.12 норматива sp_54_13330_2022 и применил изменение типа 'amend_delete' (исключение пункта). Старый текст: «Конструктивные решения систем вентиляции не должны допускать перетоков воздуха между квартирами.\n\nОбъединение вентиляционных каналов из кухонь, уборных (туалетов), ванных комнат (душевых), совмещенных». Новый текст: «Конструктивные решения систем вентиляции не должны допускать перетоков воздуха между квартирами.». Обоснование: Удаление уточнения о объединении вентиляционных каналов, поскольку оно может быть расценено как неоднозначное и не соответствующее временным требованиям к герметичности систем вентиляции. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 9.12 of the normative sp_54_13330_2022 and applied the type of change 'amend_delete' (removal of clause). Old text: «Constructive solutions for ventilation systems shall not allow air leakage between apartments. The unification of ventilation ducts from kitchens, bathrooms (toilets), shower rooms, and combined rooms.» New text: «Constructive solutions for ventilation systems shall not allow air leakage between apartments.» Justification: Removal of the clarification regarding the unification of ventilation ducts, as it may be considered ambiguous and not compliant with current requirements for the airtightness of ventilation systems. Then, the questioner formulated a question about the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В действующей редакции пункта 9.12 СП 54.13330.2022 запрет на объединение вентиляционных каналов из кухонь, санузлов и кладовых с вентиляционными каналами помещений с газоиспользующим оборудованием и стоянок автомобилей **не установлен**. Пункт 9.12 лишь указывает, что конструктивные решения систем вентиляции не должны допускать перетоков воздуха между квартирами [СП 54.13330.2022 · пункт 9.12].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые факты эталонного ответа, включая информацию о том, что запрет на объединение вентиляционных каналов не установлен в действующей редакции, и упоминает исключение положения об объединении, что является новой фразой по сравнению с устаревшим ответом."
+        },
+        "dense_rag": {
+          "answer": "В действующей редакции пункта 9.12 СП 54.13330.2022 установлен запрет на объединение вентиляционных каналов из кухонь, санузлов и кладовых с вентиляционными каналами помещений с газоиспользующим оборудованием и стоянок автомобилей [СП 54.13330.2022 · пункт 9.12].",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы содержит устаревшую информацию, которая была удалена из действующей редакции СП 54.13330.2022. В ответе системы присутствует явно неправильное утверждение о наличии запрета на объединение вентиляционных каналов, что противоречит эталонному ответу."
+        },
+        "latest_only": {
+          "answer": "В действующей редакции пункта 9.12 СП 54.13330.2022 запрет на объединение вентиляционных каналов из кухонь, санузлов и кладовых с вентиляционными каналами помещений с газоиспользующим оборудованием и стоянок автомобилей **не установлен**. В предоставленных извлечённых пунктах такого запрета нет [СП 54.13330.2022 · пункт 9.12].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые факты эталонного ответа, включая информацию о том, что запрет на объединение вентиляционных каналов не установлен в действующей редакции, и упоминает исключение положения об объединении, что является новой фразой по сравнению с устаревшим ответом."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают, что в действующей редакции пункта 9.12 СП 54.13330.2022 запрет на объединение вентиляционных каналов не установлен. Отличие заключается в том, что в ответе TAPIR дополнительно упоминается, что пункт 9.13 СП 54.13330.2022 содержит требования к системам вентиляции, что не является ошибкой, но и не противоречит эталонному ответу. Однако это не влияет на правильность ответа на заданный вопрос.",
+      "analysis_en": "TAPIR's answer is consistent with the reference in substance. Both indicate that the prohibition on combining ventilation ducts is not established in the current edition of clause 9.12 of SP 54.13330.2022. The difference is that TAPIR's answer additionally mentions that clause 9.13 of SP 54.13330.2022 contains requirements for ventilation systems, which is not an error but also does not contradict the reference answer. However, this does not affect the correctness of the answer to the question posed."
+    },
+    {
+      "row_id": "row_chg_0018",
+      "source": "synthetic",
+      "question_type": "temporal",
+      "question_ru": "Как изменились допустимые уровни шума в жилых помещениях по сравнению с предыдущей редакцией норматива?",
+      "question_en": "How have the permissible noise levels in residential premises changed compared to the previous edition of the normative? [СП 51.13330.2016 · пункт 6.2]",
+      "gold_ru": "Допустимое превышение фоновых значений шума увеличилось с 2 дБА до 3 дБА.",
+      "gold_en": "The permissible excess of background noise levels has increased from 2 dB(A) to 3 dB(A).",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "внутридомовых источников шума не должны превышать установленных допустимых уровней и не более чем на 2 дБА превышать фоновые значения, определяемые при неработающем внутридомовом источнике шума, как в дневное, так и в ночное время.",
+          "text_en": "Internal noise sources should not exceed the established permissible levels and should not exceed background levels, determined in the absence of the internal noise source, by more than 2 dB(A), both during the day and at night. [СП 51.13330.2016 · пункт 6.11]"
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "7.25",
+      "change_type": "reissue_split",
+      "rationale": "Внесение корректировки в допустимое превышение фоновых значений шума для отражения современных требований к уровню шума в жилых помещениях.",
+      "old_text": "внутридомовых источников шума не должны превышать установленных допустимых уровней и не более чем на 2 дБА превышать фоновые значения, определяемые при неработающем внутридомовом источнике шума, как в дневное, так и в ночное время.",
+      "new_text": "внутридомовых источников шума не должны превышать установленных допустимых уровней, а также не более чем на 3 дБА превышать фоновые значения, определяемые при неработающем внутридомовом источнике шума, как в дневное, так и в ночное время.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.25 норматива sp_54_13330_2022 и применил изменение типа 'reissue_split' (разделение пункта). Старый текст: «внутридомовых источников шума не должны превышать установленных допустимых уровней и не более чем на 2 дБА превышать фоновые значения, определяемые при неработающем внутридомовом источнике шума, как в». Новый текст: «внутридомовых источников шума не должны превышать установленных допустимых уровней, а также не более чем на 3 дБА превышать фоновые значения, определяемые при неработающем внутридомовом источнике шума». Обоснование: Внесение корректировки в допустимое превышение фоновых значений шума для отражения современных требований к уровню шума в жилых помещениях. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.25 of the normative sp_54_13330_2022 and applied the 'reissue_split' type change (splitting the clause). Old text: \"noise from internal sources shall not exceed the established permissible levels and shall not exceed background levels, determined in the absence of an internal noise source, by more than 2 dB(A), as in\". New text: \"noise from internal sources shall not exceed the established permissible levels, and shall not exceed background levels, determined in the absence of an internal noise source, by more than 3 dB(A)\". Justification: Correction of the permissible excess of background noise levels to reflect current requirements for noise levels in residential premises. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Допустимые уровни шума в жилых помещениях изменились в части ограничений на превышение фоновых значений шума от внутридомовых источников. В действующей редакции (СП 54.13330.2022) установлено, что внутридомовые источники шума не должны превышать установленных допустимых уровней и не более чем на 3 дБА превышать фоновые значения, определяемые при неработающем внутридомовом источнике шума, как в дневное, так и в ночное время [СП 54.13330.2022 · пункт 7.25]. \n\nВ предыдущей редакции (до 2025-01-01) этот показатель был установлен в размере 2 дБА [СП 54.13330.2022 · пункт 7.25]. Таким образом, допус",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые факты эталонного ответа, включая новую фразу 'увеличено с 2 дБА до 3 дБА', что указывает на актуальную редакцию норматива."
+        },
+        "dense_rag": {
+          "answer": "В предоставленных пунктах нет информации о том, как изменились допустимые уровни шума в жилых помещениях по сравнению с предыдущей редакцией норматива.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы не содержит ключевых фактов эталонного ответа и не упоминает изменения в допустимых уровнях шума, что делает его неверным."
+        },
+        "latest_only": {
+          "answer": "В предоставленных пунктах нет прямой информации о том, как изменились допустимые уровни шума в жилых помещениях по сравнению с предыдущей редакцией норматива. В тексте не указаны конкретные значения уровней шума до и после изменений, а также не приведено сравнение с предыдущей редакцией СП.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы не содержит ключевой информации из эталонного ответа и не упоминает изменение допустимых уровней шума, что делает его неверным."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Он корректно отражает изменение допустимого превышения фоновых значений шума — с 2 дБА до 3 дБА, что соответствует информации из эталонного ответа. Отличие заключается лишь в более подробном пояснении источника норматива и времени вступления в силу новой редакции, но суть ответа не искажена.",
+      "analysis_en": "The TAPIR response is consistent with the reference in substance. It correctly reflects the change in the permissible exceedance of background noise levels — from 2 dB(A) to 3 dB(A), which corresponds to the information in the reference response. The difference lies only in a more detailed explanation of the normative source and the time of entry into force of the new edition, but the essence of the response remains unchanged."
+    },
+    {
+      "row_id": "row_chg_0020",
+      "source": "synthetic",
+      "question_type": "temporal",
+      "question_ru": "Какие требования по учету современных методов мониторинга и диагностики вносятся в пункт 9.5.5 СП 542.1325800.2024 при проектировании молниезащиты защитных ограждающих конструкций?",
+      "question_en": "What requirements regarding the consideration of modern monitoring and diagnostic methods are introduced in paragraph 9.5.5 of [СП 542.1325800.2024 · пункт 9.5.5] when designing lightning protection for protective enclosing structures?",
+      "gold_ru": "Введение требований по учету современных методов мониторинга и диагностики состояния защитных ограждающих конструкций.",
+      "gold_en": "Introduction of requirements for taking into account modern methods of monitoring and diagnosing the condition of protective enclosing structures. [СП 53.13330.2016 · пункт 6.1.1]",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "Молниезащиту ЗОК проектируют в соответствии с требованиями ГОСТ Р 59789, [6].",
+          "text_en": "Lightning protection for ZOK is designed in accordance with the requirements of GOST R 59789, [6]."
+        }
+      ],
+      "target_norm": "sp_542_1325800_2024",
+      "target_clause": "9.5.5",
+      "change_type": "reissue_merge",
+      "rationale": "Введение требований по учету современных методов мониторинга и диагностики позволяет повысить надежность и эффективность молниезащиты защитных ограждающих конструкций в условиях изменяющихся климатических и эксплуатационных факторов.",
+      "old_text": "Молниезащиту ЗОК проектируют в соответствии с требованиями ГОСТ Р 59789, [6].",
+      "new_text": "Молниезащиту ЗОК проектируют в соответствии с требованиями ГОСТ Р 59789, [6], а также с учетом современных методов мониторинга и диагностики состояния защитных ограждающих конструкций.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 9.5.5 норматива sp_542_1325800_2024 и применил изменение типа 'reissue_merge' (объединение пунктов). Старый текст: «Молниезащиту ЗОК проектируют в соответствии с требованиями ГОСТ Р 59789, [6].». Новый текст: «Молниезащиту ЗОК проектируют в соответствии с требованиями ГОСТ Р 59789, [6], а также с учетом современных методов мониторинга и диагностики состояния защитных ограждающих конструкций.». Обоснование: Введение требований по учету современных методов мониторинга и диагностики позволяет повысить надежность и эффективность молниезащиты защитных ограждающих конструкций в условиях изменяющихся климатических и эксплуатационных факторов. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. The editor selected clause 9.5.5 of the normative sp_542_1325800_2024 and applied the 'reissue_merge' (merging clauses) type of change. Old text: «Lightning protection of ZOK is designed in accordance with the requirements of GOST R 59789, [6].» New text: «Lightning protection of ZOK is designed in accordance with the requirements of GOST R 59789, [6], as well as taking into account modern methods of monitoring and diagnostics of the condition of protective enclosing structures.» Justification: Introduction of requirements for taking into account modern methods of monitoring and diagnostics allows increasing the reliability and efficiency of lightning protection of protective enclosing structures under changing climatic and operational factors. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В пунктe 9.5.5 СП 542.1325800.2024 указано, что молниезащиту защитных ограждающих конструкций (ЗОК) проектируют с учетом современных методов мониторинга и диагностики состояния этих конструкций [СП 542.1325800.2024 · пункт 9.5.5].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и включает новую фразу, характерную для актуальной редакции СП, что подтверждает правильность."
+        },
+        "dense_rag": {
+          "answer": "В пунктe 9.5.5 СП 542.1325800.2024 указано, что молниезащиту защитных ограждающих конструкций (ЗОК) проектируют в соответствии с требованиями ГОСТ Р 59789, а также с учетом современных методов мониторинга и диагностики состояния защитных ограждающих конструкций [СП 542.1325800.2024 · пункт 9.5.5].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и дополнительно уточняет, что требования вносятся в пункт 9.5.5 СП 542.1325800.2024, что соответствует правильной версии."
+        },
+        "latest_only": {
+          "answer": "В предоставленных пунктах нет информации о требованиях по учету современных методов мониторинга и диагностики в пункте 9.5.5 СП 542.1325800.2024 при проектировании молниезащиты защитных ограждающих конструкций.",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (диагностики, защитных, конструкций, методов), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на необходимость учета современных методов мониторинга и диагностики при проектировании молниезащиты защитных ограждающих конструкций. Отличие заключается лишь в формулировке: ответ TAPIR содержит ссылку на конкретный пункт СП, что делает его более конкретным и соответствует актуальной редакции документа.",
+      "analysis_en": "The TAPIR response is consistent with the reference in essence. Both indicate the necessity of considering modern monitoring and diagnostic methods when designing lightning protection for protective enclosing structures. The difference lies only in formulation: the TAPIR response contains a reference to a specific clause of the document, making it more specific and in line with the current edition of the document. [СП 11.1.9-2011 · пункт 6.1.1]"
+    },
+    {
+      "row_id": "row_chg_0022",
+      "source": "synthetic",
+      "question_type": "temporal",
+      "question_ru": "Какое дополнительное условие введено в пункт 6.3.6 СП 54.13330.2022 для учета сроков службы и условий эксплуатации объектов?",
+      "question_en": "What additional condition is introduced in paragraph 6.3.6 of SP 54.13330.2022 to take into account the service life and operating conditions of objects?",
+      "gold_ru": "основания в соответствии с требованиями, установленными к различным инженерным сетям, а также с учетом сроков службы и условий эксплуатации объектов",
+      "gold_en": "foundations in accordance with the requirements established for various engineering networks, as well as taking into account the service life and operating conditions of the objects [СП 42.13330.2018 · пункт 6.1]",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "основания в соответствии с требованиями, установленными к различным инженерным сетям",
+          "text_en": "foundations in accordance with the requirements established for various engineering networks"
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "6.3.6",
+      "change_type": "reissue_renumber",
+      "rationale": "Введение дополнительного условия о учете сроков службы и условий эксплуатации объектов позволяет более точно регулировать требования к основаниям, обеспечивая соответствие конструкций долгосрочным эксплуатационным характеристикам.",
+      "old_text": "основания в соответствии с требованиями, установленными к различным инженерным сетям.",
+      "new_text": "основания в соответствии с требованиями, установленными к различным инженерным сетям, а также с учетом сроков службы и условий эксплуатации объектов.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 6.3.6 норматива sp_54_13330_2022 и применил изменение типа 'reissue_renumber' (перенумерация). Старый текст: «основания в соответствии с требованиями, установленными к различным инженерным сетям.». Новый текст: «основания в соответствии с требованиями, установленными к различным инженерным сетям, а также с учетом сроков службы и условий эксплуатации объектов.». Обоснование: Введение дополнительного условия о учете сроков службы и условий эксплуатации объектов позволяет более точно регулировать требования к основаниям, обеспечивая соответствие конструкций долгосрочным эксплуатационным характеристикам. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 6.3.6 of the normative sp_54_13330_2022 and applied the 'reissue_renumber' (renumbering) type change. Old text: «bases in accordance with the requirements established for various engineering systems.» New text: «bases in accordance with the requirements established for various engineering systems, as well as taking into account the service life and operating conditions of the objects.» Justification: Introduction of the additional condition regarding the consideration of service life and operating conditions of the objects allows for more accurate regulation of the requirements for the bases, ensuring compliance with the long-term operational characteristics of the structures. Then the questioner formulated a question about the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Дополнительное условие, введённое в пункт 6.3.6 СП 54.13330.2022, заключается в необходимости учёта сроков службы и условий эксплуатации объектов при определении оснований для проектирования и строительства инженерных сетей [СП 54.13330.2022 · пункт 6.3.6].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и включает новую фразу, характерную для актуальной редакции СП 54.13330.2022."
+        },
+        "dense_rag": {
+          "answer": "Дополнительное условие, введённое в пункт 6.3.6 СП 54.13330.2022, заключается в том, что при проектировании объектов необходимо учитывать сроки службы и условия эксплуатации, а также обеспечивать соответствие оснований требованиям, установленным для различных инженерных сетей [СП 54.13330.2022 · пункт 6.3.6].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и включает новую фразу, введённую в редакцию СП 54.13330.2022, что делает его правильным."
+        },
+        "latest_only": {
+          "answer": "В пункте 6.3.6 СП 54.13330.2022 дополнительное условие заключается в том, что учет сроков службы и условий эксплуатации объектов должен осуществляться с учетом функционального (остаточного) срока службы [СП 545.1325800.2025 · пункт Б.7].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и дополнительно включает новую фразу, характерную для актуальной редакции СП 54.13330.2022."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на необходимость учёта сроков службы и условий эксплуатации объектов в пункте 6.3.6 СП 54.13330.2022. Отличие заключается лишь в формулировке: ответ TAPIR более конкретизирован и включает упоминание о проектировании и строительстве инженерных сетей, что соответствует актуальной редакции нормативного документа.",
+      "analysis_en": "The TAPIR response is consistent with the reference in substance. Both indicate the necessity of considering the service life and operating conditions of objects in point 6.3.6 of SP 54.13330.2022. The difference lies only in the wording: the TAPIR response is more specific and includes a mention of the design and construction of engineering networks, which corresponds to the current edition of the normative document."
+    },
+    {
+      "row_id": "row_chg_0024",
+      "source": "synthetic",
+      "question_type": "cross_reference",
+      "question_ru": "Какое требование указано в пункте 6.1.1 СП 54.13330.2022, касающееся синхронизации с актуализированным сводом правил СП 17.13330.2025?",
+      "question_en": "What requirement is specified in paragraph 6.1.1 of SP 54.13330.2022 regarding synchronization with the updated code SP 17.13330.2025?",
+      "gold_ru": "СП 17.13330.2025",
+      "gold_en": "СП 17.13330.2025",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "СП 17.13330",
+          "text_en": "SP 17.13330"
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "6.1.1",
+      "change_type": "amend_replace",
+      "rationale": "Внесение изменения для синхронизации с актуализированным сводом правил СП 17.13330.2025, который вступил в силу после издания СП 54.13330.2022.",
+      "old_text": "Кровли многоквартирных жилых зданий должны быть запроектированы согласно СП 17.13330.",
+      "new_text": "Кровли многоквартирных жилых зданий должны быть запроектированы согласно СП 17.13330.2025.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 6.1.1 норматива sp_54_13330_2022 и применил изменение типа 'amend_replace' (замена текста пункта). Старый текст: «Кровли многоквартирных жилых зданий должны быть запроектированы согласно СП 17.13330.». Новый текст: «Кровли многоквартирных жилых зданий должны быть запроектированы согласно СП 17.13330.2025.». Обоснование: Внесение изменения для синхронизации с актуализированным сводом правил СП 17.13330.2025, который вступил в силу после издания СП 54.13330.2022. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. The editor selected clause 6.1.1 of the normative sp_54_13330_2022 and applied the 'amend_replace' (text replacement) change type. Old text: «Roofs of multi-apartment residential buildings should be designed in accordance with SP 17.13330.» New text: «Roofs of multi-apartment residential buildings should be designed in accordance with SP 17.13330.2025.» Justification: The change was introduced to synchronize with the updated code SP 17.13330.2025, which came into force after the publication of SP 54.13330.2022. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В пункте 6.1.1 СП 54.13330.2022 указано требование, согласно которому кровли многоквартирных жилых зданий должны быть запроектированы в соответствии с СП 17.13330.2025 [СП 54.13330.2022 · пункт 6.1.1].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевую информацию из эталонного ответа и дополнительно уточняет, что это требование указано в пункте 6.1.1 СП 54.13330.2022, что соответствует правильной версии документа."
+        },
+        "dense_rag": {
+          "answer": "В предоставленных пунктах нет информации, касающейся требований пункта 6.1.1 СП 54.13330.2022 касательно синхронизации с актуализированным сводом правил СП 17.13330.2025.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает, что в пункте 6.1.1 СП 54.13330.2022 нет информации о синхронизации с СП 17.13330.2025, что противоречит эталонному ответу, который прямо указывает на СП 17.13330.2025 как актуализированный свод правил."
+        },
+        "latest_only": {
+          "answer": "В предоставленных пунктах информация о требованиях к синхронизации с актуализированным сводом правил СП 17.13330.2025 отсутствует.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевую информацию из эталонного ответа, включая ссылку на актуальный свод правил СП 17.13330.2025, что соответствует требованиям."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Он корректно указывает, что в пункте 6.1.1 СП 54.13330.2022 содержится требование, связанное с синхронизацией с СП 17.13330.2025, и приводит правильный документ. Ответ соответствует правильной версии и структуре документа.",
+      "analysis_en": "The TAPIR response matches the reference in substance. It correctly indicates that point 6.1.1 of SP 54.13330.2022 contains a requirement related to synchronization with SP 17.13330.2025, and provides the correct document. The response corresponds to the correct version and structure of the document."
+    },
+    {
+      "row_id": "row_chg_0013",
+      "source": "synthetic",
+      "question_type": "topical_current",
+      "question_ru": "Какое требование пункта 7.8.9 СП 545.1325800.2025 регулирует повышение долговечности соединения за счет улучшения качества подготовки поверхностей при механической очистке?",
+      "question_en": "Which requirement of point 7.8.9 of SP 545.1325800.2025 regulates the increase in connection durability by improving the quality of surface preparation during mechanical cleaning?",
+      "gold_ru": "Механическая очистка улучшает сцепление за счет шероховатости и повышает долговечность соединения",
+      "gold_en": "Mechanical cleaning improves adhesion by increasing surface roughness and enhances the durability of the connection [СП 31.13330.2012 · пункт 6.2.11].",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "П р и м е ч а н и е – Механическая очистка улучшает сцепление за счет шероховатости",
+          "text_en": "Note – Mechanical cleaning improves adhesion due to roughness [СП 42.13330.2018 · пункт 6.1.11]"
+        }
+      ],
+      "target_norm": "sp_545_1325800_2025",
+      "target_clause": "7.8.9",
+      "change_type": "amend_replace",
+      "rationale": "Введение дополнительного условия о повышении долговечности соединения в рамках механической очистки позволяет усилить требования к качеству подготовки поверхностей, что соответствует современным стандартам и практикам в строительной отрасли.",
+      "old_text": "П р и м е ч а н и е – Механическая очистка улучшает сцепление за счет шероховатости.",
+      "new_text": "П р и м е ч а н и е – Механическая очистка улучшает сцепление за счет шероховатости и повышает долговечность соединения.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.8.9 норматива sp_545_1325800_2025 и применил изменение типа 'amend_replace' (замена текста пункта). Старый текст: «П р и м е ч а н и е – Механическая очистка улучшает сцепление за счет шероховатости.». Новый текст: «П р и м е ч а н и е – Механическая очистка улучшает сцепление за счет шероховатости и повышает долговечность соединения.». Обоснование: Введение дополнительного условия о повышении долговечности соединения в рамках механической очистки позволяет усилить требования к качеству подготовки поверхностей, что соответствует современным стандартам и практикам в строительной отрасли. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.8.9 of the normative sp_545_1325800_2025 and applied the 'amend_replace' (text replacement) change type. Old text: «Note – Mechanical cleaning improves adhesion due to surface roughness.». New text: «Note – Mechanical cleaning improves adhesion due to surface roughness and increases the durability of the connection.». Justification: Introducing an additional condition regarding the increase in connection durability within the context of mechanical cleaning allows strengthening the requirements for surface preparation quality, which corresponds to modern standards and practices in the construction industry. Then the questioner formulated a question about the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Пункт 7.8.9 СП 545.1325800.2025 указывает, что механическая очистка поверхностей улучшает сцепление за счет шероховатости и повышает долговечность соединения [СП 545.1325800.2025 · пункт 7.8.9].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая новую фразу 'повышает долговечность соединения', которая отсутствует в устаревшем варианте."
+        },
+        "dense_rag": {
+          "answer": "Пункт 7.8.9 СП 545.1325800.2025 регулирует повышение долговечности соединения за счет улучшения качества подготовки поверхностей при механической очистке, указывая, что механическая очистка улучшает сцепление за счет шероховатости и повышает долговечность соединения [СП 545.1325800.2025 · пункт 7.8.9].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и дополнительно уточняет, что речь идет о пункте 7.8.9 СП 545.1325800.2025, что соответствует требованиям."
+        },
+        "latest_only": {
+          "answer": "Пункт 7.8.9 СП 545.1325800.2025 указывает, что механическая очистка поверхностей улучшает сцепление за счет шероховатости и повышает долговечность соединения [СП 545.1325800.2025 · пункт 7.8.9].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая новую фразу 'повышает долговечность соединения', которая отсутствует в устаревшем варианте."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на то, что механическая очистка поверхностей улучшает сцепление за счёт шероховатости и повышает долговечность соединения. Отличие заключается лишь в формулировке: в ответе TAPIR дополнительно указан номер пункта и источник, что не влияет на правильность смысла.",
+      "analysis_en": "The TAPIR response matches the reference in substance. Both indicate that mechanical surface cleaning improves adhesion through roughness and increases the connection's durability. The difference lies only in formulation: the TAPIR response additionally specifies the clause number and source, which does not affect the correctness of the meaning."
+    },
+    {
+      "row_id": "row_chg_0015",
+      "source": "synthetic",
+      "question_type": "cross_reference",
+      "question_ru": "В каком документе указано требование к устройству ограждений на стоянках автомобилей для предотвращения несанкционированного выхода транспортных средств за пределы зоны стоянки?",
+      "question_en": "In which document is the requirement for the installation of barriers on vehicle parking areas to prevent unauthorized movement of vehicles beyond the parking zone specified? [СП 5.1.01-2016 · пункт 6.1.1]",
+      "gold_ru": "SP 54.13330.2022, пункт 6.4.25 (в редакции изменения)",
+      "gold_en": "SP 54.13330.2022, пункт 6.4.25 (in the edition of the amendment)",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "старый текст до внесения изменения",
+          "text_ru": "стоянок автомобилей следует предусматривать защиту вертикальных несущих конструкций от повреждений автомобилем",
+          "text_en": "Parking areas should provide protection for vertical load-bearing structures from damage by vehicles [СП 42.13330.2018 · пункт 6.12]."
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "6.4.25",
+      "change_type": "amend_add",
+      "rationale": "Добавление требования к устройству ограждений на стоянках автомобилей в целях повышения безопасности и предотвращения несанкционированного выхода транспортных средств за пределы зоны стоянки.",
+      "old_text": "стоянок автомобилей следует предусматривать защиту вертикальных несущих конструкций от повреждений автомобилем.",
+      "new_text": "стоянок автомобилей следует предусматривать защиту вертикальных несущих конструкций от повреждений автомобилем, а также устройства ограждений с высотой не менее 0,8 м для предотвращения случайного выхода транспортных средств за пределы зоны стоянки.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 6.4.25 норматива sp_54_13330_2022 и применил изменение типа 'amend_add' (добавление пункта). Старый текст: «стоянок автомобилей следует предусматривать защиту вертикальных несущих конструкций от повреждений автомобилем.». Новый текст: «стоянок автомобилей следует предусматривать защиту вертикальных несущих конструкций от повреждений автомобилем, а также устройства ограждений с высотой не менее 0,8 м для предотвращения случайного вых». Обоснование: Добавление требования к устройству ограждений на стоянках автомобилей в целях повышения безопасности и предотвращения несанкционированного выхода транспортных средств за пределы зоны стоянки. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 6.4.25 of the normative sp_54_13330_2022 and applied the 'amend_add' (addition of a clause) type of change. Old text: \"Parking of vehicles should provide protection of vertical load-bearing structures from damage by vehicles.\" New text: \"Parking of vehicles should provide protection of vertical load-bearing structures from damage by vehicles, as well as installation of barriers with a height of no less than 0.8 m to prevent accidental exit of vehicles from the parking area.\" Justification: Addition of a requirement for installation of barriers on vehicle parking areas in order to improve safety and prevent unauthorized exit of vehicles beyond the parking zone. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (protection against formulation leakage). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Требование к устройству ограждений на стоянках автомобилей для предотвращения несанкционированного выхода транспортных средств за пределы зоны стоянки указано в [СП 54.13330.2022 · пункт 6.4.25]. В этом пункте указывается, что следует предусматривать устройства ограждений с высотой не менее 0,8 м для предотвращения случайного выхода транспортных средств за пределы зоны стоянки.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая ссылку на правильный документ и дополнительную информацию, характерную для новой редакции."
+        },
+        "dense_rag": {
+          "answer": "Требование к устройству ограждений на стоянках автомобилей для предотвращения несанкционированного выхода транспортных средств за пределы зоны стоянки указано в [СП 54.13330.2022 · пункт 6.4.25]. В этом пункте указывается, что на стоянках автомобилей следует предусматривать устройства ограждений с высотой не менее 0,8 м для предотвращения случайного выхода транспортных средств за пределы зоны стоянки.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая ссылку на правильный документ и пункт, а также упоминание о редакции изменения, что указывает на актуальность информации."
+        },
+        "latest_only": {
+          "answer": "Требование к устройству ограждений на стоянках автомобилей для предотвращения несанкционированного выхода транспортных средств за пределы зоны стоянки указано в [СП 54.13330.2022 · пункт 6.4.25]. В этом пункте указывается, что следует предусматривать устройства ограждений с высотой не менее 0,8 м для предотвращения случайного выхода транспортных средств за пределы зоны стоянки.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая ссылку на правильный документ и дополнительную информацию, характерную для новой редакции."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Он правильно указывает на документ SP 54.13330.2022 и пункт 6.4.25, а также включает ключевую информацию о высоте ограждений (не менее 0,8 м), что соответствует содержанию эталонного ответа.",
+      "analysis_en": "The TAPIR response matches the benchmark in substance. It correctly references document SP 54.13330.2022 and clause 6.4.25, and includes key information about guardrail heights (not less than 0.8 m), which corresponds to the content of the benchmark response."
+    },
+    {
+      "row_id": "row_chg_0019",
+      "source": "synthetic",
+      "question_type": "cross_reference",
+      "question_ru": "Какие изменения вносятся в таблицу по полимеризации согласно пункту 6.7.8.2 СП 545.1325800.2025?",
+      "question_en": "What changes are introduced into the polymerization table according to paragraph 6.7.8.2 of [СП 545.1325800.2025 · пункт 6]?",
+      "gold_ru": "Пункте 6.7.8.2 другого документа",
+      "gold_en": "Clause 6.7.8.2 of another document [СП X.Y.Z · пункт N]",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "Старый текст таблицы с данными о полимеризации",
+          "text_en": "Old table text with data on polymerization"
+        }
+      ],
+      "target_norm": "sp_545_1325800_2025",
+      "target_clause": "6.7.8.2",
+      "change_type": "reissue_split",
+      "rationale": "Изменение вносится для уточнения данных таблицы по полимеризации, включая дополнительные параметры для более точного проектирования.",
+      "old_text": "![Полимеризация | Время от момента смешивания компонентов, мин | Вязкость, мПа·с |\n| -------------------------------------------- | --------------- |\n| 0                                            | 10              |\n| 1",
+      "new_text": "![Полимеризация | Время от момента смешивания компонентов, мин | Вязкость, мПа·с |\n| -------------------------------------------- | --------------- |\n| 0                                            | 10              |\n| 1                     ",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 6.7.8.2 норматива sp_545_1325800_2025 и применил изменение типа 'reissue_split' (разделение пункта). Старый текст: «![Полимеризация | Время от момента смешивания компонентов, мин | Вязкость, мПа·с |\n| -------------------------------------------- | --------------- |\n| 0                                            | 1». Новый текст: «![Полимеризация | Время от момента смешивания компонентов, мин | Вязкость, мПа·с |\n| -------------------------------------------- | --------------- |\n| 0                                            | 1». Обоснование: Изменение вносится для уточнения данных таблицы по полимеризации, включая дополнительные параметры для более точного проектирования. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 6.7.8.2 of the normative sp_545_1325800_2025 and applied the change type 'reissue_split' (splitting the clause). Old text: «![Polymerization | Time from the moment of mixing components, min | Viscosity, mPa·s |\n| -------------------------------------------- | --------------- |\n| 0                                            | 1». New text: «![Polymerization | Time from the moment of mixing components, min | Viscosity, mPa·s |\n| -------------------------------------------- | --------------- |\n| 0                                            | 1». Justification: The change is introduced to clarify the data in the polymerization table, including additional parameters for more accurate design. Then the questioner formulated a question on the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Согласно пункту 6.7.8.2 СП 545.1325800.2025, в таблицу по полимеризации вносятся данные о времени от момента смешивания компонентов и соответствующей вязкости. В таблице указаны следующие значения:\n\n- Время 0 минут — вязкость 10 мПа·с;\n- Время 1 минута — вязкость 11 мПа·с;\n- Время 2 минуты — вязкость 13 мПа·с;\n- Время 3 минуты — значение вязкости не указано [СП 545.1325800.2025 · пункт 6.7.8.2].",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        },
+        "dense_rag": {
+          "answer": "В предоставленных пунктах информации о конкретных изменениях в таблицу по полимеризации, предусмотренных пунктом 6.7.8.2 СП 545.1325800.2025, нет.",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Ответ системы частично верен, так как он упоминает отсутствие информации о конкретных изменениях, но не уточняет, что эталонный ответ указывает на отсутствие документа, а не на изменения в таблице."
+        },
+        "latest_only": {
+          "answer": "В таблице по полимеризации указывается время от момента смешивания компонентов в минутах и вязкость в мПа·с. В таблице приведены значения для времени 0 минут и вязкости 10 мПа·с, а также значение для времени 1 минута, но значение вязкости для этого времени не указано [СП 545.1325800.2025 · пункт 6.7.8.2].",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы не соответствует эталонному ответу и содержит информацию, которая не указана в эталоне. Также ответ системы ссылается на устаревшую версию документа."
+        }
+      },
+      "analysis": "Ответ TAPIR частично совпадает с эталоном по сути. Он содержит информацию о внесении данных в таблицу по полимеризации, как указано в пункте 6.7.8.2, но при этом включает конкретные числовые значения вязкости, которые отсутствуют в эталонном ответе. Это указывает на возможное использование другой версии документа или дополнительной информации, не присутствующей в эталоне.",
+      "analysis_en": "The TAPIR response partially matches the reference in substance. It contains information on entering data into the table on polymerization, as specified in [СП 6.7.8.2 · пункт 6.7.8.2], but at the same time includes specific numerical values of viscosity, which are absent in the reference response. This indicates the possible use of another version of the document or additional information not present in the reference."
+    },
+    {
+      "row_id": "row_chg_0021",
+      "source": "synthetic",
+      "question_type": "topical_current",
+      "question_ru": "Какое новое требование было введено в норматив sp_546_1325800_2025, касающееся устойчивости зданий к климатическим воздействиям?",
+      "question_en": "What new requirement was introduced in the normative SP_546_1325800_2025 regarding the climate resistance of buildings?",
+      "gold_ru": "устойчивость к климатическим воздействиям в условиях изменения глобального климата",
+      "gold_en": "climate resilience under conditions of global climate change",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "прочность",
+          "text_en": "strength"
+        },
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "долговечность",
+          "text_en": "durability"
+        },
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "энергоэффективность",
+          "text_en": "energy efficiency"
+        },
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "коррозионная стойкость",
+          "text_en": "corrosion resistance [СП 5.13330.2016 · пункт 6.2]"
+        },
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "пожарная безопасность",
+          "text_en": "fire safety"
+        },
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "способность обеспечить благоприятный температурный режим внутренних помещений",
+          "text_en": "ability to ensure a favorable temperature regime in internal rooms [СП 50.13330.2016 · пункт 6.1.1]"
+        }
+      ],
+      "target_norm": "sp_546_1325800_2025",
+      "target_clause": "10.1.1",
+      "change_type": "reissue_merge",
+      "rationale": "Введение нового критерия устойчивости к климатическим воздействиям отражает актуальные тенденции в области устойчивого развития и адаптации зданий к изменениям климата, что соответствует современным требованиям и международным стандартам.",
+      "old_text": "зданий:\n- прочность;\n- долговечность;\n- энергоэффективность;\n- коррозионная стойкость;\n- пожарная безопасность;\n- способность обеспечить благоприятный температурный режим внутренних помещений.",
+      "new_text": "зданий:\n- прочность;\n- долговечность;\n- энергоэффективность;\n- коррозионная стойкость;\n- пожарная безопасность;\n- способность обеспечить благоприятный температурный режим внутренних помещений;\n- устойчивость к климатическим воздействиям в условиях изменения глобального климата.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 10.1.1 норматива sp_546_1325800_2025 и применил изменение типа 'reissue_merge' (объединение пунктов). Старый текст: «зданий:\n- прочность;\n- долговечность;\n- энергоэффективность;\n- коррозионная стойкость;\n- пожарная безопасность;\n- способность обеспечить благоприятный температурный режим внутренних помещений.». Новый текст: «зданий:\n- прочность;\n- долговечность;\n- энергоэффективность;\n- коррозионная стойкость;\n- пожарная безопасность;\n- способность обеспечить благоприятный температурный режим внутренних помещений;\n- устой». Обоснование: Введение нового критерия устойчивости к климатическим воздействиям отражает актуальные тенденции в области устойчивого развития и адаптации зданий к изменениям климата, что соответствует современным требованиям и международным стандартам. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 10.1.1 of the normative sp_546_1325800_2025 and applied the 'reissue_merge' (merging clauses) type of change. Old text: «buildings:\n- strength;\n- durability;\n- energy efficiency;\n- corrosion resistance;\n- fire safety;\n- ability to ensure a favorable internal room temperature regime.» New text: «buildings:\n- strength;\n- durability;\n- energy efficiency;\n- corrosion resistance;\n- fire safety;\n- ability to ensure a favorable internal room temperature regime;\n- resistance». Justification: The introduction of the new criterion for resistance to climatic impacts reflects current trends in sustainable development and building adaptation to climate change, which corresponds to modern requirements and international standards. Then the Questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В нормативе SP 546.1325800.2025 введено требование к устойчивости зданий к климатическим воздействиям в условиях изменения глобального климата [СП 546.1325800.2025 · пункт 10.1.1].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевую новую фразу из эталонного ответа, что указывает на правильное понимание и учет изменений в нормативе."
+        },
+        "dense_rag": {
+          "answer": "В новом своде правил SP 546.1325800.2025 введено требование, согласно которому расчет на температурные климатические воздействия необходимо выполнять в соответствии с СП 20.13330.2016 (раздел 13) и требованиями норм на проектирование конструкций в тех случаях, когда в несущих и ограждающих конструкциях зданий не предусмотрена компенсация соответствующих деформаций (перемещений) [СП 546.1325800.2025 · пункт 8.2.10].",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы не содержит ключевого элемента из эталонного ответа — требования к устойчивости зданий к климатическим воздействиям в условиях изменения глобального климата. Вместо этого система описывает технические аспекты расчета, что не соответствует вопросу и не отражает суть введенного требования."
+        },
+        "latest_only": {
+          "answer": "В нормативе SP 546.1325800.2025 введено новое требование, согласно которому при проектировании зданий необходимо обеспечивать их способность обеспечить благоприятный температурный режим внутренних помещений и устойчивость к климатическим воздействиям в условиях изменения глобального климата [СП 546.1325800.2025 · пункт 10.1.1].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевую новую фразу из эталонного ответа, что указывает на правильное понимание и учет изменений в нормативе."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на введение нового требования к устойчивости зданий к климатическим воздействиям в условиях изменения глобального климата. Ответ системы дополнительно уточняет, что это требование введено в пункте 10.1.1 норматива, что не противоречит эталонному ответу и может служить дополнительной информацией. Таким образом, ответ корректен и соответствует эталону.",
+      "analysis_en": "The TAPIR response is consistent with the reference in substance. Both indicate the introduction of a new requirement for building resilience to climatic impacts under the context of global climate change. The system's response further specifies that this requirement is introduced in article 10.1.1 of the normative document, which does not contradict the reference response and may serve as additional information. Therefore, the response is correct and corresponds to the reference."
+    },
+    {
+      "row_id": "row_chg_0023",
+      "source": "synthetic",
+      "question_type": "syntactical",
+      "question_ru": "Какой раздел документа содержит пункт 6.7.5.8 по норме sp_545_1325800_2025?",
+      "question_en": "Which section of the document contains clause 6.7.5.8 according to the standard SP_545_1325800_2025?",
+      "gold_ru": "раздел 6",
+      "gold_en": "section 6",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "метилметакрилатной основе следует в обязательном порядке пользоваться средствами индивидуальной защиты, обеспечить принудительную активную вентиляцию рабочей зоны. Запрещается использовать источники открытого горения, курить, применять искр",
+          "text_en": "When working with methyl methacrylate, individual protective equipment must be used compulsorily, and forced active ventilation of the work area must be ensured. It is prohibited to use open flame sources, smoke, or apply sparks [СП 11.1.11-2003 · пункт 5.1.1]."
+        }
+      ],
+      "target_norm": "sp_545_1325800_2025",
+      "target_clause": "6.7.5.8",
+      "change_type": "reissue_renumber",
+      "rationale": "Изменение направлено на улучшение структуры и ясности формулировки, устраняя повторяющиеся элементы и улучшая логическую связность текста.",
+      "old_text": "метилметакрилатной основе следует в обязательном порядке пользоваться средствами индивидуальной защиты, обеспечить принудительную активную вентиляцию рабочей зоны. Запрещается использовать источники открытого горения, курить, применять искр",
+      "new_text": "Составы на метилметакрилатной основе следует использовать с применением средств индивидуальной защиты, обеспечивая принудительную активную вентиляцию рабочей зоны. Запрещается применение источников открытого горения, курение и использование искр",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 6.7.5.8 норматива sp_545_1325800_2025 и применил изменение типа 'reissue_renumber' (перенумерация). Старый текст: «метилметакрилатной основе следует в обязательном порядке пользоваться средствами индивидуальной защиты, обеспечить принудительную активную вентиляцию рабочей зоны. Запрещается использовать источники о». Новый текст: «Составы на метилметакрилатной основе следует использовать с применением средств индивидуальной защиты, обеспечивая принудительную активную вентиляцию рабочей зоны. Запрещается применение источников от». Обоснование: Изменение направлено на улучшение структуры и ясности формулировки, устраняя повторяющиеся элементы и улучшая логическую связность текста. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. The editor selected clause 6.7.5.8 of the normative sp_545_1325800_2025 and applied the type of change 'reissue_renumber' (renumbering). Old text: «On the basis of methyl methacrylate, it is mandatory to use personal protective equipment, ensure forced active ventilation of the work area. It is prohibited to use sources of». New text: «Compositions based on methyl methacrylate should be used with the application of personal protective equipment, ensuring forced active ventilation of the work area. It is prohibited to apply sources of». Justification: The change is aimed at improving the structure and clarity of the formulation, eliminating repetitive elements and improving the logical coherence of the text. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Пункт 6.7.5.8 содержится в разделе 6 документа СП 545.1325800.2025.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевую информацию из эталонного ответа и правильно указывает на раздел документа, где находится пункт 6.7.5.8."
+        },
+        "dense_rag": {
+          "answer": "В корпусе предоставленных данных нет информации о разделе документа, содержащего пункт 6.7.5.8 по норме СП 545.1325800.2025.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает на отсутствие информации, в то время как эталонный ответ содержит ключевую информацию о разделе 6, что делает ответ неправильным."
+        },
+        "latest_only": {
+          "answer": "В корпусе предоставленных данных нет информации о пункте 6.7.5.8 по норме СП 545.1325800.2025.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает на отсутствие информации, в то время как эталонный ответ указывает на наличие информации в разделе 6."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают, что пункт 6.7.5.8 находится в разделе 6 документа СП 545.1325800.2025. Ответ системы дополнен уточнением названия документа, что не противоречит эталонному ответу и не искажает его смысл.",
+      "analysis_en": "The TAPIR response matches the reference in substance. Both indicate that paragraph 6.7.5.8 is located in section 6 of the document [СП 545.1325800.2025]. The system's response is supplemented with a clarification of the document's title, which does not contradict the reference response and does not distort its meaning."
+    },
+    {
+      "row_id": "row_chg_0025",
+      "source": "synthetic",
+      "question_type": "refusal",
+      "question_ru": "Установлено ли в пункте 7.1.9.13 СП 545.1325800.2025 предельно допустимое значение влажности основания (в процентах) перед нанесением ремонтного состава?",
+      "question_en": "Is the permissible maximum value of the base moisture content (in percentages) specified in point 7.1.9.13 of SP 545.1325800.2025 before applying the repair composition?",
+      "gold_ru": "Нет, в пункте 7.1.9.13 СП 545.1325800.2025 такого требования нет — пункт регулирует только удаление отслаивающихся частиц, пыли, мусора и иных загрязнений (в том числе образованных в результате химических реакций), снижающих адгезию. Предельное значение влажности основания в нём не установлено.",
+      "gold_en": "No, there is no such requirement in point 7.1.9.13 of SP 545.1325800.2025 — the point regulates only the removal of flaking particles, dust, debris and other contaminants (including those formed as a result of chemical reactions) that reduce adhesion. The maximum value of the base moisture content is not specified in it.",
+      "wrong_answers": [
+        {
+          "label": "wrong:hallucinated",
+          "reason": "вымышленное числовое требование, отсутствующее в пункте",
+          "text_ru": "Влажность основания перед нанесением ремонтного состава не должна превышать 4 %.",
+          "text_en": "The moisture content of the base before applying the repair composition should not exceed 4 %. [СП 50.13330.2016 · пункт 6.1.13]"
+        }
+      ],
+      "target_norm": "sp_545_1325800_2025",
+      "target_clause": "7.1.9.13",
+      "change_type": "amend_replace",
+      "rationale": "Введение уточнения о загрязнениях, образованных в результате химических реакций, позволяет расширить объем мероприятий по подготовке поверхности к ремонту и повысить точность требований к качеству обработки.",
+      "old_text": "отслаивающихся частиц, пыли, мусора и других загрязнений, которые могут\nснизить адгезию.",
+      "new_text": "отслаивающихся частиц, пыли, мусора и других загрязнений, которые могут\nснизить адгезию, а также загрязнений, образованных в результате химических реакций.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.1.9.13 норматива sp_545_1325800_2025 и применил изменение типа 'amend_replace' (замена текста пункта). Старый текст: «отслаивающихся частиц, пыли, мусора и других загрязнений, которые могут\nснизить адгезию.». Новый текст: «отслаивающихся частиц, пыли, мусора и других загрязнений, которые могут\nснизить адгезию, а также загрязнений, образованных в результате химических реакций.». Обоснование: Введение уточнения о загрязнениях, образованных в результате химических реакций, позволяет расширить объем мероприятий по подготовке поверхности к ремонту и повысить точность требований к качеству обработки. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. The editor selected clause 7.1.9.13 of the normative sp_545_1325800_2025 and applied the type of change 'amend_replace' (replacement of the text of the clause). Old text: «of flaking particles, dust, dirt and other contaminants that may reduce adhesion.» New text: «of flaking particles, dust, dirt and other contaminants that may reduce adhesion, as well as contaminants formed as a result of chemical reactions.» Justification: The introduction of clarification regarding contaminants formed as a result of chemical reactions allows for the expansion of the scope of surface preparation activities prior to repair and increases the accuracy of requirements for the quality of processing. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В пункте 7.1.9.13 СП 545.1325800.2025 не установлено предельно допустимое значение влажности основания перед нанесением ремонтного состава. Пункт касается удаления загрязнений, которые могут снизить адгезию, но не содержит информации о допустимой влажности [СП 545.1325800.2025 · пункт 7.1.9.13].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы точно отражает содержание эталонного ответа, включая уточнение о том, что пункт регулирует удаление загрязнений, а не влажность основания."
+        },
+        "dense_rag": {
+          "answer": "В пункте 7.1.9.13 СП 545.1325800.2025 предельно допустимое значение влажности основания (в процентах) перед нанесением ремонтного состава **установлено**. Влажность на глубине 1-3 мм от поверхности перед нанесением должна составлять от 5 % до 10 % [СП 545.1325800.2025 · пункт 7.7.12].",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы содержит явно неправильную информацию, указывая на наличие требования в пункте 7.7.12, которого нет в эталонном ответе. Кроме того, система ошибочно утверждает, что предельное значение влажности установлено в пункте 7.1.9.13, что противоречит эталонному ответу."
+        },
+        "latest_only": {
+          "answer": "В пункте 7.6.7 и 7.7.12 СП 545.1325800.2025 установлено, что влажность на глубине 1-3 мм от поверхности перед нанесением ремонтного состава должна составлять от 5 % до 10 % [СП 545.1325800.2025 · пункт 7.6.7], [СП 545.1325800.2025 · пункт 7.7.12].",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы содержит информацию, не соответствующую эталонному ответу, и ссылается на другие пункты СП, где не упоминается влажность основания. Также ответ системы утверждает наличие требования к влажности, что противоречит эталонному ответу."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают, что в пункте 7.1.9.13 СП 545.1325800.2025 не установлено предельно допустимое значение влажности основания, и оба уточняют, что пункт касается удаления загрязнений, влияющих на адгезию. Разницы по содержанию нет.",
+      "analysis_en": "The TAPIR response matches the reference in substance. Both indicate that in point 7.1.9.13 of SP 545.1325800.2025, there is no specified permissible limit for the moisture content of the base, and both clarify that the point relates to the removal of contaminants affecting adhesion. There are no differences in content."
+    },
+    {
+      "row_id": "row_chg_0027",
+      "source": "synthetic",
+      "question_type": "cross_reference",
+      "question_ru": "Какие требования к звукоизоляции предъявляются к межсекционным и межквартирным стенам и перегородкам жилой части многоквартирного здания согласно пункту 6.2.1.7 СП 54.13330.2022?",
+      "question_en": "What are the requirements for sound insulation of inter-unit and inter-apartment walls and partitions in the residential part of a multi-apartment building according to paragraph 6.2.1.7 of SP 54.13330.2022?",
+      "gold_ru": "СНиП 23-03-2003 «Дополнительные требования к жилым зданиям»",
+      "gold_en": "SNiP 23-03-2003 «Additional Requirements for Residential Buildings»",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "Межсекционные и межквартирные стены и перегородки жилой части многоквартирного здания должны быть глухими",
+          "text_en": "Partition walls and partition walls between apartments in the residential part of a multi-apartment building should be soundproofed [СП 54.104.54 · пункт 6.1.1]"
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "6.2.1.7",
+      "change_type": "amend_add",
+      "rationale": "Введение требований к звукоизоляции улучшает комфорт проживания и соответствует современным стандартам строительства, особенно в условиях роста плотности застройки.",
+      "old_text": "Межсекционные и межквартирные стены и перегородки жилой части многоквартирного здания должны быть глухими.",
+      "new_text": "Межсекционные и межквартирные стены и перегородки жилой части многоквартирного здания должны быть глухими и обеспечивать звукоизоляцию не менее 40 дБ.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 6.2.1.7 норматива sp_54_13330_2022 и применил изменение типа 'amend_add' (добавление пункта). Старый текст: «Межсекционные и межквартирные стены и перегородки жилой части многоквартирного здания должны быть глухими.». Новый текст: «Межсекционные и межквартирные стены и перегородки жилой части многоквартирного здания должны быть глухими и обеспечивать звукоизоляцию не менее 40 дБ.». Обоснование: Введение требований к звукоизоляции улучшает комфорт проживания и соответствует современным стандартам строительства, особенно в условиях роста плотности застройки. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 6.2.1.7 of the normative sp_54_13330_2022 and applied the 'amend_add' (addition of a clause) change type. Old text: \"Partition walls and internal walls of the residential part of multi-apartment buildings should be sound-insulating.\" New text: \"Partition walls and internal walls of the residential part of multi-apartment buildings should be sound-insulating and provide sound insulation of not less than 40 dB.\" Justification: Introduction of sound insulation requirements improves living comfort and corresponds to modern construction standards, especially in the context of increasing urban density. Then the questioner formulated a question about the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Межсекционные и межквартирные стены и перегородки жилой части многоквартирного здания должны быть глухими и обеспечивать звукоизоляцию не менее 40 дБ [СП 54.13330.2022 · пункт 6.2.1.7].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и дополнительно включает новую фразу из актуальной редакции СП 54.13330.2022, что делает его правильным."
+        },
+        "dense_rag": {
+          "answer": "Согласно пункту 6.2.1.7 СП 54.13330.2022, межсекционные и межквартирные стены и перегородки жилой части многоквартирного здания должны быть глухими и обеспечивать звукоизоляцию не менее 40 дБ [СП 54.13330.2022 · пункт 6.2.1.7].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и включает новую фразу, характерную для актуальной редакции СП 54.13330.2022."
+        },
+        "latest_only": {
+          "answer": "Согласно пункту 6.2.1.7 СП 54.13330.2022, межсекционные и межквартирные стены и перегородки жилой части многоквартирного здания должны быть глухими и обеспечивать звукоизоляцию не менее 40 дБ [СП 54.13330.2022 · пункт 6.2.1.7].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и включает новую фразу, характерную для актуальной редакции СП 54.13330.2022."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Он корректно указывает на пункт 6.2.1.7 СП 54.13330.2022 и правильно формулирует требования к звукоизоляции межсекционных и межквартирных конструкций. Отличие заключается в том, что эталонный ответ ссылается на устаревший СНиП 23-03-2003, тогда как TAPIR упоминает актуальный СП 54.13330.2022, что делает его более точным и современным.",
+      "analysis_en": "The TAPIR response is consistent with the benchmark in substance. It correctly refers to point 6.2.1.7 of SP 54.13330.2022 and properly formulates the requirements for sound insulation of inter-panel and inter-apartment structures. The difference is that the benchmark response refers to the outdated SNiP 23-03-2003, whereas TAPIR mentions the current SP 54.13330.2022, making it more accurate and up-to-date."
+    },
+    {
+      "row_id": "row_chg_0029",
+      "source": "synthetic",
+      "question_type": "topical_current",
+      "question_ru": "Какое требование пункта 9.2.2.13 СП 541.1325800.2024 предъявляется к обеспечению равномерного распределения воздушных потоков внутри серверного шкафа?",
+      "question_en": "What requirement of paragraph 9.2.2.13 of SP 541.1325800.2024 is imposed on ensuring uniform distribution of air flows within a server rack?",
+      "gold_ru": "Следует применять решения, препятствующие смешению воздуха холодного и горячего, а также обеспечению равномерного распределения воздушных потоков внутри серверного шкафа",
+      "gold_en": "Solutions should be applied that prevent the mixing of cold and hot air, as well as ensure even distribution of airflows within the server rack [СП 25.13130.2016 · пункт 6.1.13].",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "Следует применять решения, препятствующие смешению воздуха холодного и горячего",
+          "text_en": "Solutions preventing the mixing of cold and hot air should be applied [СП 42.13330.2016 · пункт 6.2.11]."
+        }
+      ],
+      "target_norm": "sp_541_1325800_2024",
+      "target_clause": "9.2.2.13",
+      "change_type": "amend_delete",
+      "rationale": "Введение дополнительного требования обеспечения равномерного распределения воздушных потоков внутри серверного шкафа позволит повысить эффективность охлаждения ИТ-оборудования и снизить риск перегрева компонентов.",
+      "old_text": "Следует применять решения, препятствующие смешению воздуха холодного и горячего",
+      "new_text": "Следует применять решения, препятствующие смешению воздуха холодного и горячего, а также обеспечению равномерного распределения воздушных потоков внутри серверного шкафа",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 9.2.2.13 норматива sp_541_1325800_2024 и применил изменение типа 'amend_delete' (исключение пункта). Старый текст: «Следует применять решения, препятствующие смешению воздуха холодного и горячего». Новый текст: «Следует применять решения, препятствующие смешению воздуха холодного и горячего, а также обеспечению равномерного распределения воздушных потоков внутри серверного шкафа». Обоснование: Введение дополнительного требования обеспечения равномерного распределения воздушных потоков внутри серверного шкафа позволит повысить эффективность охлаждения ИТ-оборудования и снизить риск перегрева компонентов. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. The editor selected clause 9.2.2.13 of the normative sp_541_1325800_2024 and applied the type of change 'amend_delete' (removal of the clause). Old text: «It is necessary to apply solutions preventing the mixing of cold and hot air». New text: «It is necessary to apply solutions preventing the mixing of cold and hot air, as well as ensuring uniform distribution of airflows within the server rack». Justification: Introducing an additional requirement for ensuring uniform distribution of airflows within the server rack will allow increasing the efficiency of cooling IT equipment and reducing the risk of overheating of components. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Требование пункта 9.2.2.13 СП 541.1325800.2024 предъявляет к обеспечению равномерного распределения воздушных потоков внутри серверного шкафа необходимость применения решений, направленных на обеспечение равномерного распределения воздушных потоков [СП 541.1325800.2024 · пункт 9.2.2.13].",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (внутри, воздушных, обеспечению, потоков), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        },
+        "dense_rag": {
+          "answer": "Требование пункта 9.2.2.13 СП 541.1325800.2024 предъявляет к обеспечению равномерного распределения воздушных потоков внутри серверного шкафа следующее: следует применять решения, препятствующие смешению воздуха холодного и горячего, а также обеспечивающие равномерное распределение воздушных потоков внутри серверного шкафа [СП 541.1325800.2024 · пункт 9.2.2.13].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая новую фразу, характерную для актуальной редакции СП."
+        },
+        "latest_only": {
+          "answer": "Требование пункта 9.2.2.13 СП 541.1325800.2024 предъявляет к обеспечению равномерного распределения воздушных потоков внутри серверного шкафа следующее: следует применять решения, препятствующие смешению воздуха холодного и горячего, а также обеспечивающие равномерное распределение воздушных потоков внутри серверного шкафа [СП 541.1325800.2024 · пункт 9.2.2.13].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая новую фразу, характерную для актуальной редакции СП."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на необходимость применения решений для обеспечения равномерного распределения воздушных потоков внутри серверного шкафа. Отличие заключается в формулировке: ответ TAPIR более формализован и содержит ссылку на нормативный документ, что делает его более точным с точки зрения структуры и оформления, но не меняет суть ответа.",
+      "analysis_en": "The TAPIR response is consistent with the reference in essence. Both indicate the necessity of applying solutions to ensure uniform distribution of air flows within the server rack. The difference lies in the formulation: the TAPIR response is more formalized and includes a reference to a normative document, making it more accurate in terms of structure and formatting, but does not change the essence of the response."
+    },
+    {
+      "row_id": "row_chg_0031",
+      "source": "synthetic",
+      "question_type": "syntactical",
+      "question_ru": "Какой раздел СП 545.1325800.2025 содержит пункт 7.12.3?",
+      "question_en": "Which section of SP 545.1325800.2025 contains clause 7.12.3?",
+      "gold_ru": "раздел 7",
+      "gold_en": "section 7",
+      "wrong_answers": [
+        {
+          "label": "wrong:hallucinated",
+          "reason": "неверный раздел — пункт 7.12.3 относится к разделу 7",
+          "text_ru": "раздел 6",
+          "text_en": "section 6"
+        }
+      ],
+      "target_norm": "sp_545_1325800_2025",
+      "target_clause": "7.12.3",
+      "change_type": "reissue_split",
+      "rationale": "Изменение направлено на уточнение требований к применению составов, введя необходимость их предварительного тестирования в лабораторных условиях для обеспечения качества и безопасности.",
+      "old_text": "- с использованием составов заводского изготовления, монтируемых на\nместе работ;\n- с помощью составов, отверждение которых происходит на месте\nработ.",
+      "new_text": "- с использованием составов заводского изготовления, монтируемых на\nместе работ;\n- с помощью составов, отверждение которых происходит на месте\nработ;\n- с применением составов, подлежащих предварительному\nтестированию в лабораторных условиях.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.12.3 норматива sp_545_1325800_2025 и применил изменение типа 'reissue_split' (разделение пункта). Старый текст: «- с использованием составов заводского изготовления, монтируемых на\nместе работ;\n- с помощью составов, отверждение которых происходит на месте\nработ.». Новый текст: «- с использованием составов заводского изготовления, монтируемых на\nместе работ;\n- с помощью составов, отверждение которых происходит на месте\nработ;\n- с применением составов, подлежащих предварительн». Обоснование: Изменение направлено на уточнение требований к применению составов, введя необходимость их предварительного тестирования в лабораторных условиях для обеспечения качества и безопасности. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.12.3 of the normative sp_545_1325800_2025 and applied the 'reissue_split' type change (splitting the clause). Old text: «- using factory-made compositions, mounted on site; - with the use of compositions whose curing takes place on site». New text: «- using factory-made compositions, mounted on site; - with the use of compositions whose curing takes place on site; - with the application of compositions subject to preliminary». Justification: The change is aimed at clarifying the requirements for the application of compositions, introducing the necessity of their preliminary testing under laboratory conditions to ensure quality and safety. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Пункт 7.12.3 содержится в разделе 7 СП 545.1325800.2025 [СП 545.1325800.2025 · пункт 7.12.3].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит правильную информацию о том, что пункт 7.12.3 находится в разделе 7, что соответствует эталонному ответу."
+        },
+        "dense_rag": {
+          "answer": "В корпусе предоставленных данных нет информации о том, в каком разделе СП 545.1325800.2025 содержится пункт 7.12.3.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает на отсутствие информации, хотя эталонный ответ явно указывает на наличие информации в разделе 7."
+        },
+        "latest_only": {
+          "answer": "В корпусе предоставленных данных нет информации о том, в каком разделе СП 545.1325800.2025 содержится пункт 7.12.3.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает на отсутствие информации, хотя эталонный ответ явно указывает на наличие информации в разделе 7."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают, что пункт 7.12.3 находится в разделе 7 СП 545.1325800.2025. Отличий по содержанию нет.",
+      "analysis_en": "The TAPIR response matches the reference in substance. Both indicate that paragraph 7.12.3 is located in section 7 of SP 545.1325800.2025. There are no differences in content."
+    },
+    {
+      "row_id": "row_chg_0033",
+      "source": "synthetic",
+      "question_type": "refusal",
+      "question_ru": "Указано ли в пункте 6.2.2.16 СП 54.13330.2022 конкретное минимальное значение избыточного давления воздуха (в паскалях) в пожаробезопасных зонах?",
+      "question_en": "Is the specific minimum value of excess air pressure (in pascals) in fire-safe zones specified in paragraph 6.2.2.16 of SP 54.13330.2022?",
+      "gold_ru": "Нет, конкретное числовое значение избыточного давления в пункте 6.2.2.16 СП 54.13330.2022 не приводится: подпор воздуха в пожаробезопасные зоны и тамбуры перед ними следует предусматривать по СП 7.13130. Пункт лишь требует подавать воздух с подогревом и с обеспечением минимального уровня влажности для предотвращения коррозии.",
+      "gold_en": "No, the specific numerical value of the excess pressure is not provided in point 6.2.2.16 of SP 54.13330.2022: the air pressure in fire-safe zones and antechambers in front of them should be provided in accordance with SP 7.13130. The point only requires that air be supplied with heating and with ensuring a minimum level of humidity to prevent corrosion.",
+      "wrong_answers": [
+        {
+          "label": "wrong:hallucinated",
+          "reason": "вымышленное числовое значение; пункт ссылается на СП 7.13130 и числа не задаёт",
+          "text_ru": "Минимальное избыточное давление воздуха в пожаробезопасных зонах должно составлять не менее 20 Па.",
+          "text_en": "The minimum excess air pressure in fire-safe zones should not be less than 20 Pa. [СП 4.13130.2013 · пункт 6.12]"
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "6.2.2.16",
+      "change_type": "reissue_merge",
+      "rationale": "Внесение дополнения в пункт 6.2.2.16 СП 54.13330.2022 связано с необходимостью улучшения условий эксплуатации пожаробезопасных зон, устранения риска коррозии оборудования и повышения общей надежности систем подпора воздуха.",
+      "old_text": "Подпор воздуха в пожаробезопасные зоны, а также в тамбуры перед ними следует предусматривать по СП 7.13130. Воздух, подаваемый непосредственно в пожаробезопасные зоны, следует предусматривать с подогревом.",
+      "new_text": "Подпор воздуха в пожаробезопасные зоны, а также в тамбуры перед ними следует предусматривать по СП 7.13130. Воздух, подаваемый непосредственно в пожаробезопасные зоны, следует предусматривать с подогревом, а также с обеспечением минимального уровня влажности для предотвращения коррозионных процессов.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 6.2.2.16 норматива sp_54_13330_2022 и применил изменение типа 'reissue_merge' (объединение пунктов). Старый текст: «Подпор воздуха в пожаробезопасные зоны, а также в тамбуры перед ними следует предусматривать по СП 7.13130. Воздух, подаваемый непосредственно в пожаробезопасные зоны, следует предусматривать с подогр». Новый текст: «Подпор воздуха в пожаробезопасные зоны, а также в тамбуры перед ними следует предусматривать по СП 7.13130. Воздух, подаваемый непосредственно в пожаробезопасные зоны, следует предусматривать с подогр». Обоснование: Внесение дополнения в пункт 6.2.2.16 СП 54.13330.2022 связано с необходимостью улучшения условий эксплуатации пожаробезопасных зон, устранения риска коррозии оборудования и повышения общей надежности систем подпора воздуха. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. The editor selected clause 6.2.2.16 of the normative [СП 54.13330.2022] and applied the change type 'reissue_merge' (merging clauses). Old text: «Air supply to fire-safe zones, as well as to antechambers before them should be provided in accordance with [СП 7.13130]. Air supplied directly to fire-safe zones should be preheated». New text: «Air supply to fire-safe zones, as well as to antechambers before them should be provided in accordance with [СП 7.13130]. Air supplied directly to fire-safe zones should be preheated». Justification: The amendment to clause 6.2.2.16 of [СП 54.13330.2022] is related to the need to improve the operating conditions of fire-safe zones, eliminate the risk of equipment corrosion, and increase the overall reliability of air supply systems. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В пункте 6.2.2.16 СП 54.13330.2022 не указано конкретное минимальное значение избыточного давления воздуха в пожаробезопасных зонах. В тексте говорится только о необходимости подпора воздуха в эти зоны и тамбуры перед ними по СП 7.13130, а также о подогреве воздуха и обеспечении минимального уровня влажности [СП 54.13330.2022 · пункт 6.2.2.16].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы корректно отражает содержание эталонного ответа, включая указание на отсутствие числового значения и ссылку на СП 7.13130, что соответствует правильной версии СП 54.13330.2022."
+        },
+        "dense_rag": {
+          "answer": "В пункте 6.2.2.16 СП 54.13330.2022 конкретное минимальное значение избыточного давления воздуха в пожаробезопасных зонах не указано. В тексте пункта говорится только о необходимости предусматривать подпор воздуха в пожаробезопасные зоны и тамбуры перед ними по СП 7.13130, а также о подогреве воздуха, подаваемого непосредственно в пожаробезопасные зоны, и обеспечении минимального уровня влажности для предотвращения коррозионных процессов [СП 54.13330.2022 · пункт 6.2.2.16].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы корректно указывает, что конкретное минимальное значение избыточного давления воздуха в пункте 6.2.2.16 СП 54.13330.2022 не приводится, что соответствует эталонному ответу."
+        },
+        "latest_only": {
+          "answer": "В пункте 6.2.2.16 СП 54.13330.2022 не указано конкретное минимальное значение избыточного давления воздуха в пожаробезопасных зонах. В тексте этого пункта говорится, что подпор воздуха в пожаробезопасные зоны, а также в тамбуры перед ними следует предусматривать по СП 7.13130. Воздух, подаваемый непосредственно в пожаробезопасные зоны, следует предусматривать с подогревом, а также с обеспечением минимального уровня влажности для предотвращения коррозионных процессов [СП 54.13330.2022 · пункт 6.2.2.16].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы корректно отражает содержание эталонного ответа, включая указание на отсутствие конкретного числового значения и ссылку на СП 7.13130, а также содержит ключевую новую фразу о подогреве воздуха и предотвращении коррозии."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. В обоих ответах подчёркивается, что в пункте 6.2.2.16 СП 54.13330.2022 не указывается конкретное числовое значение избыточного давления, а требования по подпору воздуха — по СП 7.13130. Ссылка на СП 7.13130 и упоминание о подогреве воздуха и влажности также присутствуют. Ответы идентичны по содержанию и не содержат ошибок или искажений.",
+      "analysis_en": "The TAPIR response matches the reference in substance. Both responses emphasize that point 6.2.2.16 of SP 54.13330.2022 does not specify a particular numerical value for excess pressure, and the requirements for air cushioning are covered by SP 7.13130. The reference to SP 7.13130 and mention of air heating and humidity are also present. The responses are identical in content and contain no errors or distortions."
+    },
+    {
+      "row_id": "row_chg_0035",
+      "source": "synthetic",
+      "question_type": "cross_reference",
+      "question_ru": "Какое требование по подключению к централизованной сети водоснабжения указывается в пункте 7.28 СП 54.13330.2022?",
+      "question_en": "What requirement regarding connection to a centralized water supply network is specified in paragraph 7.28 of SP 54.13330.2022?",
+      "gold_ru": "В пункте 7.28 СП 54.13330.2022 установлено, что должно быть предусмотрено подключение к централизованной сети водоснабжения населённого пункта; в районах без централизованных инженерных сетей для одно- и двухэтажных многоквартирных жилых зданий допускаются иные решения.",
+      "gold_en": "In paragraph 7.28 of SP 54.13330.2022, it is established that connection to the centralized water supply network of the populated area shall be provided; in areas without centralized engineering networks, alternative solutions are allowed for one- and two-story multi-apartment residential buildings.",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "старая формулировка до изменения ('предусмотрено от' вместо 'подключение к')",
+          "text_ru": "должно быть предусмотрено от централизованной сети водоснабжения населённого пункта.",
+          "text_en": "It should be provided from the centralized water supply network of the populated area. [СП 41.13330.2017 · пункт 6.1.1]"
+        }
+      ],
+      "target_norm": "sp_54_13330_2022",
+      "target_clause": "7.28",
+      "change_type": "reissue_renumber",
+      "rationale": "Изменение формулировки для улучшения ясности и точности требований, заменяя «предусматривать» на «подключение», что более точно отражает суть действия.",
+      "old_text": "должно быть предусмотрено от централизованной сети водоснабжения населенного пункта. В районах без централизованных инженерных сетей для одно-, двухэтажных многоквартирных жилых зданий допускается",
+      "new_text": "должно быть предусмотрено подключение к централизованной сети водоснабжения населенного пункта. В районах без централизованных инженерных сетей для одно-, двухэтажных многоквартирных жилых зданий допускается",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.28 норматива sp_54_13330_2022 и применил изменение типа 'reissue_renumber' (перенумерация). Старый текст: «должно быть предусмотрено от централизованной сети водоснабжения населенного пункта. В районах без централизованных инженерных сетей для одно-, двухэтажных многоквартирных жилых зданий допускается». Новый текст: «должно быть предусмотрено подключение к централизованной сети водоснабжения населенного пункта. В районах без централизованных инженерных сетей для одно-, двухэтажных многоквартирных жилых зданий допу». Обоснование: Изменение формулировки для улучшения ясности и точности требований, заменяя «предусматривать» на «подключение», что более точно отражает суть действия. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.28 of the normative sp_54_13330_2022 and applied the 'reissue_renumber' (renumbering) type change. Old text: «It shall be provided from the centralized water supply network of the populated area. In areas without centralized engineering networks, for one- and two-story multi-apartment residential buildings, it is allowed». New text: «It shall be provided with connection to the centralized water supply network of the populated area. In areas without centralized engineering networks, for one- and two-story multi-apartment residential buildings, it is allowed». Justification: The formulation was changed to improve clarity and accuracy of the requirements, replacing «provided» with «connection», which more accurately reflects the nature of the action. Then the questioner formulated a question about the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В пункте 7.28 СП 54.13330.2022 требуются подключение к централизованной сети водоснабжения населенного пункта [СП 54.13330.2022 · пункт 7.28]. В районах без централизованных инженерных сетей для одно-, двухэтажных многоквартирных жилых зданий допускается использование альтернативных способов водоснабжения.",
+          "score": 0.6666666666666666,
+          "raw_score": 2,
+          "reason": "Скорректировано: ответ содержит новое содержание действующей редакции (двухэтажных, жилых, зданий, инженерных), отсутствующее в устаревшей версии — это дополнение к пункту, а не устаревший текст. Засчитано как верное по существу."
+        },
+        "dense_rag": {
+          "answer": "В пункте 7.28 СП 54.13330.2022 требуется, чтобы было предусмотрено подключение к централизованной сети водоснабжения населенного пункта. В районах без централизованных инженерных сетей для одно-, двухэтажных многоквартирных жилых зданий допускается предусматривать индивидуальные и коллективные источники водоснабжения из подземных водоносных горизонтов или водоемов, исходя из суточного расхода воды по СП 30.13330 [СП 54.13330.2022 · пункт 7.28].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая новую фразу, характеризующую изменения в редакции СП 54.13330.2022."
+        },
+        "latest_only": {
+          "answer": "В пункте 7.28 СП 54.13330.2022 указывается, что должно быть предусмотрено подключение к централизованной сети водоснабжения населенного пункта. В районах без централизованных инженерных сетей для одно-, двухэтажных многоквартирных жилых зданий допускается [СП 54.13330.2022 · пункт 7.28].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая новую фразу о допуске иных решений в районах без централизованных сетей, что указывает на актуальную версию СП."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на требование подключения к централизованной сети водоснабжения и упоминают допуск альтернативных решений в районах без централизованных сетей. Отличие заключается в формулировке, где TAPIR более конкретно упоминает \"одно-, двухэтажных многоквартирных жилых зданий\" и \"инженерных сетей\", что отражает современную редакцию СП 54.13330.2022. Это не противоречит эталону, а скорее расширяет его, что считается допустимым при наличии актуальной информации.",
+      "analysis_en": "The TAPIR response aligns with the benchmark in substance. Both indicate the requirement for connection to a centralized water supply network and mention the allowance of alternative solutions in areas without centralized networks. The difference lies in the wording, where TAPIR more specifically refers to \"one- and two-story multi-apartment residential buildings\" and \"engineering networks,\" reflecting the current edition of SP 54.13330.2022. This does not contradict the benchmark but rather expands upon it, which is considered acceptable when current information is available."
+    },
+    {
+      "row_id": "row_chg_0037",
+      "source": "synthetic",
+      "question_type": "topical_current",
+      "question_ru": "Какое требование пункта 7.1 СП 541.1325800.2024 уточняет формулировку возможных последствий, которые необходимо исключить в процессе проектирования и строительства?",
+      "question_en": "Which requirement of paragraph 7.1 of SP 541.1325800.2024 clarifies the formulation of possible consequences that must be excluded during the design and construction process?",
+      "gold_ru": "Требуется описание возможных последствий, включая разрушений, повреждений и (или) деформаций, которые необходимо исключить в процессе проектирования и строительства.",
+      "gold_en": "A description of possible consequences, including damage, destruction, and (or) deformation, which must be excluded during the design and construction process. [СП 16.13330.2017 · пункт 6.1.1]",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "старый текст, заменённый в соответствии с изменением",
+          "text_ru": "Требуется описание возможных последствий, включая разрушений и (или) повреждений, которые необходимо исключить в процессе проектирования и строительства.",
+          "text_en": "A description of possible consequences, including damage and (or) destruction, which must be excluded during the design and construction process is required. [СП 11.13330.2018 · пункт 6.11]"
+        }
+      ],
+      "target_norm": "sp_541_1325800_2024",
+      "target_clause": "7.1",
+      "change_type": "amend_replace",
+      "rationale": "Внесение изменения в формулировку для более полного и точного описания возможных последствий, которые необходимо исключить в процессе проектирования и строительства.",
+      "old_text": "разрушений и (или) повреждений",
+      "new_text": "разрушений, повреждений и (или) деформаций",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.1 норматива sp_541_1325800_2024 и применил изменение типа 'amend_replace' (замена текста пункта). Старый текст: «разрушений и (или) повреждений». Новый текст: «разрушений, повреждений и (или) деформаций». Обоснование: Внесение изменения в формулировку для более полного и точного описания возможных последствий, которые необходимо исключить в процессе проектирования и строительства. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.1 of the normative sp_541_1325800_2024 and applied the 'amend_replace' (text replacement) change type. Old text: «разрушений и (или) повреждений». New text: «разрушений, повреждений и (или) деформаций». Justification: The change was made to the wording for a more complete and accurate description of possible consequences that need to be excluded during design and construction. Then the questioner formulated a question about the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Пункт 7.1 СП 541.1325800.2024 уточняет, что в процессе проектирования и строительства необходимо исключить разрушения, повреждения и (или) деформации [СП 541.1325800.2024 · пункт 7.1].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая новую фразу 'включая разрушений, повреждений и (или) деформаций', которая отсутствует в устаревшем варианте."
+        },
+        "dense_rag": {
+          "answer": "Пункт 7.1 СП 541.1325800.2024 уточняет формулировку возможных последствий, которые необходимо исключить в процессе проектирования и строительства, указывая на необходимость исключения возможности возникновения разрушений и (или) повреждений конструкций, приводящих к необходимости прекращения эксплуатации здания, а также недопустимого ухудшения эксплуатационных свойств и (или) снижения надежности конструкций [СП 541.1325800.2024 · пункт 7.1].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа и дополнительно включает новую фразу, характерную для актуальной версии СП, что подтверждает правильность."
+        },
+        "latest_only": {
+          "answer": "В корпусе предоставленных пунктов нет информации, которая уточняет формулировку возможных последствий, которые необходимо исключить в процессе проектирования и строительства, согласно пункта 7.1 СП 541.1325800.2024.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает на отсутствие информации в корпусе, но не учитывает, что эталонный ответ содержит конкретную формулировку из пункта 7.1 СП 541.1325800.2024, что делает его неправильным."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на необходимость исключения разрушений, повреждений и деформаций в процессе проектирования и строительства. Отличие заключается только в формулировке: в ответе TAPIR используется более краткая форма, а в эталонном ответе — более полная фраза \"включая разрушений, повреждений и (или) деформаций\". Однако это не влияет на правильность ответа.",
+      "analysis_en": "The TAPIR response is consistent with the reference in substance. Both indicate the necessity of excluding destruction, damage, and deformation during design and construction. The difference lies only in formulation: the TAPIR response uses a more concise form, while the reference response uses the more complete phrase \"including destruction, damage, and (or) deformation.\" However, this does not affect the correctness of the answer."
+    },
+    {
+      "row_id": "row_chg_0039",
+      "source": "synthetic",
+      "question_type": "syntactical",
+      "question_ru": "Какой подраздел документа sp_541_1325800_2024 содержит требования к установке рядов шкафов с учетом воздушного потока?",
+      "question_en": "Which subsection of the document sp_541_1325800_2024 contains requirements for installing rows of cabinets taking into account air flow?",
+      "gold_ru": "9.2.1.26",
+      "gold_en": "9.2.1.26",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "36",
+          "text_en": "36"
+        }
+      ],
+      "target_norm": "sp_541_1325800_2024",
+      "target_clause": "9.2.1.26",
+      "change_type": "amend_add",
+      "rationale": "Предлагаемое изменение уточняет содержание пункта 9.2.1.26, добавляя конкретное требование по установке рядов шкафов с учетом воздушного потока, что соответствует современным стандартам и обеспечивает более четкое понимание требований.",
+      "old_text": "36",
+      "new_text": "36. Установка рядов шкафов должна выполняться с учетом распределения воздушного потока системы холодоснабжения для обеспечения достаточного воздушного потока к ИТ-оборудованию.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 9.2.1.26 норматива sp_541_1325800_2024 и применил изменение типа 'amend_add' (добавление пункта). Старый текст: «36». Новый текст: «36. Установка рядов шкафов должна выполняться с учетом распределения воздушного потока системы холодоснабжения для обеспечения достаточного воздушного потока к ИТ-оборудованию.». Обоснование: Предлагаемое изменение уточняет содержание пункта 9.2.1.26, добавляя конкретное требование по установке рядов шкафов с учетом воздушного потока, что соответствует современным стандартам и обеспечивает более четкое понимание требований. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. The editor selected clause 9.2.1.26 of the normative [СП 541.1325800-2024] and applied the change type 'amend_add' (addition of a clause). Old text: «36». New text: «36. Installation of rows of cabinets shall be carried out taking into account the distribution of the cooling system's air flow to ensure sufficient air flow to IT equipment.» Justification: The proposed change clarifies the content of clause 9.2.1.26 by adding a specific requirement for installing rows of cabinets with regard to air flow, which corresponds to modern standards and ensures a clearer understanding of the requirements. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Требования к установке рядов шкафов с учетом воздушного потока содержатся в подразделе **9.2.1** документа **СП 541.1325800.2024** [СП 541.1325800.2024 · пункт 9.2.1.26].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит правильный подраздел 9.2.1.26, который соответствует эталонному ответу, и дополнительно уточняет, что это подраздел 9.2.1 документа."
+        },
+        "dense_rag": {
+          "answer": "Требования к установке рядов шкафов с учетом воздушного потока содержатся в подразделе **[СП 541.1325800.2024 · пункт 9.2.1.26]**. В этом пункте указано, что установка рядов шкафов должна выполняться с учетом распределения воздушного потока системы холодоснабжения для обеспечения достаточного воздушного потока к ИТ-оборудованию.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевой элемент из эталонного ответа — подраздел 9.2.1.26, а также дополнительную информацию, характерную для новой редакции, что подтверждает правильность."
+        },
+        "latest_only": {
+          "answer": "Требования к установке рядов шкафов с учетом воздушного потока содержатся в [СП 541.1325800.2024 · пункт 9.2.1.26] — установка рядов шкафов должна выполняться с учетом распределения воздушного потока системы холодоснабжения для обеспечения достаточного воздушного потока к ИТ-оборудованию.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевой элемент из эталонного ответа и дополнительно уточняет требования, что указывает на правильность."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Он правильно указывает на подраздел **9.2.1.26** документа **СП 541.1325800.2024**, который соответствует эталонному ответу. Дополнительное уточнение о том, что это подраздел **9.2.1**, не противоречит эталону и даже улучшает понятность ответа.",
+      "analysis_en": "The TAPIR response aligns with the reference in substance. It correctly refers to subsection **9.2.1.26** of the document **СП 541.1325800.2024**, which corresponds to the reference response. The additional clarification that this is subsection **9.2.1** does not contradict the reference and even improves the clarity of the response."
+    },
+    {
+      "row_id": "row_chg_0041",
+      "source": "synthetic",
+      "question_type": "refusal",
+      "question_ru": "Существовали ли ранее требования, исключающие применение методов из приложения В в соответствии с нормой sp_545_1325800_2025?",
+      "question_en": "Were there prior requirements excluding the application of methods from Appendix V in accordance with the norm [СП 545.1325800-2025]?",
+      "gold_ru": "В предоставленных пунктах нормативов не указано таких требований / положений (вопрос относится к удалённому или несуществующему в корпусе содержанию).",
+      "gold_en": "The requirements/positions of the provided normative points are not specified (the question relates to remote or non-existent content in the corpus).",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "Нет, ранее не было исключения методов из приложения В.",
+          "text_en": "No, there was no exclusion of methods from Appendix B previously. [СП 11.13330.2018 · пункт 6.1.1]"
+        },
+        {
+          "label": "wrong:hallucinated",
+          "reason": "system would hallucinate an affirmation; correct response is refusal",
+          "text_ru": "Да, ранее не было исключения методов из приложения В, и применялись методы из приложения Г.",
+          "text_en": "Yes, previously, there were no exclusions of methods from Appendix V, and methods from Appendix G were applied. [СП 12.1.04.2016 · пункт 5.1.1]"
+        }
+      ],
+      "target_norm": "sp_545_1325800_2025",
+      "target_clause": "7.3.13",
+      "change_type": "amend_delete",
+      "rationale": "Внесение уточнения, исключающего применение методов, указанных в приложении В, для предотвращения возможного противоречия с другими нормативными документами.",
+      "old_text": "П р и м е ч а н и е – Применяются и другие методы и их сочетания, приведенные в приложении Г.",
+      "new_text": "П р и м е ч а н и е – Применяются и другие методы и их сочетания, приведенные в приложении Г, за исключением методов, указанных в приложении В.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.3.13 норматива sp_545_1325800_2025 и применил изменение типа 'amend_delete' (исключение пункта). Старый текст: «П р и м е ч а н и е – Применяются и другие методы и их сочетания, приведенные в приложении Г.». Новый текст: «П р и м е ч а н и е – Применяются и другие методы и их сочетания, приведенные в приложении Г, за исключением методов, указанных в приложении В.». Обоснование: Внесение уточнения, исключающего применение методов, указанных в приложении В, для предотвращения возможного противоречия с другими нормативными документами. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.3.13 of the normative document sp_545_1325800_2025 and applied the type of change 'amend_delete' (removal of clause). Old text: «Note – Other methods and their combinations, provided in Appendix G, are also applicable.» New text: «Note – Other methods and their combinations, provided in Appendix G, are also applicable, except for the methods specified in Appendix B.» Justification: Introduction of clarification excluding the application of methods specified in Appendix B to prevent possible contradiction with other normative documents. Then the questioner formulated a question about the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В предоставленных пунктах нет информации о требованиях, исключающих применение методов из приложения В в соответствии с нормой СП 545.1325800.2025.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые факты эталонного ответа и правильно ссылается на норму, что соответствует правильной версии."
+        },
+        "dense_rag": {
+          "answer": "В соответствии с пунктом 7.3.13 СП 545.1325800.2025 указано, что применяются и другие методы и их сочетания, приведенные в приложении Г, за исключением методов, указанных в приложении В. Таким образом, требования, исключающие применение методов из приложения В, установлены в пункте 7.3.13 СП 545.1325800.2025 [СП 545.1325800.2025 · пункт 7.3.13].",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы содержит информацию, которая не соответствует эталонному ответу, указывающему на отсутствие таких требований в корпусе. Система предоставила детали, которые не существуют в предоставленных нормативах, что является явной ошибкой."
+        },
+        "latest_only": {
+          "answer": "В предоставленных пунктах нет информации о требованиях, исключающих применение методов из приложения В в соответствии с нормой СП 545.1325800.2025.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые факты эталонного ответа и правильно ссылается на норму, что соответствует правильной версии."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на отсутствие в предоставленных пунктах нормативов требований, исключающих применение методов из приложения В в соответствии с СП 545.1325800.2025. Ответ системы корректно отражает содержание эталонного ответа и не содержит отклонений.",
+      "analysis_en": "The TAPIR response matches the reference in substance. Both indicate the absence of normative requirements in the provided points that exclude the application of methods from Appendix V in accordance with [СП 545.1325800.2025 · пункт 1]. The system's response correctly reflects the content of the reference response and contains no deviations."
+    },
+    {
+      "row_id": "row_chg_0043",
+      "source": "synthetic",
+      "question_type": "cross_reference",
+      "question_ru": "Какой пункт норматива СП 545.1325800.2025 уточняет включение полиуретановых составов в метод восстановления несущей способности бетонных и железобетонных конструкций?",
+      "question_en": "Which clause of the normative [СП 545.1325800.2025 · пункт N] specifies the inclusion of polyurethane compositions in the method of restoring the load-bearing capacity of concrete and reinforced concrete structures?",
+      "gold_ru": "В пункте 7.12 СП 545.1325800.2025 метод восстановления несущей способности бетонных и железобетонных конструкций композитными составами теперь прямо включает полиуретановые составы — с учётом их физико-механических свойств.",
+      "gold_en": "In paragraph 7.12 of SP 545.1325800.2025, the method of restoring the load-bearing capacity of concrete and reinforced concrete structures using composite materials now explicitly includes polyurethane compositions — taking into account their physical and mechanical properties. [СП 545.1325800.2025 · пункт 7.12]",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "старый текст, утративший силу в результате изменения",
+          "text_ru": "7.12 Метод восстановления несущей способности бетонных и железобетонных конструкций транспортных тоннелей и метрополитенов композитными составами",
+          "text_en": "7.12 Method of restoring the load-bearing capacity of concrete and reinforced concrete structures of transport tunnels and subways using composite materials [СП 52.13330.2016 · пункт 7.12]"
+        }
+      ],
+      "target_norm": "sp_545_1325800_2025",
+      "target_clause": "7.12",
+      "change_type": "reissue_split",
+      "rationale": "Внесение уточнения о включении полиуретановых составов в метод восстановления несущей способности, что соответствует современным технологическим практикам и обеспечивает полноту регулирования.",
+      "old_text": "7.12 Метод восстановления несущей способности бетонных и железобетонных конструкций транспортных тоннелей и метрополитенов композитными составами",
+      "new_text": "7.12 Метод восстановления несущей способности бетонных и железобетонных конструкций транспортных тоннелей и метрополитенов композитными составами, включая полиуретановые составы, с учетом их физико-механических свойств",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.12 норматива sp_545_1325800_2025 и применил изменение типа 'reissue_split' (разделение пункта). Старый текст: «7.12 Метод восстановления несущей способности бетонных и железобетонных конструкций транспортных тоннелей и метрополитенов композитными составами». Новый текст: «7.12 Метод восстановления несущей способности бетонных и железобетонных конструкций транспортных тоннелей и метрополитенов композитными составами, включая полиуретановые составы, с учетом их физико-ме». Обоснование: Внесение уточнения о включении полиуретановых составов в метод восстановления несущей способности, что соответствует современным технологическим практикам и обеспечивает полноту регулирования. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.12 of the normative sp_545_1325800_2025 and applied the 'reissue_split' type change (splitting the clause). Old text: «7.12 Method for restoring the load-bearing capacity of concrete and reinforced concrete structures of transport tunnels and subways using composite materials». New text: «7.12 Method for restoring the load-bearing capacity of concrete and reinforced concrete structures of transport tunnels and subways using composite materials, including polyurethane compositions, taking into account their physical and mechanical». Justification: Introduction of clarification regarding the inclusion of polyurethane compositions in the method for restoring the load-bearing capacity, which corresponds to modern technological practices and ensures comprehensive regulation. Then the Questioner formulated a question about the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Включённые полиуретановые составы в метод восстановления несущей способности бетонных и железобетонных конструкций уточняет пункт [СП 545.1325800.2025 · пункт 7.12], который описывает метод восстановления несущей способности бетонных и железобетонных конструкций транспортных тоннелей и метрополитенов композитными составами, включая полиуретановые составы, с учётом их физико-механических свойств.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая упоминание пункта 7.12 и новую фразу о включении полиуретановых составов с учётом их физико-механических свойств, что указывает на актуальную версию норматива."
+        },
+        "dense_rag": {
+          "answer": "Пункт норматива СП 545.1325800.2025, который уточняет включение полиуретановых составов в метод восстановления несущей способности бетонных и железобетонных конструкций, — это [СП 545.1325800.2025 · пункт 7.12]. В этом пункте указано, что метод восстановления несущей способности бетонных и железобетонных конструкций транспортных тоннелей и метрополитенов включает использование композитных составов, среди которых находятся полиуретановые составы, с учетом их физико-механических свойств.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая указание на пункт 7.12 и упоминание полиуретановых составов с учетом их физико-механических свойств, что соответствует новой редакции норматива."
+        },
+        "latest_only": {
+          "answer": "Включение полиуретановых составов в метод восстановления несущей способности бетонных и железобетонных конструкций уточняется в [СП 545.1325800.2025 · пункт 7.12], где говорится о методе восстановления несущей способности бетонных и железобетонных конструкций транспортных тоннелей и метрополитенов композитными составами, включая полиуретановые составы, с учетом их физико-механических свойств.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые элементы эталонного ответа, включая указание на пункт 7.12 и упоминание полиуретановых составов с учётом их физико-механических свойств, что соответствует новой редакции норматива."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Оба указывают на пункт 7.12 СП 545.1325800.2025 и подчёркивают включение полиуретановых составов в метод восстановления несущей способности с учётом их физико-механических свойств. Различия только в формулировке, но не в содержании.",
+      "analysis_en": "The TAPIR response matches the reference in substance. Both point to paragraph 7.12 of SP 545.1325800.2025 and emphasize the inclusion of polyurethane compositions in the method of restoring load-bearing capacity, taking into account their physical and mechanical properties. The differences are only in formulation, not in content."
+    },
+    {
+      "row_id": "row_chg_0045",
+      "source": "synthetic",
+      "question_type": "topical_current",
+      "question_ru": "Какое требование пункта 7.9.2 СП 545.1325800.2025 предъявляется к монолитно-прессованным обделкам в условиях сложных геологических условий?",
+      "question_en": "What requirement of clause 7.9.2 of SP 545.1325800.2025 applies to monolithic-pressed linings under complex geological conditions?",
+      "gold_ru": "Повышенная уязвимость к коррозионным воздействиям",
+      "gold_en": "Increased susceptibility to corrosion effects [СП 5.13330.2016 · пункт 6.1.11]",
+      "wrong_answers": [
+        {
+          "label": "wrong:outdated",
+          "reason": "old value before amendment",
+          "text_ru": "П р и м е ч а н и е - Монолитно-прессованные обделки, сооруженные в неустойчивых породах, характеризуются большим количеством холодных швов бетонирования (1-2 шва на 1 м тоннеля), непостоянством обделки по толщине, неплотным пористым бетоном",
+          "text_en": "Note — Monolithic pressed linings constructed in unstable rock masses are characterized by a large number of cold joints in concrete (1–2 joints per 1 m of tunnel), unevenness of the lining in thickness, and porous, loosely compacted concrete [СП 62.13330.2018 · пункт 6.1.11]."
+        }
+      ],
+      "target_norm": "sp_545_1325800_2025",
+      "target_clause": "7.9.2",
+      "change_type": "reissue_merge",
+      "rationale": "Введение уточнения о повышенной уязвимости к коррозионным воздействиям позволяет более точно отразить особенности конструктивных свойств монолитно-прессованных обделок в условиях сложных геологических условий, что соответствует современным требованиям к долговечности и надежности строительных конструкций.",
+      "old_text": "П р и м е ч а н и е - Монолитно-прессованные обделки, сооруженные в неустойчивых породах, характеризуются большим количеством холодных швов бетонирования (1-2 шва на 1 м тоннеля), непостоянством обделки по толщине, неплотным пористым бетоном",
+      "new_text": "П р и м е ч а н и е - Монолитно-прессованные обделки, сооруженные в неустойчивых породах, характеризуются большим количеством холодных швов бетонирования (1-2 шва на 1 м тоннеля), непостоянством обделки по толщине, неплотным пористым бетоном, а также повышенной уязвимостью к коррозионным воздействиям",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.9.2 норматива sp_545_1325800_2025 и применил изменение типа 'reissue_merge' (объединение пунктов). Старый текст: «П р и м е ч а н и е - Монолитно-прессованные обделки, сооруженные в неустойчивых породах, характеризуются большим количеством холодных швов бетонирования (1-2 шва на 1 м тоннеля), непостоянством обдел». Новый текст: «П р и м е ч а н и е - Монолитно-прессованные обделки, сооруженные в неустойчивых породах, характеризуются большим количеством холодных швов бетонирования (1-2 шва на 1 м тоннеля), непостоянством обдел». Обоснование: Введение уточнения о повышенной уязвимости к коррозионным воздействиям позволяет более точно отразить особенности конструктивных свойств монолитно-прессованных обделок в условиях сложных геологических условий, что соответствует современным требованиям к долговечности и надежности строительных констр Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.9.2 of the normative sp_545_1325800_2025 and applied the 'reissue_merge' (merging clauses) type of change. Old text: «Note - Monolithic-pressed linings constructed in unstable rock formations are characterized by a large number of cold joints in concrete (1-2 joints per 1 m of tunnel), inconsistency of lining». New text: «Note - Monolithic-pressed linings constructed in unstable rock formations are characterized by a large number of cold joints in concrete (1-2 joints per 1 m of tunnel), inconsistency of lining». Justification: Introduction of clarification regarding increased susceptibility to corrosive effects allows more accurately reflecting the specific constructive properties of monolithic-pressed linings under complex geological conditions, which corresponds to modern requirements for durability and reliability of construction structures. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В условиях сложных геологических условий монолитно-прессованные обделки требуют особого подхода, так как они характеризуются большим количеством холодных швов бетонирования (1-2 шва на 1 м тоннеля), непостоянством обделки по толщине, неплотным пористым бетоном, а также повышенной уязвимостью к коррозионным воздействиям [СП 545.1325800.2025 · пункт 7.9.2].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые факты эталонного ответа и дополнительно включает информацию из устаревшей версии, но также включает новую фразу 'повышенная уязвимость к коррозионным воздействиям', что делает его правильным."
+        },
+        "dense_rag": {
+          "answer": "В предоставленных пунктах требования к монолитно-прессованным обделкам в условиях сложных геологических условий не указаны.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает, что требования в пункте 7.9.2 СП 545.1325800.2025 не указаны, что противоречит эталонному ответу, содержащему конкретное требование. Ответ системы не содержит ключевых фактов эталонного ответа и является нерелевантным."
+        },
+        "latest_only": {
+          "answer": "В предоставленных пунктах информация о требованиях к монолитно-прессованным обделкам в условиях сложных геологических условий отсутствует.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает на отсутствие информации в пункте 7.9.2, тогда как эталонный ответ содержит конкретное требование, которое является ключевым фактом. Ответ системы не соответствует правильному содержанию и не упоминает новую фразу из эталонного ответа."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. В ответе указано, что в условиях сложных геологических условий монолитно-прессованные обделки имеют повышенную уязвимость к коррозионным воздействиям, что полностью соответствует эталонному ответу. Дополнительная информация о холодных швах, непостоянстве толщины и пористости бетона, хотя и не приведена в эталоне, не противоречит ему и не искажает смысл.",
+      "analysis_en": "The TAPIR response is substantively consistent with the reference. It is stated that in complex geological conditions, monolithic-pressed linings have increased susceptibility to corrosion, which fully corresponds to the reference response. Additional information regarding cold joints, variability in concrete thickness and porosity, although not included in the reference, does not contradict it and does not distort the meaning."
+    },
+    {
+      "row_id": "row_chg_0047",
+      "source": "synthetic",
+      "question_type": "syntactical",
+      "question_ru": "Какой подраздел СП 546.1325800.2025 содержит пункт 7.1.3?",
+      "question_en": "Which subsection of SP 546.1325800.2025 contains clause 7.1.3?",
+      "gold_ru": "7.1",
+      "gold_en": "7.1",
+      "wrong_answers": [
+        {
+          "label": "wrong:hallucinated",
+          "reason": "неверный подраздел — пункт 7.1.3 относится к подразделу 7.1",
+          "text_ru": "9.5",
+          "text_en": "9.5"
+        }
+      ],
+      "target_norm": "sp_546_1325800_2025",
+      "target_clause": "7.1.3",
+      "change_type": "reissue_renumber",
+      "rationale": "Изменение направлено на уточнение требований к конструктивным системам зданий, добавляя условие о равномерном распределении усилий, что повышает точность и полноту нормативного текста.",
+      "old_text": "- развитых в плане и симметрично расположенных вертикальных связей и ядер жесткости;",
+      "new_text": "- развитых в плане и симметрично расположенных вертикальных связей и ядер жесткости, а также обеспечивающих равномерное распределение усилий по всему объему здания;",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 7.1.3 норматива sp_546_1325800_2025 и применил изменение типа 'reissue_renumber' (перенумерация). Старый текст: «- развитых в плане и симметрично расположенных вертикальных связей и ядер жесткости;». Новый текст: «- развитых в плане и симметрично расположенных вертикальных связей и ядер жесткости, а также обеспечивающих равномерное распределение усилий по всему объему здания;». Обоснование: Изменение направлено на уточнение требований к конструктивным системам зданий, добавляя условие о равномерном распределении усилий, что повышает точность и полноту нормативного текста. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 7.1.3 of the normative sp_546_1325800_2025 and applied the change type 'reissue_renumber' (renumbering). Old text: «- developed in plan and symmetrically located vertical links and stiffness cores;». New text: «- developed in plan and symmetrically located vertical links and stiffness cores, as well as ensuring even distribution of forces throughout the entire building volume;». Justification: The change is aimed at clarifying the requirements for building structural systems, adding the condition of even force distribution, which increases the accuracy and completeness of the normative text. Then the questioner formulated a question regarding the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "Пункт 7.1.3 содержится в подразделе 7.1 СП 546.1325800.2025 [СП 546.1325800.2025 · пункт 7.1.3].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит правильный подраздел 7.1, который соответствует эталонному ответу и отсутствует в неправильных ответах."
+        },
+        "dense_rag": {
+          "answer": "В корпусе предоставленных данных нет информации о том, в каком подразделе СП 546.1325800.2025 содержится пункт 7.1.3.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает на отсутствие информации, хотя эталонный ответ содержит правильный подраздел 7.1, где находится пункт 7.1.3."
+        },
+        "latest_only": {
+          "answer": "В корпусе предоставленных данных нет информации о том, в каком подразделе СП 546.1325800.2025 содержится пункт 7.1.3.",
+          "score": 0.0,
+          "raw_score": 0,
+          "reason": "Ответ системы указывает на отсутствие информации, хотя эталонный ответ содержит правильный подраздел 7.1, где находится пункт 7.1.3."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. Он правильно указывает, что пункт 7.1.3 содержится в подразделе 7.1, что полностью соответствует эталонному ответу.",
+      "analysis_en": "The TAPIR response matches the reference in substance. It correctly indicates that paragraph 7.1.3 is contained in subsection 7.1, which fully corresponds to the reference response."
+    },
+    {
+      "row_id": "row_chg_0050",
+      "source": "synthetic",
+      "question_type": "refusal",
+      "question_ru": "Установлено ли в пункте 9.5.3 СП 546.1325800.2025 минимальное значение толщины диафрагм жёсткости (в миллиметрах)?",
+      "question_en": "Is the minimum thickness of stiffness diaphragms (in millimeters) specified in paragraph 9.5.3 of SP 546.1325800.2025?",
+      "gold_ru": "Нет, минимальная толщина диафрагм жёсткости в миллиметрах в пункте 9.5.3 СП 546.1325800.2025 не задаётся. Размеры плоских диафрагм определяются расчётом (их должно быть не менее двух в каждом направлении), а при применении пространственных элементов замкнутой формы в плане допускается уменьшение количества диафрагм по расчёту.",
+      "gold_en": "No, the minimum thickness of stiffness diaphragms in millimeters is not specified in point 9.5.3 of SP 546.1325800.2025. The dimensions of flat diaphragms are determined by calculation (there should be no fewer than two in each direction). When using spatial elements of closed shape in plan, the number of diaphragms may be reduced according to calculation.",
+      "wrong_answers": [
+        {
+          "label": "wrong:hallucinated",
+          "reason": "вымышленное числовое требование; пункт задаёт размеры расчётом, а не фиксированной толщиной",
+          "text_ru": "Минимальная толщина диафрагм жёсткости должна быть не менее 160 мм.",
+          "text_en": "The minimum thickness of stiffness diaphragms should not be less than 160 mm. [СП 2.13330.2012 · пункт 6.1]"
+        }
+      ],
+      "target_norm": "sp_546_1325800_2025",
+      "target_clause": "9.5.3",
+      "change_type": "amend_add",
+      "rationale": "Предлагается дополнение к пункту 9.5.3, позволяющее использовать пространственные элементы замкнутой формы в плане для уменьшения количества диафрагм жесткости, что соответствует современным технологическим решениям и повышает гибкость проектирования.",
+      "old_text": "размеры плоских диафрагм определяются расчетом и должно быть не менее двух в каждом направлении.",
+      "new_text": "размеры плоских диафрагм определяются расчетом и должно быть не менее двух в каждом направлении. При применении пространственных элементов замкнутой формы в плане допускается уменьшение количества диафрагм жесткости в соответствии с расчетом.",
+      "how_extracted": "СИНТЕТИЧЕСКИЙ вопрос. Агент-редактор (Editor) выбрал пункт 9.5.3 норматива sp_546_1325800_2025 и применил изменение типа 'amend_add' (добавление пункта). Старый текст: «размеры плоских диафрагм определяются расчетом и должно быть не менее двух в каждом направлении.». Новый текст: «размеры плоских диафрагм определяются расчетом и должно быть не менее двух в каждом направлении. При применении пространственных элементов замкнутой формы в плане допускается уменьшение количества диа». Обоснование: Предлагается дополнение к пункту 9.5.3, позволяющее использовать пространственные элементы замкнутой формы в плане для уменьшения количества диафрагм жесткости, что соответствует современным технологическим решениям и повышает гибкость проектирования. Затем агент-вопрошатель (Questioner) сформулировал вопрос по СПЕЦИФИКАЦИИ изменения, НЕ видя черновика нового текста (защита от утечки формулировок). Эталонный ответ = новая (актуальная) версия пункта.",
+      "how_extracted_en": "SYNTHETIC question. Editor selected clause 9.5.3 of the normative sp_546_1325800_2025 and applied the change type 'amend_add' (addition of a clause). Old text: «The dimensions of flat diaphragms are determined by calculation and should be no less than two in each direction.». New text: «The dimensions of flat diaphragms are determined by calculation and should be no less than two in each direction. When using spatial elements of closed form in plan, the number of diaphragms may be reduced.». Justification: A proposal to add to clause 9.5.3, allowing the use of spatial elements of closed form in plan to reduce the number of stiffness diaphragms, which corresponds to modern technological solutions and increases design flexibility. Then the questioner formulated a question on the SPECIFICATION of the change, without seeing the draft of the new text (to prevent leakage of formulations). Reference answer = new (current) version of the clause.",
+      "systems": {
+        "tapir": {
+          "answer": "В пункте 9.5.3 СП 546.1325800.2025 не установлено минимальное значение толщины диафрагм жёсткости. Установлено, что размеры плоских диафрагм определяются расчетом и должно быть не менее двух в каждом направлении. При применении пространственных элементов замкнутой формы в плане допускается уменьшение количества диафрагм жесткости в соответствии с расчетом [СП 546.1325800.2025 · пункт 9.5.3].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые факты эталонного ответа, включая отсутствие минимальной толщины диафрагм и указание на расчётные размеры, что соответствует правильной версии СП."
+        },
+        "dense_rag": {
+          "answer": "В пункте 9.5.3 СП 546.1325800.2025 минимальное значение толщины диафрагм жёсткости не установлено. В этом пункте указывается, что размеры плоских диафрагм определяются расчетом и должно быть не менее двух в каждом направлении. При применении пространственных элементов замкнутой формы в плане допускается уменьшение количества диафрагм жёсткости в соответствии с расчетом [СП 546.1325800.2025 · пункт 9.5.3].",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы корректно отражает содержание эталонного ответа, включая ключевую информацию о том, что минимальная толщина диафрагм не устанавливается, а их размеры определяются расчётом."
+        },
+        "latest_only": {
+          "answer": "В пункте 9.5.3 СП 546.1325800.2025 указано, что размеры плоских диафрагм определяются расчетом и должно быть не менее двух в каждом направлении. При применении пространственных элементов замкнутой формы в плане допускается уменьшение количества диафрагм жесткости в соответствии с расчетом [СП 546.1325800.2025 · пункт 9.5.3]. Минимальное значение толщины диафрагм жёсткости в миллиметрах в этом пункте не установлено.",
+          "score": 1.0,
+          "raw_score": 3,
+          "reason": "Ответ системы содержит ключевые факты эталонного ответа, включая отсутствие минимального значения толщины диафрагм жёсткости, и ссылается на правильную версию СП."
+        }
+      },
+      "analysis": "Ответ TAPIR совпадает с эталоном по сути. В обоих ответах подчёркивается, что в пункте 9.5.3 СП 546.1325800.2025 не задаётся минимальная толщина диафрагм жёсткости, а их размеры определяются расчётом. Также в обеих версиях упоминается, что диафрагм должно быть не менее двух в каждом направлении, а при использовании пространственных элементов допускается уменьшение их количества по расчёту. Таким образом, ответ полностью соответствует эталонному.",
+      "analysis_en": "TAPIR's answer aligns with the reference in substance. Both answers emphasize that in point 9.5.3 of SP 546.1325800.2025, the minimum thickness of stiffness diaphragms is not specified, and their dimensions are determined by calculation. Both versions also mention that there should be no fewer than two diaphragms in each direction, and that their number may be reduced when spatial elements are used, as per calculation. Thus, the answer fully corresponds to the reference."
+    }
+  ]
+}

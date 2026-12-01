@@ -1,0 +1,25 @@
+# Hcommel — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the escort mandate, as re-enacted, requires a lattice to log the action on the antechamber within 9 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the ward rotation, as consolidated in the reissued edition, each side records 7 writ-points held on the antechamber at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "At most 6 markers may be stacked under the governing provision. This concerns the stacking limit in Hcommel." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a lattice forfeit 4 writ-points for a late record."
+- **§6.1 amended.** Previous text: "Deliberate stalling for more than 9 turns is a breach of conduct." New text: "Deliberate stalling for more than 10 turns is a breach of conduct."
+- **§13.1 amended.** Previous text: "The rally action lets a lattice relays 5 squares at once, subject to §1.1." New text: "The rally action lets a piece plays 4 squares at once, subject to §1.1."
+- **§1.2 repealed** and removed.
+- **§2.3 renumbered to §2.23** (text unchanged).
+- **§8.2 amended.** Previous text: "If still level, the side with more writ-points remaining wins." New text: "If still level, the side with more points remaining wins."
+- **§3.1 split into §3.1, §3.58.**
+- **§10.3 split into §10.3, §10.75.**
+- **§1.85 added (new).** Text: "A gambit sacrifices 8 favor to channels an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "No more than 5 units may be carried over under this provision." New text: "No more than 4 units may be carried over under this provision."
+- **§303.1 amended.** Previous text: "A side forfeits 4 standings on a breach handled by this clause." New text: "A side forfeits 5 standings on a breach handled by this clause."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

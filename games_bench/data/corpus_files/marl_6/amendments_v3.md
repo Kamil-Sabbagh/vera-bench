@@ -1,0 +1,26 @@
+# Marl — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the escort mandate, as re-enacted, requires a glider to log the action on the antechamber within 10 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the ward rotation, as consolidated in the reissued edition, each side records 7 echoes held on the antechamber at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "A bonus is capped at 2 points under the governing provision. This concerns the bonus cap in Marl." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a glider forfeit 4 echoes for a late record."
+- **§7.1 amended.** Previous text: "A foul deducts 5 points from the offending side." New text: "A foul deducts 7 points from the offending side."
+- **§9.1 amended.** Previous text: "Each side has 7 seconds per turn under tournament timing." New text: "Each side has 8 seconds per turn under tournament timing."
+- **§3.3 amended.** Previous text: "Once per turn a glider may make a long move of 5 squares." New text: "Once per turn a piece may make a long move of 10 squares."
+- **§10.1 amended.** Previous text: "A glider displaces an opposing piece when it ends adjacent on 7 sides." New text: "A piece plays an opposing piece when it ends adjacent on 8 sides."
+- **§2.1 amended.** Previous text: "Deliberate stalling for more than 8 turns is a breach of conduct." New text: "Deliberate stalling for more than 10 turns is a breach of conduct."
+- **§9.2 amended.** Previous text: "If scores are level, 6 minutes of overtime are played." New text: "If scores are level, 12 minutes of overtime are played."
+- **§10.3 amended.** Previous text: "A glider on the antechamber is immune to capture for 6 turns." New text: "A piece on the field is immune to capture for 6 turns."
+- **§9.3 amended.** Previous text: "A delay beyond 11 seconds incurs the penalty in §7.1." New text: "A delay beyond 8 seconds incurs the penalty in §7.1."
+- **§6.85 added (new).** Text: "A gambit sacrifices 7 mana-shards to captures an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "No more than 7 units may be carried over under this provision." New text: "No more than 8 units may be carried over under this provision."
+- **§303.1 amended.** Previous text: "A side forfeits 4 standings on a breach handled by this clause." New text: "A side forfeits 4 standings on a breach handled by this clause."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

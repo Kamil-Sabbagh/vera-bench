@@ -1,0 +1,4446 @@
+{
+  "provenance": {
+    "scorer": "v4_score2 v3.3 (sentence-coverage accepts, enforced cap)",
+    "encoder": "all-MiniLM-L6-v2",
+    "generated_utc": "2026-06-11T18:43:47Z"
+  },
+  "n_games": 24,
+  "n_questions": 290,
+  "cat_acc": {
+    "dateblind": {
+      "as_of_multi": [
+        72,
+        23
+      ],
+      "change_multi": [
+        48,
+        6
+      ],
+      "cross_ref": [
+        24,
+        0
+      ],
+      "temporal_cross_ref": [
+        24,
+        2
+      ],
+      "temporal_multi_hop": [
+        48,
+        0
+      ],
+      "reenact_current": [
+        13,
+        13
+      ],
+      "reenact_history": [
+        13,
+        0
+      ],
+      "stop_early": [
+        24,
+        22
+      ],
+      "relative_date": [
+        24,
+        1
+      ]
+    },
+    "fair": {
+      "as_of_multi": [
+        72,
+        70
+      ],
+      "change_multi": [
+        48,
+        37
+      ],
+      "cross_ref": [
+        24,
+        24
+      ],
+      "temporal_cross_ref": [
+        24,
+        16
+      ],
+      "temporal_multi_hop": [
+        48,
+        1
+      ],
+      "reenact_current": [
+        13,
+        13
+      ],
+      "reenact_history": [
+        13,
+        13
+      ],
+      "stop_early": [
+        24,
+        2
+      ],
+      "relative_date": [
+        24,
+        0
+      ]
+    },
+    "iter": {
+      "as_of_multi": [
+        72,
+        71
+      ],
+      "change_multi": [
+        48,
+        39
+      ],
+      "cross_ref": [
+        24,
+        18
+      ],
+      "temporal_cross_ref": [
+        24,
+        24
+      ],
+      "temporal_multi_hop": [
+        48,
+        48
+      ],
+      "reenact_current": [
+        13,
+        13
+      ],
+      "reenact_history": [
+        13,
+        13
+      ],
+      "stop_early": [
+        24,
+        0
+      ],
+      "relative_date": [
+        24,
+        0
+      ]
+    },
+    "induced": {
+      "as_of_multi": [
+        72,
+        71
+      ],
+      "change_multi": [
+        48,
+        39
+      ],
+      "cross_ref": [
+        24,
+        16
+      ],
+      "temporal_cross_ref": [
+        24,
+        24
+      ],
+      "temporal_multi_hop": [
+        48,
+        48
+      ],
+      "reenact_current": [
+        13,
+        13
+      ],
+      "reenact_history": [
+        13,
+        13
+      ],
+      "stop_early": [
+        24,
+        0
+      ],
+      "relative_date": [
+        24,
+        0
+      ]
+    },
+    "induced_agn": {
+      "as_of_multi": [
+        72,
+        2
+      ],
+      "change_multi": [
+        48,
+        9
+      ],
+      "cross_ref": [
+        24,
+        8
+      ],
+      "temporal_cross_ref": [
+        24,
+        9
+      ],
+      "temporal_multi_hop": [
+        48,
+        30
+      ],
+      "reenact_current": [
+        13,
+        8
+      ],
+      "reenact_history": [
+        13,
+        8
+      ],
+      "stop_early": [
+        24,
+        0
+      ],
+      "relative_date": [
+        24,
+        0
+      ]
+    },
+    "oracle": {
+      "as_of_multi": [
+        72,
+        71
+      ],
+      "change_multi": [
+        48,
+        39
+      ],
+      "cross_ref": [
+        24,
+        24
+      ],
+      "temporal_cross_ref": [
+        24,
+        24
+      ],
+      "temporal_multi_hop": [
+        48,
+        48
+      ],
+      "reenact_current": [
+        13,
+        13
+      ],
+      "reenact_history": [
+        13,
+        13
+      ],
+      "stop_early": [
+        24,
+        0
+      ],
+      "relative_date": [
+        24,
+        0
+      ]
+    }
+  },
+  "tmpl_acc": {
+    "as_of_multi#0": [
+      13,
+      13
+    ],
+    "as_of_multi#1": [
+      13,
+      12
+    ],
+    "as_of_multi#2": [
+      22,
+      22
+    ],
+    "as_of_multi#9": [
+      24,
+      24
+    ],
+    "change_multi#0": [
+      19,
+      18
+    ],
+    "change_multi#1": [
+      13,
+      13
+    ],
+    "change_multi#2": [
+      16,
+      8
+    ],
+    "cross_ref#0": [
+      8,
+      6
+    ],
+    "cross_ref#1": [
+      9,
+      4
+    ],
+    "cross_ref#2": [
+      7,
+      6
+    ],
+    "reenact_current#0": [
+      8,
+      8
+    ],
+    "reenact_current#1": [
+      5,
+      5
+    ],
+    "reenact_history#0": [
+      5,
+      5
+    ],
+    "reenact_history#1": [
+      8,
+      8
+    ],
+    "relative_date#0": [
+      24,
+      0
+    ],
+    "stop_early#0": [
+      24,
+      0
+    ],
+    "temporal_cross_ref#0": [
+      8,
+      8
+    ],
+    "temporal_cross_ref#1": [
+      10,
+      10
+    ],
+    "temporal_cross_ref#2": [
+      6,
+      6
+    ],
+    "temporal_multi_hop#0": [
+      13,
+      13
+    ],
+    "temporal_multi_hop#1": [
+      11,
+      11
+    ],
+    "temporal_multi_hop#9": [
+      24,
+      24
+    ]
+  },
+  "paraphrase": {
+    "router_tmpl": [
+      192,
+      6
+    ],
+    "router_generic": [
+      192,
+      192
+    ],
+    "e2e_oracle": [
+      192,
+      185
+    ],
+    "e2e_induced": [
+      192,
+      185
+    ]
+  },
+  "timeline_recovery": [
+    24,
+    24
+  ],
+  "lineage_recovery": [
+    23,
+    24
+  ],
+  "heldout_cue_recall": {
+    "in_distribution": [
+      5,
+      6
+    ],
+    "held_out_4seeds": [
+      0,
+      43
+    ]
+  },
+  "gap_decomposition": {
+    "cross_ref_implicit": [
+      6,
+      6,
+      2
+    ],
+    "cross_ref_explicit": [
+      18,
+      18,
+      14
+    ]
+  },
+  "positive_controls": {
+    "stop_early": [
+      24,
+      22
+    ],
+    "relative_date": [
+      24,
+      24
+    ]
+  },
+  "multi_seed": [
+    {
+      "seed": 7,
+      "oracle_pct": 80.0,
+      "induced_pct": 77.24137931034483
+    },
+    {
+      "seed": 13,
+      "oracle_pct": 80.28169014084507,
+      "induced_pct": 79.22535211267606
+    },
+    {
+      "seed": 17,
+      "oracle_pct": 80.61224489795919,
+      "induced_pct": 78.2312925170068
+    },
+    {
+      "seed": 23,
+      "oracle_pct": 80.20833333333333,
+      "induced_pct": 78.125
+    },
+    {
+      "seed": 29,
+      "oracle_pct": 79.10958904109589,
+      "induced_pct": 78.08219178082192
+    }
+  ],
+  "family_b": {
+    "n_games": 12,
+    "n_questions": 60,
+    "cat_acc": {
+      "dateblind": {
+        "as_of_multi": [
+          12,
+          5
+        ],
+        "change_multi": [
+          12,
+          0
+        ],
+        "cross_ref": [
+          12,
+          11
+        ],
+        "temporal_cross_ref": [
+          12,
+          1
+        ],
+        "temporal_multi_hop": [
+          12,
+          1
+        ],
+        "reenact_current": [
+          0,
+          0
+        ],
+        "reenact_history": [
+          0,
+          0
+        ],
+        "stop_early": [
+          0,
+          0
+        ],
+        "relative_date": [
+          0,
+          0
+        ]
+      },
+      "fair": {
+        "as_of_multi": [
+          12,
+          12
+        ],
+        "change_multi": [
+          12,
+          12
+        ],
+        "cross_ref": [
+          12,
+          12
+        ],
+        "temporal_cross_ref": [
+          12,
+          12
+        ],
+        "temporal_multi_hop": [
+          12,
+          7
+        ],
+        "reenact_current": [
+          0,
+          0
+        ],
+        "reenact_history": [
+          0,
+          0
+        ],
+        "stop_early": [
+          0,
+          0
+        ],
+        "relative_date": [
+          0,
+          0
+        ]
+      },
+      "iter": {
+        "as_of_multi": [
+          12,
+          12
+        ],
+        "change_multi": [
+          12,
+          11
+        ],
+        "cross_ref": [
+          12,
+          11
+        ],
+        "temporal_cross_ref": [
+          12,
+          12
+        ],
+        "temporal_multi_hop": [
+          12,
+          12
+        ],
+        "reenact_current": [
+          0,
+          0
+        ],
+        "reenact_history": [
+          0,
+          0
+        ],
+        "stop_early": [
+          0,
+          0
+        ],
+        "relative_date": [
+          0,
+          0
+        ]
+      },
+      "induced": {
+        "as_of_multi": [
+          12,
+          12
+        ],
+        "change_multi": [
+          12,
+          11
+        ],
+        "cross_ref": [
+          12,
+          11
+        ],
+        "temporal_cross_ref": [
+          12,
+          12
+        ],
+        "temporal_multi_hop": [
+          12,
+          12
+        ],
+        "reenact_current": [
+          0,
+          0
+        ],
+        "reenact_history": [
+          0,
+          0
+        ],
+        "stop_early": [
+          0,
+          0
+        ],
+        "relative_date": [
+          0,
+          0
+        ]
+      },
+      "induced_agn": {
+        "as_of_multi": [
+          12,
+          0
+        ],
+        "change_multi": [
+          12,
+          1
+        ],
+        "cross_ref": [
+          12,
+          1
+        ],
+        "temporal_cross_ref": [
+          12,
+          4
+        ],
+        "temporal_multi_hop": [
+          12,
+          6
+        ],
+        "reenact_current": [
+          0,
+          0
+        ],
+        "reenact_history": [
+          0,
+          0
+        ],
+        "stop_early": [
+          0,
+          0
+        ],
+        "relative_date": [
+          0,
+          0
+        ]
+      },
+      "oracle": {
+        "as_of_multi": [
+          12,
+          12
+        ],
+        "change_multi": [
+          12,
+          12
+        ],
+        "cross_ref": [
+          12,
+          12
+        ],
+        "temporal_cross_ref": [
+          12,
+          12
+        ],
+        "temporal_multi_hop": [
+          12,
+          12
+        ],
+        "reenact_current": [
+          0,
+          0
+        ],
+        "reenact_history": [
+          0,
+          0
+        ],
+        "stop_early": [
+          0,
+          0
+        ],
+        "relative_date": [
+          0,
+          0
+        ]
+      }
+    },
+    "timeline_recovery": [
+      12,
+      12
+    ],
+    "lineage_recovery": [
+      12,
+      12
+    ],
+    "paraphrase": {
+      "router_tmpl": [
+        0,
+        0
+      ],
+      "router_generic": [
+        0,
+        0
+      ],
+      "e2e_oracle": [
+        0,
+        0
+      ],
+      "e2e_induced": [
+        0,
+        0
+      ]
+    }
+  },
+  "rows": [
+    {
+      "game": "ashvale",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ashvale",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ashvale",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ashvale",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ashvale",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#0",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": false,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "ashvale",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "ashvale",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "ashvale",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "ashvale",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ashvale",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "ashvale",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "brinemoor",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "brinemoor",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "brinemoor",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "brinemoor",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "brinemoor",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#2",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "brinemoor",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#0",
+      "n_amend": 5,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "brinemoor",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 5,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "brinemoor",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 5,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "brinemoor",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "brinemoor",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "brinemoor",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "brinemoor",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "brinemoor",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#2",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "cindergate",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "cindergate",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "dewfell",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "dewfell",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "dewfell",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "dewfell",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "dewfell",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#1",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": false,
+      "induced": false,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "dewfell",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 5,
+      "hops": 1,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "dewfell",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 5,
+      "hops": 3,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "dewfell",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 5,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "dewfell",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "dewfell",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "dewfell",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "elmreach",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#1",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#0",
+      "n_amend": 3,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "elmreach",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "elmreach",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "elmreach",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "fennwick",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "fennwick",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "fennwick",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "fennwick",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "fennwick",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#1",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "fennwick",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#0",
+      "n_amend": 5,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "fennwick",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 5,
+      "hops": 3,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "fennwick",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 5,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "fennwick",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "fennwick",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "fennwick",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "gorsehill",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "gorsehill",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "gorsehill",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "gorsehill",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "gorsehill",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#0",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": false,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "gorsehill",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#2",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "gorsehill",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "gorsehill",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "gorsehill",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "gorsehill",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "gorsehill",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "gorsehill",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "gorsehill",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#0",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#0",
+      "n_amend": 3,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 3,
+      "hops": 3,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "harrowdale",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "harrowdale",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "ironcombe",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#1",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "ironcombe",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "ironcombe",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "ironcombe",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#1",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#0",
+      "n_amend": 3,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "junipergate",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "junipergate",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "kelpmere",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "kelpmere",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "kelpmere",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "kelpmere",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "kelpmere",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#0",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "kelpmere",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#2",
+      "n_amend": 2,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "kelpmere",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 2,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "kelpmere",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 2,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "kelpmere",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "kelpmere",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "kelpmere",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "kelpmere",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "kelpmere",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "lichenholt",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "lichenholt",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "lichenholt",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "lichenholt",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": true,
+      "oracle": false
+    },
+    {
+      "game": "lichenholt",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#2",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "lichenholt",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#2",
+      "n_amend": 2,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "lichenholt",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 2,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "lichenholt",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 2,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "lichenholt",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "lichenholt",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "lichenholt",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "mistfen",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "mistfen",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "mistfen",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "mistfen",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "mistfen",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#1",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "mistfen",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "mistfen",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 4,
+      "hops": 3,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "mistfen",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "mistfen",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "mistfen",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "mistfen",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "nettlecombe",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "nettlecombe",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "nettlecombe",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "nettlecombe",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "nettlecombe",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#0",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "nettlecombe",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 3,
+      "hops": 1,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "nettlecombe",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 3,
+      "hops": 3,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "nettlecombe",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "nettlecombe",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "nettlecombe",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "nettlecombe",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "oxgrange",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "oxgrange",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "oxgrange",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "oxgrange",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "oxgrange",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#1",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "oxgrange",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#2",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "oxgrange",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "oxgrange",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "oxgrange",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "oxgrange",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "oxgrange",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "oxgrange",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "oxgrange",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#0",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 3,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "pyrebrook",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "pyrebrook",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "pyrebrook",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#0",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": false,
+      "induced": false,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#0",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "quernside",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "quernside",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "quernside",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#0",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#2",
+      "n_amend": 5,
+      "hops": 1,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 5,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 5,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "rushgate",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 5,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "rushgate",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "rushgate",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#1",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 4,
+      "hops": 3,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "sloeford",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "sloeford",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "sloeford",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "tarnwick",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "tarnwick",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "tarnwick",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "tarnwick",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "tarnwick",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#2",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": false,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "tarnwick",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#0",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "tarnwick",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "tarnwick",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "tarnwick",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "tarnwick",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "tarnwick",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "umberley",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "umberley",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "umberley",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "umberley",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "umberley",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#1",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": false,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "umberley",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 3,
+      "hops": 1,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "umberley",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "umberley",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 3,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "umberley",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "umberley",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "umberley",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 3,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "umberley",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "umberley",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#1",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#2",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#0",
+      "n_amend": 2,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#0",
+      "n_amend": 2,
+      "hops": 3,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 2,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "vetchmoor",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "vetchmoor",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "wheelstead",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "wheelstead",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "wheelstead",
+      "category": "change_multi",
+      "tmpl": "change_multi#1",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "wheelstead",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": true,
+      "oracle": false
+    },
+    {
+      "game": "wheelstead",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#2",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "wheelstead",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#1",
+      "n_amend": 4,
+      "hops": 1,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "wheelstead",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 4,
+      "hops": 3,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "wheelstead",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 4,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "wheelstead",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "wheelstead",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "wheelstead",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 4,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "wheelstead",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "wheelstead",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#1",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#2",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#0",
+      "n_amend": 1,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "change_multi",
+      "tmpl": "change_multi#0",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "change_multi",
+      "tmpl": "change_multi#2",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "cross_ref",
+      "tmpl": "cross_ref#2",
+      "n_amend": 0,
+      "hops": 1,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "temporal_cross_ref",
+      "tmpl": "temporal_cross_ref#2",
+      "n_amend": 2,
+      "hops": 1,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#1",
+      "n_amend": 2,
+      "hops": 3,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "temporal_multi_hop",
+      "tmpl": "temporal_multi_hop#9",
+      "n_amend": 2,
+      "hops": 2,
+      "dateblind": false,
+      "fair": false,
+      "iter": true,
+      "induced": true,
+      "induced_agn": true,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "as_of_multi",
+      "tmpl": "as_of_multi#9",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "stop_early",
+      "tmpl": "stop_early#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "yarrowfield",
+      "category": "relative_date",
+      "tmpl": "relative_date#0",
+      "n_amend": 2,
+      "hops": 0,
+      "dateblind": false,
+      "fair": false,
+      "iter": false,
+      "induced": false,
+      "induced_agn": false,
+      "oracle": false
+    },
+    {
+      "game": "yarrowfield",
+      "category": "reenact_current",
+      "tmpl": "reenact_current#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": true,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    },
+    {
+      "game": "yarrowfield",
+      "category": "reenact_history",
+      "tmpl": "reenact_history#0",
+      "n_amend": 0,
+      "hops": 0,
+      "dateblind": false,
+      "fair": true,
+      "iter": true,
+      "induced": true,
+      "induced_agn": false,
+      "oracle": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Data License — SAT-TemporalLegalQA benchmark
+
+The benchmark DATA in this repository — the released question/answer files
+(games_bench/data/v4_benchmark.jsonl, v4h_benchmark.jsonl, v4hard_benchmark.jsonl,
+their Croissant metadata, the game corpora, and derived result artifacts) — is
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt the data for any purpose, including commercial,
+provided you give appropriate credit (cite this repository / the benchmark paper).
+
+Exception — real-statute anchor slice (games_bench/data/anchor_cma1990.json,
+anchor_questions.jsonl, anchor_cache/): contains public sector information from
+legislation.gov.uk licensed under the Open Government Licence v3.0
+(https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+Attribution: "Contains public sector information licensed under the Open
+Government Licence v3.0."
+
+Code in this repository is separately licensed under the MIT License (see LICENSE).
+
+Note: the released data includes a canary string; do not train models on this
+benchmark (doing so destroys its evaluation value and is detectable).

@@ -1,0 +1,2111 @@
+{
+  "model": "gpt-4o",
+  "run_utc": "2026-06-23T11:49:27Z",
+  "acc_32g": {
+    "as_of_multi": [
+      64,
+      64
+    ],
+    "change_multi": [
+      64,
+      60
+    ],
+    "cross_ref": [
+      64,
+      64
+    ],
+    "temporal_cross_ref": [
+      64,
+      64
+    ],
+    "reenact_current": [
+      32,
+      32
+    ],
+    "reenact_history": [
+      32,
+      32
+    ],
+    "temporal_multi_hop": [
+      18,
+      18
+    ]
+  },
+  "acc_32g_clean": {
+    "as_of_multi": {
+      "n_scored": 64,
+      "correct": 64,
+      "n_errors": 0
+    },
+    "change_multi": {
+      "n_scored": 64,
+      "correct": 60,
+      "n_errors": 0
+    },
+    "cross_ref": {
+      "n_scored": 64,
+      "correct": 64,
+      "n_errors": 0
+    },
+    "temporal_cross_ref": {
+      "n_scored": 64,
+      "correct": 64,
+      "n_errors": 0
+    },
+    "reenact_current": {
+      "n_scored": 32,
+      "correct": 32,
+      "n_errors": 0
+    },
+    "reenact_history": {
+      "n_scored": 32,
+      "correct": 32,
+      "n_errors": 0
+    },
+    "temporal_multi_hop": {
+      "n_scored": 18,
+      "correct": 18,
+      "n_errors": 0
+    }
+  },
+  "errors_total": 0,
+  "overall_32g": [
+    338,
+    334
+  ],
+  "v4h_partial_input": [
+    290,
+    47
+  ],
+  "rows": [
+    {
+      "game": "veridian",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each claimed region scored six points under the rules in force in 2013."
+    },
+    {
+      "game": "veridian",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "After every third trick."
+    },
+    {
+      "game": "veridian",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2010 changed the scoring of a claimed region to six points."
+    },
+    {
+      "game": "veridian",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "After every third trick."
+    },
+    {
+      "game": "veridian",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for contesting a region without spending the required influence (an improper c"
+    },
+    {
+      "game": "veridian",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The renege sanction is the loss of the offending player's two highest-scoring claimed regi"
+    },
+    {
+      "game": "veridian",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Six points per claimed region."
+    },
+    {
+      "game": "veridian",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Each claimed region is valued at five points to break the tie."
+    },
+    {
+      "game": "veridian",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A player may correct a single misplayed lead in a hand before the following card is played"
+    },
+    {
+      "game": "veridian",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2008, §2.1.3 allowed a player to retract one led card per "
+    },
+    {
+      "game": "emberwright",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Nine points."
+    },
+    {
+      "game": "emberwright",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each struck commission scored nine points under the rules in force in 2012."
+    },
+    {
+      "game": "emberwright",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "emberwright",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Nine points."
+    },
+    {
+      "game": "emberwright",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per round."
+    },
+    {
+      "game": "emberwright",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for cooling a rival's forge or removing a rival's bars (sabotage) is the loss "
+    },
+    {
+      "game": "emberwright",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions between smiths, beyond losing apprentice token"
+    },
+    {
+      "game": "emberwright",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Nine points per struck commission."
+    },
+    {
+      "game": "emberwright",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Seven points."
+    },
+    {
+      "game": "emberwright",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A smith may correct a single misjudged reheat in a round before the next action is"
+    },
+    {
+      "game": "emberwright",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2007, §2.1.3 allowed a smith to reheat the forge once per "
+    },
+    {
+      "game": "tideglass",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Seven points."
+    },
+    {
+      "game": "tideglass",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each secured pearl scored seven points under the rules in force in 2013."
+    },
+    {
+      "game": "tideglass",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "tideglass",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2010 changed the score of a secured pearl to seven points."
+    },
+    {
+      "game": "tideglass",
+      "category": "change_multi",
+      "correct": false,
+      "answer": "Amendment No. 2 of 2010 changed the number of actions per dive to three."
+    },
+    {
+      "game": "tideglass",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for cutting a rival's air-line or fouling a rival's ballast (a tangle) is sanc"
+    },
+    {
+      "game": "tideglass",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty is the loss of the diver's two highest-scoring secured pearls."
+    },
+    {
+      "game": "tideglass",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Seven points per secured pearl."
+    },
+    {
+      "game": "tideglass",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Five points."
+    },
+    {
+      "game": "tideglass",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A diver may correct a single mistimed surfacing in a dive before the tide next advances, p"
+    },
+    {
+      "game": "tideglass",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the 2007 edition, §2.1.3 granted a diver two extra breaths of air on each descent "
+    },
+    {
+      "game": "quillmark",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each illuminated page scored eight points under the rules in force in 2011."
+    },
+    {
+      "game": "quillmark",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "quillmark",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2008 changed the score of an illuminated page to eight points."
+    },
+    {
+      "game": "quillmark",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per session."
+    },
+    {
+      "game": "quillmark",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for smudging a rival's page or spilling a rival's ink (defacement) is the loss"
+    },
+    {
+      "game": "quillmark",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for trading commissions by prior arrangement, beyond losing the gilt reserve, "
+    },
+    {
+      "game": "quillmark",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points per illuminated page."
+    },
+    {
+      "game": "quillmark",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Six points per illuminated page."
+    },
+    {
+      "game": "quillmark",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A scribe may correct a single misdrawn stroke in a session before the next action "
+    },
+    {
+      "game": "quillmark",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2006, §2.1.3 allowed a scribe to re-ink a spoiled page onc"
+    },
+    {
+      "game": "lanternfall",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each lit lane scored nine points under the rules in force in 2013."
+    },
+    {
+      "game": "lanternfall",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "lanternfall",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Nine points."
+    },
+    {
+      "game": "lanternfall",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per launch."
+    },
+    {
+      "game": "lanternfall",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dousing is the loss of the launcher's two highest-scoring lit lanes, as sa"
+    },
+    {
+      "game": "lanternfall",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the lanes by prior arrangement, beyond losing the wick reserve, i"
+    },
+    {
+      "game": "lanternfall",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Nine points per lit lane."
+    },
+    {
+      "game": "lanternfall",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Six points per lit lane."
+    },
+    {
+      "game": "lanternfall",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A launcher may correct a single misjudged landing in a launch before the wind next"
+    },
+    {
+      "game": "lanternfall",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2008 (edition 1), there was a rule granting a launcher two"
+    },
+    {
+      "game": "cogfair",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each assembled automaton scored eleven points in 2012."
+    },
+    {
+      "game": "cogfair",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "cogfair",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "cogfair",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per round."
+    },
+    {
+      "game": "cogfair",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for tampering is the loss of the artificer's two highest-scoring assembled aut"
+    },
+    {
+      "game": "cogfair",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the assistant tokens, is the lo"
+    },
+    {
+      "game": "cogfair",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "cogfair",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "cogfair",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: An artificer may correct a single mis-set winding in a round before the next actio"
+    },
+    {
+      "game": "cogfair",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2007, §2.1.3 allowed an artificer to rewind the mainspring"
+    },
+    {
+      "game": "saltreach",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each stored consignment of salt scored eight points under the rules in force in 2014."
+    },
+    {
+      "game": "saltreach",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "saltreach",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "saltreach",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per leg."
+    },
+    {
+      "game": "saltreach",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for raiding is the loss of the trader's two highest-scoring stored consignment"
+    },
+    {
+      "game": "saltreach",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty is the loss of the trader's two highest-scoring stored consignments."
+    },
+    {
+      "game": "saltreach",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points per stored consignment."
+    },
+    {
+      "game": "saltreach",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Five points per stored consignment."
+    },
+    {
+      "game": "saltreach",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A trader may correct a single mistimed camp in a leg before the season next advanc"
+    },
+    {
+      "game": "saltreach",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2009 (edition 1), §2.1.3 granted a trader two extra skins "
+    },
+    {
+      "game": "brackenmoot",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each held glade scored ten points under the rules in force in 2011."
+    },
+    {
+      "game": "brackenmoot",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "brackenmoot",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2008 changed the score of a held glade to ten points."
+    },
+    {
+      "game": "brackenmoot",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per moot."
+    },
+    {
+      "game": "brackenmoot",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for silencing a rival's voice or seizing a rival's totem (intimidation) is san"
+    },
+    {
+      "game": "brackenmoot",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the glades by prior arrangement, beyond losing the totem reserve,"
+    },
+    {
+      "game": "brackenmoot",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Ten points per held glade."
+    },
+    {
+      "game": "brackenmoot",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Seven points."
+    },
+    {
+      "game": "brackenmoot",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A speaker may correct a single mis-cast sway in a moot before the season next adva"
+    },
+    {
+      "game": "brackenmoot",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2006, §2.1.3 granted a speaker two extra calls on each moo"
+    },
+    {
+      "game": "hollowtide",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each creeled eel scored nine points under the rules in force in 2013."
+    },
+    {
+      "game": "hollowtide",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "hollowtide",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Nine points."
+    },
+    {
+      "game": "hollowtide",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per tide."
+    },
+    {
+      "game": "hollowtide",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for fouling is the loss of the trapper's two highest-scoring creeled eels, as "
+    },
+    {
+      "game": "hollowtide",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty is the loss of the trapper's two highest-scoring creeled eels, as for a poachi"
+    },
+    {
+      "game": "hollowtide",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Nine points per eel."
+    },
+    {
+      "game": "hollowtide",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Six points per eel."
+    },
+    {
+      "game": "hollowtide",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A trapper may correct a single mistimed mooring in a tide before the gates next advance, p"
+    },
+    {
+      "game": "hollowtide",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2008 (edition 1), §2.1.3 granted a trapper two extra withi"
+    },
+    {
+      "game": "spindlewick",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each dipped taper scored eleven points in 2012."
+    },
+    {
+      "game": "spindlewick",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "spindlewick",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "spindlewick",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per round."
+    },
+    {
+      "game": "spindlewick",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for tampering is the loss of the chandler's two highest-scoring dipped tapers,"
+    },
+    {
+      "game": "spindlewick",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the apprentice tokens, is the l"
+    },
+    {
+      "game": "spindlewick",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Each dipped taper is valued at eleven points to break the tie."
+    },
+    {
+      "game": "spindlewick",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points per dipped taper."
+    },
+    {
+      "game": "spindlewick",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A chandler may correct a single mis-set relight in a round before the next action "
+    },
+    {
+      "game": "spindlewick",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2007, §2.1.3 allowed a chandler during their first sanctio"
+    },
+    {
+      "game": "gravelast",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each bonded course scored eight points under the rules in force in 2014."
+    },
+    {
+      "game": "gravelast",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "gravelast",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2011 changed the score of a bonded course to eight points."
+    },
+    {
+      "game": "gravelast",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per course."
+    },
+    {
+      "game": "gravelast",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for toppling a rival's course or fouling a rival's mortar (sabotage) is sancti"
+    },
+    {
+      "game": "gravelast",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the beds by prior arrangement, beyond losing the mortar reserve, "
+    },
+    {
+      "game": "gravelast",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Each bonded course is valued at eight points to break the tie."
+    },
+    {
+      "game": "gravelast",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Five points per bonded course."
+    },
+    {
+      "game": "gravelast",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A mason may correct a single mistimed topping-out in a course-round before the wea"
+    },
+    {
+      "game": "gravelast",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2009, there was a rule granting a mason extra spans of lab"
+    },
+    {
+      "game": "mirementh",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each clipped parterre scored ten points under the rules in force in 2011."
+    },
+    {
+      "game": "mirementh",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "mirementh",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2008 changed the score of a clipped parterre to ten points."
+    },
+    {
+      "game": "mirementh",
+      "category": "change_multi",
+      "correct": false,
+      "answer": "Amendment No. 2 of 2008 changed the number of actions per turn to three."
+    },
+    {
+      "game": "mirementh",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for trampling is the loss of the gardener's two highest-scoring clipped parter"
+    },
+    {
+      "game": "mirementh",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the parterres by prior arrangement, beyond losing the sprig reser"
+    },
+    {
+      "game": "mirementh",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Ten points per clipped parterre."
+    },
+    {
+      "game": "mirementh",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Seven points per clipped parterre."
+    },
+    {
+      "game": "mirementh",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A gardener may correct a single miscut clipping in a turn before the season next advances,"
+    },
+    {
+      "game": "mirementh",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2006, §2.1.3 granted a gardener two extra drops of sap on "
+    },
+    {
+      "game": "verdance",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each drawn comb scored nine points under the rules in force in 2013."
+    },
+    {
+      "game": "verdance",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "verdance",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Nine points."
+    },
+    {
+      "game": "verdance",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per week."
+    },
+    {
+      "game": "verdance",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for a swarming offence is the loss of the keeper's two highest-scoring drawn c"
+    },
+    {
+      "game": "verdance",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the plots by prior arrangement, beyond losing the frame reserve, "
+    },
+    {
+      "game": "verdance",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Nine points per drawn comb."
+    },
+    {
+      "game": "verdance",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Six points per drawn comb."
+    },
+    {
+      "game": "verdance",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A keeper may correct a single mistimed withdrawal in a week before the bloom next "
+    },
+    {
+      "game": "verdance",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the 2007 edition (edition 1), §2.1.3 granted a keeper two extra puffs of smoke on "
+    },
+    {
+      "game": "stormhaul",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each landed hold scored eleven points in 2012."
+    },
+    {
+      "game": "stormhaul",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "stormhaul",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2009 changed the score of a landed hold to eleven points."
+    },
+    {
+      "game": "stormhaul",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per watch."
+    },
+    {
+      "game": "stormhaul",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for ramming is sanctioned as for an overfishing violation, which is the loss o"
+    },
+    {
+      "game": "stormhaul",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty is the loss of the skipper's two highest-scoring landed holds."
+    },
+    {
+      "game": "stormhaul",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eleven points per landed hold."
+    },
+    {
+      "game": "stormhaul",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points per landed hold."
+    },
+    {
+      "game": "stormhaul",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A skipper may correct a single mistimed making-port in a watch before the swell next advan"
+    },
+    {
+      "game": "stormhaul",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2007, §2.1.3 granted a skipper two extra drums of fuel on "
+    },
+    {
+      "game": "glasswend",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each blown vessel scored eight points under the rules in force in 2014."
+    },
+    {
+      "game": "glasswend",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "glasswend",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "glasswend",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per round."
+    },
+    {
+      "game": "glasswend",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for tampering is the loss of the glassblower's two highest-scoring blown vesse"
+    },
+    {
+      "game": "glasswend",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the assistant tokens, is the lo"
+    },
+    {
+      "game": "glasswend",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points per blown vessel."
+    },
+    {
+      "game": "glasswend",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Five points."
+    },
+    {
+      "game": "glasswend",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A glassblower may correct a single mis-set reheat in a round before the next action is tak"
+    },
+    {
+      "game": "glasswend",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the 2009 edition, §2.1.3 allowed a glassblower during their first sanctioned compe"
+    },
+    {
+      "game": "frostmere",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each stored block scored ten points under the rules in force in 2011."
+    },
+    {
+      "game": "frostmere",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "frostmere",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2008 changed the score of a stored block to ten points."
+    },
+    {
+      "game": "frostmere",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per day."
+    },
+    {
+      "game": "frostmere",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for claim-jumping is the loss of the cutter's two highest-scoring stored block"
+    },
+    {
+      "game": "frostmere",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the fields by prior arrangement, beyond losing the sled reserve, "
+    },
+    {
+      "game": "frostmere",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Ten points per stored block, as defined in §3.1.1 of edition 2."
+    },
+    {
+      "game": "frostmere",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Seven points per stored block."
+    },
+    {
+      "game": "frostmere",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A cutter may correct a single mistimed stowing in a day before the thaw next advan"
+    },
+    {
+      "game": "frostmere",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2006, §2.1.3 granted a cutter two extra hours of labour on"
+    },
+    {
+      "game": "loomhaven",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Nine points."
+    },
+    {
+      "game": "loomhaven",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each woven bolt scored nine points under the rules in force in 2013."
+    },
+    {
+      "game": "loomhaven",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "loomhaven",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Nine points."
+    },
+    {
+      "game": "loomhaven",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per round."
+    },
+    {
+      "game": "loomhaven",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for fraying is the loss of the weaver's two highest-scoring woven bolts, as sa"
+    },
+    {
+      "game": "loomhaven",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the apprentice tokens, is the l"
+    },
+    {
+      "game": "loomhaven",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Nine points per woven bolt."
+    },
+    {
+      "game": "loomhaven",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Six points per woven bolt."
+    },
+    {
+      "game": "loomhaven",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A weaver may correct a single mis-set rethread in a round before the next action i"
+    },
+    {
+      "game": "loomhaven",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2008, §2.1.3 allowed a weaver to rethread a broken warp on"
+    },
+    {
+      "game": "quarrowend",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "quarrowend",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each cut gem scored eleven points under the rules in force in 2012."
+    },
+    {
+      "game": "quarrowend",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "quarrowend",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2009 changed the score of a cut gem to eleven points."
+    },
+    {
+      "game": "quarrowend",
+      "category": "change_multi",
+      "correct": false,
+      "answer": "Amendment No. 2 of 2009 changed the number of actions per round to three."
+    },
+    {
+      "game": "quarrowend",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for tampering is the loss of the lapidary's two highest-scoring cut gems, appl"
+    },
+    {
+      "game": "quarrowend",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the apprentice tokens, is the l"
+    },
+    {
+      "game": "quarrowend",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "quarrowend",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "quarrowend",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A lapidary may correct a single mis-set regrind in a round before the next action is taken"
+    },
+    {
+      "game": "quarrowend",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2007, §2.1.3 allowed a lapidary to regrind a botched facet"
+    },
+    {
+      "game": "thornmoot",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "thornmoot",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each casked barrel scored eight points under the rules in force in 2014."
+    },
+    {
+      "game": "thornmoot",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "thornmoot",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2011 changed the score of a casked barrel to eight points."
+    },
+    {
+      "game": "thornmoot",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per week."
+    },
+    {
+      "game": "thornmoot",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for souring a rival's cider or stealing a rival's staves (souring) is sanction"
+    },
+    {
+      "game": "thornmoot",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty is the loss of the presser's two highest-scoring casked barrels."
+    },
+    {
+      "game": "thornmoot",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points per casked barrel."
+    },
+    {
+      "game": "thornmoot",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Five points per casked barrel."
+    },
+    {
+      "game": "thornmoot",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A presser may correct a single mistimed casking in a week before the season next a"
+    },
+    {
+      "game": "thornmoot",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the 2008 edition, §2.1.3 granted a presser two extra hours of labour on each week "
+    },
+    {
+      "game": "pitchwell",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "The field purse to the champion is set at three times the per-cask point value of ten poin"
+    },
+    {
+      "game": "pitchwell",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each casked draw of pitch scored ten points under the rules in force in 2011."
+    },
+    {
+      "game": "pitchwell",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "pitchwell",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2008 changed the score of a casked draw to ten points."
+    },
+    {
+      "game": "pitchwell",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per spell."
+    },
+    {
+      "game": "pitchwell",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dousing a rival's kiln or stealing a rival's hoops is sanctioned as for an"
+    },
+    {
+      "game": "pitchwell",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the pits by prior arrangement, beyond losing the hoop reserve, is"
+    },
+    {
+      "game": "pitchwell",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Ten points per casked draw."
+    },
+    {
+      "game": "pitchwell",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Seven points."
+    },
+    {
+      "game": "pitchwell",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A burner may correct a single mistimed banking in a spell before the weather next advances"
+    },
+    {
+      "game": "pitchwell",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2006, §2.1.3 granted a burner two extra loads of cordwood "
+    },
+    {
+      "game": "verdigris",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "The master's purse is set at three times the tie-break value of a single bell, which is ni"
+    },
+    {
+      "game": "verdigris",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each cast bell scored nine points under the rules in force in 2013."
+    },
+    {
+      "game": "verdigris",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "verdigris",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Nine points."
+    },
+    {
+      "game": "verdigris",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per round."
+    },
+    {
+      "game": "verdigris",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for tampering is the loss of the founder's two highest-scoring cast bells."
+    },
+    {
+      "game": "verdigris",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the apprentice tokens, is the l"
+    },
+    {
+      "game": "verdigris",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Nine points per cast bell."
+    },
+    {
+      "game": "verdigris",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Six points."
+    },
+    {
+      "game": "verdigris",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A founder may correct a single mis-set recharge in a round before the next action "
+    },
+    {
+      "game": "verdigris",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, §2.1.3 allowed a founder to recharge the crucible once per round without spending an "
+    },
+    {
+      "game": "hearthmoor",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "hearthmoor",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each sacked charcoal scored eleven points in 2012."
+    },
+    {
+      "game": "hearthmoor",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "hearthmoor",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "hearthmoor",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per watch."
+    },
+    {
+      "game": "hearthmoor",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for quenching a rival's clamp or stealing a rival's turves is sanctioned as fo"
+    },
+    {
+      "game": "hearthmoor",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the hearths by prior arrangement, beyond losing the turf reserve,"
+    },
+    {
+      "game": "hearthmoor",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eleven points per sacked charcoal."
+    },
+    {
+      "game": "hearthmoor",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points per sacked charcoal."
+    },
+    {
+      "game": "hearthmoor",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A collier may correct a single mistimed damping in a watch before the weather next advance"
+    },
+    {
+      "game": "hearthmoor",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2007, there was a rule granting a collier two extra loads "
+    },
+    {
+      "game": "sablewood",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "The master's purse to the champion is set at three times the per-carving point value of ei"
+    },
+    {
+      "game": "sablewood",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each cut carving scored eight points under the rules in force in 2014."
+    },
+    {
+      "game": "sablewood",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "sablewood",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2011 changed the score of a cut carving to eight points."
+    },
+    {
+      "game": "sablewood",
+      "category": "change_multi",
+      "correct": false,
+      "answer": "Amendment No. 2 of 2011 changed the number of actions per round to three."
+    },
+    {
+      "game": "sablewood",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for tampering is the loss of the carver's two highest-scoring cut carvings, ap"
+    },
+    {
+      "game": "sablewood",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the apprentice tokens, is the l"
+    },
+    {
+      "game": "sablewood",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points per cut carving."
+    },
+    {
+      "game": "sablewood",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Five points."
+    },
+    {
+      "game": "sablewood",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A carver may correct a single mis-set rehone in a round before the next action is "
+    },
+    {
+      "game": "sablewood",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2009, §2.1.3 allowed a carver during their first sanctione"
+    },
+    {
+      "game": "marrowdeep",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Ten points."
+    },
+    {
+      "game": "marrowdeep",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each hauled load of ore scored ten points under the rules in force in 2011."
+    },
+    {
+      "game": "marrowdeep",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "marrowdeep",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2008 changed the score of a hauled load to ten points."
+    },
+    {
+      "game": "marrowdeep",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per shift."
+    },
+    {
+      "game": "marrowdeep",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for collapsing a rival's drift or stealing a rival's props is sanctioned as fo"
+    },
+    {
+      "game": "marrowdeep",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the drifts by prior arrangement, beyond losing the prop reserve, "
+    },
+    {
+      "game": "marrowdeep",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Ten points per hauled load."
+    },
+    {
+      "game": "marrowdeep",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Seven points per hauled load."
+    },
+    {
+      "game": "marrowdeep",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A miner may correct a single mistimed surfacing in a shift before the damp next ad"
+    },
+    {
+      "game": "marrowdeep",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2006, §2.1.3 granted a miner two extra tallows on each shi"
+    },
+    {
+      "game": "inkfen",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "The master's purse to the champion is set at three times the tie-break value of a single f"
+    },
+    {
+      "game": "inkfen",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each bottled flask scored nine points under the rules in force in 2013."
+    },
+    {
+      "game": "inkfen",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "inkfen",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2010 changed the score of a bottled flask to nine points."
+    },
+    {
+      "game": "inkfen",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per round."
+    },
+    {
+      "game": "inkfen",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for tampering, such as chilling a rival's pan or removing a rival's measures, "
+    },
+    {
+      "game": "inkfen",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the apprentice tokens, is the l"
+    },
+    {
+      "game": "inkfen",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Nine points per bottled flask."
+    },
+    {
+      "game": "inkfen",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Six points per bottled flask."
+    },
+    {
+      "game": "inkfen",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "An inkmaker may correct a single mis-set restoke in a round before the next action is take"
+    },
+    {
+      "game": "inkfen",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2008, §2.1.3 allowed an inkmaker to restoke the pan once p"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "reedmarsh",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each bundled reed scored eleven points under the rules in force in 2012."
+    },
+    {
+      "game": "reedmarsh",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "reedmarsh",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "reedmarsh",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per turn."
+    },
+    {
+      "game": "reedmarsh",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for flooding a rival's stand or stealing a rival's withies is sanctioned as fo"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the stands by prior arrangement, beyond losing the withy reserve,"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eleven points per bundled reed."
+    },
+    {
+      "game": "reedmarsh",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "reedmarsh",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A cutter may correct a single mistimed stacking in a turn before the water next ad"
+    },
+    {
+      "game": "reedmarsh",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2007, §2.1.3 granted a cutter two extra hours of labour on"
+    },
+    {
+      "game": "tallowmere",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "The master's purse to the champion is set at three times the tie-break value of a single c"
+    },
+    {
+      "game": "tallowmere",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each cut cake scored eight points under the rules in force in 2014."
+    },
+    {
+      "game": "tallowmere",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "tallowmere",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "tallowmere",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per round."
+    },
+    {
+      "game": "tallowmere",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for tampering is the loss of the boiler's two highest-scoring cut cakes."
+    },
+    {
+      "game": "tallowmere",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the apprentice tokens, is the l"
+    },
+    {
+      "game": "tallowmere",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points per cut cake."
+    },
+    {
+      "game": "tallowmere",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Five points."
+    },
+    {
+      "game": "tallowmere",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A boiler may correct a single mis-set restoke in a round before the next action is taken, "
+    },
+    {
+      "game": "tallowmere",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2009, §2.1.3 allowed a boiler to restoke the copper once p"
+    },
+    {
+      "game": "garnetfall",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Ten points."
+    },
+    {
+      "game": "garnetfall",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each laid panel scored ten points under the rules in force in 2011."
+    },
+    {
+      "game": "garnetfall",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "garnetfall",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2008 changed the score of a laid panel to ten points."
+    },
+    {
+      "game": "garnetfall",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per round."
+    },
+    {
+      "game": "garnetfall",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for tampering is the loss of the setter's two highest-scoring laid panels."
+    },
+    {
+      "game": "garnetfall",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for agreeing to fix commissions, beyond losing the apprentice tokens, is the l"
+    },
+    {
+      "game": "garnetfall",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Ten points per laid panel."
+    },
+    {
+      "game": "garnetfall",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Seven points per laid panel."
+    },
+    {
+      "game": "garnetfall",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A setter may correct a single mis-set redress in a round before the next action is"
+    },
+    {
+      "game": "garnetfall",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2006, §2.1.3 allowed a setter to redress the bed once per "
+    },
+    {
+      "game": "bellwether",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "The fold purse to the champion is set at three times the tie-break value of a single fleec"
+    },
+    {
+      "game": "bellwether",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each rolled fleece scored nine points under the rules in force in 2013."
+    },
+    {
+      "game": "bellwether",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "bellwether",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Nine points."
+    },
+    {
+      "game": "bellwether",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per day."
+    },
+    {
+      "game": "bellwether",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for scaring is sanctioned as for a rustling violation, which is the loss of th"
+    },
+    {
+      "game": "bellwether",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty is the loss of the shearer's two highest-scoring rolled fleeces, as for a rust"
+    },
+    {
+      "game": "bellwether",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Nine points per rolled fleece."
+    },
+    {
+      "game": "bellwether",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Six points."
+    },
+    {
+      "game": "bellwether",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A shearer may correct a single mistimed downing in a day before the weather next a"
+    },
+    {
+      "game": "bellwether",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the 2007 edition, §2.1.3 granted a shearer two extra draws on each day during thei"
+    },
+    {
+      "game": "driftspar",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Eleven points."
+    },
+    {
+      "game": "driftspar",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each bagged piece of amber scored eleven points in 2012."
+    },
+    {
+      "game": "driftspar",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "driftspar",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2009 changed the score of a bagged piece to eleven points."
+    },
+    {
+      "game": "driftspar",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per watch."
+    },
+    {
+      "game": "driftspar",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for claim-jumping is the loss of the comber's two highest-scoring bagged piece"
+    },
+    {
+      "game": "driftspar",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty is the loss of the comber's two highest-scoring bagged pieces."
+    },
+    {
+      "game": "driftspar",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eleven points per bagged piece."
+    },
+    {
+      "game": "driftspar",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "driftspar",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A comber may correct a single mistimed withdrawal in a watch before the tide next "
+    },
+    {
+      "game": "driftspar",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2007, §2.1.3 granted a comber two extra hours on each watc"
+    },
+    {
+      "game": "coombe",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "coombe",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each tied truss scored eight points in 2014."
+    },
+    {
+      "game": "coombe",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "coombe",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "coombe",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per day."
+    },
+    {
+      "game": "coombe",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for trampling is the loss of the picker's two highest-scoring tied trusses, as"
+    },
+    {
+      "game": "coombe",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the beds by prior arrangement, beyond losing the twine reserve, i"
+    },
+    {
+      "game": "coombe",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Eight points."
+    },
+    {
+      "game": "coombe",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Five points per tied truss."
+    },
+    {
+      "game": "coombe",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "§2.1.4: A picker may correct a single mistimed bundling in a day before the bloom next adv"
+    },
+    {
+      "game": "coombe",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2009, §2.1.3 granted a picker two extra hours on each day "
+    },
+    {
+      "game": "oakbark",
+      "category": "temporal_multi_hop",
+      "correct": true,
+      "answer": "Ten points."
+    },
+    {
+      "game": "oakbark",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Each stacked load of bark scored ten points under the rules in force in 2011."
+    },
+    {
+      "game": "oakbark",
+      "category": "as_of_multi",
+      "correct": true,
+      "answer": "Three actions."
+    },
+    {
+      "game": "oakbark",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Amendment No. 2 of 2008 changed the score of a stacked load to ten points."
+    },
+    {
+      "game": "oakbark",
+      "category": "change_multi",
+      "correct": true,
+      "answer": "Three actions per week."
+    },
+    {
+      "game": "oakbark",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for ringing a rival's grove or stealing a rival's spuds is sanctioned as for a"
+    },
+    {
+      "game": "oakbark",
+      "category": "cross_ref",
+      "correct": true,
+      "answer": "The penalty for dividing the groves by prior arrangement, beyond losing the spud reserve, "
+    },
+    {
+      "game": "oakbark",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Ten points per stacked load."
+    },
+    {
+      "game": "oakbark",
+      "category": "temporal_cross_ref",
+      "correct": true,
+      "answer": "Seven points per stacked load."
+    },
+    {
+      "game": "oakbark",
+      "category": "reenact_current",
+      "correct": true,
+      "answer": "A barker may correct a single mistimed stacking in a week before the sap next advances, pr"
+    },
+    {
+      "game": "oakbark",
+      "category": "reenact_history",
+      "correct": true,
+      "answer": "Yes, in the edition in force in 2006, a barker during their first sanctioned season was gr"
+    }
+  ],
+  "instrumentation_note": "API-error responses are retried with backoff and, if persistent, EXCLUDED from denominators (n_errors), never scored as wrong; released rows contain no error strings."
+}

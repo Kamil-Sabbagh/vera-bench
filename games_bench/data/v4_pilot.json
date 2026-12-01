@@ -1,0 +1,111 @@
+{
+  "game": "veridian",
+  "hash": "dda55875b46dd617",
+  "years": [
+    2002,
+    2007,
+    2012,
+    2017,
+    2022
+  ],
+  "questions": [
+    {
+      "category": "as_of_multi",
+      "query": "In Veridian, how many points did each claimed region score under the rules in force in 2013?",
+      "target_label": "3.1.1",
+      "as_of_year": 2013,
+      "gold_v": 2,
+      "gold_text": "Each claimed region scores six points at the end of a hand, and a region bearing a warden scores twice its value. A region that was contested and held scores one additional point.",
+      "active_text": "Each claimed region scores five points at the end of a hand, and a region bearing a warden scores twice its value. Regions that were never led from score nothing.",
+      "note": "answer is the 2012-edition text (six); active text is five → date-blind/active fails"
+    },
+    {
+      "category": "as_of_multi",
+      "query": "In Veridian, after how many tricks did the trump region rotate under the rules in force in 2014?",
+      "target_label": "2.2.1",
+      "as_of_year": 2014,
+      "gold_v": 2,
+      "gold_text": "After every third trick the trump region rotates one step clockwise around the board, and the suit of the card last turned in that region becomes the new trump. A warden placed on a region freezes its trump for the remainder of the hand.",
+      "active_text": "After every fifth trick the trump region rotates one step clockwise around the board, and the suit of the card last turned in that region becomes the new trump. A warden placed on a region freezes its trump for the remainder of the hand.",
+      "note": "answer is 'third' (in force 2012-2020); active is 'fifth' → active/date-blind fails"
+    },
+    {
+      "category": "change_multi",
+      "query": "In Veridian, what did Amendment No. 2 of 2010 change the scoring of a claimed region to?",
+      "target_label": "3.1.1",
+      "amendment_number": 2,
+      "gold_v": 2,
+      "gold_text": "Each claimed region scores six points at the end of a hand, and a region bearing a warden scores twice its value. A region that was contested and held scores one additional point.",
+      "active_text": "Each claimed region scores five points at the end of a hand, and a region bearing a warden scores twice its value. Regions that were never led from score nothing.",
+      "note": "post-Amendment-2 text (six); a baseline using active text answers five → wrong"
+    },
+    {
+      "category": "change_multi",
+      "query": "In Veridian, what did Amendment No. 2 of 2010 change the trump-region rotation to?",
+      "target_label": "2.2.1",
+      "amendment_number": 2,
+      "gold_v": 2,
+      "gold_text": "After every third trick the trump region rotates one step clockwise around the board, and the suit of the card last turned in that region becomes the new trump. A warden placed on a region freezes its trump for the remainder of the hand.",
+      "active_text": "After every fifth trick the trump region rotates one step clockwise around the board, and the suit of the card last turned in that region becomes the new trump. A warden placed on a region freezes its trump for the remainder of the hand.",
+      "note": "post-Amendment-2 text (third); active is fifth → wrong"
+    },
+    {
+      "category": "cross_ref",
+      "query": "In Veridian, what is the penalty for contesting a region without spending the required influence (an improper contest)?",
+      "pointer_label": "3.2.2",
+      "target_label": "3.2.1",
+      "gold_v": 4,
+      "gold_text": "Failing to follow suit when able is a renege, penalised by the loss of the offending player's two highest-scoring claimed regions for that hand. A renege discovered after the hand is scored stands and is not penalised.",
+      "note": "answer lives in §3.2.1 (renege penalty); query matches the pointer §3.2.2 → flat dense returns the pointer, which has no penalty"
+    },
+    {
+      "category": "cross_ref",
+      "query": "In Veridian, the collusion rule says it is sanctioned as for a renege — what is that renege sanction?",
+      "pointer_label": "3.2.3",
+      "target_label": "3.2.1",
+      "gold_v": 4,
+      "gold_text": "Failing to follow suit when able is a renege, penalised by the loss of the offending player's two highest-scoring claimed regions for that hand. A renege discovered after the hand is scored stands and is not penalised.",
+      "note": "the renege sanction is in §3.2.1; the collusion clause §3.2.3 only references it"
+    },
+    {
+      "category": "temporal_cross_ref",
+      "query": "In Veridian, under the rules in force in 2013, when a match ends level on points, what point value is used for each claimed region to break the tie?",
+      "pointer_label": "3.1.3",
+      "target_label": "3.1.1",
+      "as_of_year": 2013,
+      "gold_v": 2,
+      "gold_text": "Each claimed region scores six points at the end of a hand, and a region bearing a warden scores twice its value. A region that was contested and held scores one additional point.",
+      "active_text": "Each claimed region scores five points at the end of a hand, and a region bearing a warden scores twice its value. Regions that were never led from score nothing.",
+      "note": "hop 3.1.3->3.1.1 + resolve at 2013 = 'six'; ingest-augmented baseline carries latest 'five' → wrong version"
+    },
+    {
+      "category": "temporal_cross_ref",
+      "query": "In Veridian, under the current rules, when a match ends level on points, what point value is used for each claimed region to break the tie?",
+      "pointer_label": "3.1.3",
+      "target_label": "3.1.1",
+      "as_of_year": null,
+      "gold_v": 4,
+      "gold_text": "Each claimed region scores five points at the end of a hand, and a region bearing a warden scores twice its value. Regions that were never led from score nothing.",
+      "active_text": "Each claimed region scores five points at the end of a hand, and a region bearing a warden scores twice its value. Regions that were never led from score nothing.",
+      "note": "current: hop 3.1.3->3.1.1 active = 'five'; flat locates the pointer (no value) → cross-ref win even without temporality"
+    },
+    {
+      "category": "reenact_current",
+      "query": "In Veridian, what is the current rule allowing a player to correct or take back a misplayed lead?",
+      "old_label": "2.1.3",
+      "target_label": "2.1.4",
+      "gold_v": 4,
+      "gold_text": "A player may correct a single misplayed lead in a hand before the following card is played, provided the corrected lead is not a trump and has not already won a region. Unlike the former novice protection, this correction is available to every player, not only newcomers.",
+      "note": "the old novice protection §2.1.3 was repealed; the current rule is the re-enacted §2.1.4"
+    },
+    {
+      "category": "reenact_history",
+      "query": "In Veridian, was there any rule letting a player retract a led card in the edition in force in 2008, and what was it?",
+      "target_label": "2.1.3",
+      "as_of_year": 2008,
+      "gold_v": 1,
+      "gold_text": "As a provisional measure during a player's first sanctioned match, that player may retract one led card per hand without penalty before the second card is played. This transitional protection cushions inexperience and lapses at the end of the debut match. A retracted lead may not be a trump, and the protection may never be used to undo a card that has already won a region.",
+      "note": "§2.1.3 was live in 2007-2010; answer = the novice-protection text"
+    }
+  ]
+}

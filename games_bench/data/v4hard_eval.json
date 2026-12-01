@@ -1,0 +1,60 @@
+{
+  "n_games": 56,
+  "seeds": "11-31 (7 seeds)",
+  "router_accuracy": [
+    112,
+    112
+  ],
+  "acc": {
+    "label_current": {
+      "false_friend": [
+        56,
+        0
+      ],
+      "label_literal": [
+        56,
+        56
+      ]
+    },
+    "identity": {
+      "false_friend": [
+        56,
+        56
+      ],
+      "label_literal": [
+        56,
+        0
+      ]
+    },
+    "induced_hist": {
+      "false_friend": [
+        56,
+        56
+      ],
+      "label_literal": [
+        56,
+        56
+      ]
+    },
+    "routed": {
+      "false_friend": [
+        56,
+        56
+      ],
+      "label_literal": [
+        56,
+        56
+      ]
+    }
+  },
+  "wilson95_routed": {
+    "false_friend": [
+      0.9358038555118847,
+      1.0
+    ],
+    "label_literal": [
+      0.9358038555118847,
+      1.0
+    ]
+  }
+}

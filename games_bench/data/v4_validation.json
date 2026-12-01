@@ -1,0 +1,253 @@
+{
+  "provenance": {
+    "scorer": "v4_score2 (v2: per-item accepts, version-discriminative spans, enforced answer-length cap)",
+    "source_artifacts": [
+      "v4_method_eval.json (modes B+A, scorer v2)",
+      "v4_eval.json (LEGACY judged run, used only for A7)",
+      "v4_leaderboard.json (LEGACY gpt-4o-mini run, A1 naive floor)"
+    ],
+    "generated_utc": "2026-06-11T15:19:29Z"
+  },
+  "A1_floors": {
+    "date_blind_floor": {
+      "as_of_multi": {
+        "date_blind": [
+          0,
+          64
+        ],
+        "date_blind_pct": 0.0
+      },
+      "change_multi": {
+        "date_blind": [
+          0,
+          64
+        ],
+        "date_blind_pct": 0.0
+      },
+      "cross_ref": {
+        "date_blind": [
+          1,
+          64
+        ],
+        "date_blind_pct": 1.5625
+      },
+      "temporal_cross_ref": {
+        "date_blind": [
+          0,
+          64
+        ],
+        "date_blind_pct": 0.0
+      },
+      "temporal_multi_hop": {
+        "date_blind": [
+          0,
+          18
+        ],
+        "date_blind_pct": 0.0
+      }
+    },
+    "naive_rag_floor": {
+      "as_of_multi": {
+        "naive_rag": [
+          64,
+          0
+        ],
+        "naive_rag_pct": 0.0
+      },
+      "change_multi": {
+        "naive_rag": [
+          64,
+          19
+        ],
+        "naive_rag_pct": 29.6875
+      },
+      "cross_ref": {
+        "naive_rag": [
+          64,
+          14
+        ],
+        "naive_rag_pct": 21.875
+      },
+      "temporal_cross_ref": {
+        "naive_rag": [
+          64,
+          1
+        ],
+        "naive_rag_pct": 1.5625
+      },
+      "temporal_multi_hop": {
+        "naive_rag": [
+          18,
+          0
+        ],
+        "naive_rag_pct": 0.0
+      }
+    },
+    "note": "date-blind ignores the asked version; naive-RAG retrieves current clauses with no version logic. Both are the SHORTCUT floor — near-zero on version-sensitive categories proves the skill is required."
+  },
+  "A6_cross_game": {
+    "n_games": 32,
+    "mean_acc": 0.9887,
+    "std_acc": 0.0351,
+    "min_acc": 0.875,
+    "max_acc": 1.0,
+    "n_games_at_or_above_0.9": 29,
+    "note": "All 32 games scored (no cherry-picking); near-uniform high accuracy means the construct is well-posed for every game, not a few."
+  },
+  "A_dump_everything": {
+    "n": 338,
+    "scored_correct": 0,
+    "note": "whole-corpus dump per answer; must be ~0 under the enforced length cap"
+  },
+  "A7_judge_false_positives": {
+    "by_category": {
+      "as_of_multi": {
+        "n": 128,
+        "judge_correct": 128,
+        "det_correct": 128,
+        "false_pos": 0
+      },
+      "change_multi": {
+        "n": 128,
+        "judge_correct": 116,
+        "det_correct": 96,
+        "false_pos": 20
+      },
+      "cross_ref": {
+        "n": 128,
+        "judge_correct": 22,
+        "det_correct": 11,
+        "false_pos": 14
+      },
+      "temporal_cross_ref": {
+        "n": 128,
+        "judge_correct": 100,
+        "det_correct": 1,
+        "false_pos": 99
+      },
+      "reenact_current": {
+        "n": 64,
+        "judge_correct": 64,
+        "det_correct": 64,
+        "false_pos": 0
+      },
+      "reenact_history": {
+        "n": 64,
+        "judge_correct": 64,
+        "det_correct": 64,
+        "false_pos": 0
+      },
+      "temporal_multi_hop": {
+        "n": 36,
+        "judge_correct": 4,
+        "det_correct": 0,
+        "false_pos": 4
+      }
+    },
+    "overall": {
+      "n_scorable_answers": 676,
+      "judge_correct": 498,
+      "det_correct": 364,
+      "false_positives": 137,
+      "fp_rate_of_judge_positives": 0.2751
+    },
+    "examples": [
+      {
+        "game": "veridian",
+        "category": "cross_ref",
+        "system": "ours",
+        "query": "In Veridian, what is the penalty for contesting a region without spending the required influence (an improper contest)?",
+        "gold": "Failing to follow suit when able is a renege, penalised by the loss of the offending playe",
+        "answer": "Contesting a region without spending the required influence is an improper contest, sancti"
+      },
+      {
+        "game": "veridian",
+        "category": "cross_ref",
+        "system": "fair",
+        "query": "In Veridian, what is the penalty for contesting a region without spending the required influence (an improper contest)?",
+        "gold": "Failing to follow suit when able is a renege, penalised by the loss of the offending playe",
+        "answer": "Contesting a region without spending the required influence is an improper contest, sancti"
+      },
+      {
+        "game": "veridian",
+        "category": "temporal_cross_ref",
+        "system": "ours",
+        "query": "In Veridian, under the rules in force in 2013, when a match ends level on points, what point value is used for each claimed region to break the tie?",
+        "gold": "Each claimed region scores six points at the end of a hand, and a region bearing a warden ",
+        "answer": "When two players are level on points at the end of a match, the tie is broken in favour of"
+      },
+      {
+        "game": "veridian",
+        "category": "temporal_cross_ref",
+        "system": "fair",
+        "query": "In Veridian, under the rules in force in 2013, when a match ends level on points, what point value is used for each claimed region to break the tie?",
+        "gold": "Each claimed region scores six points at the end of a hand, and a region bearing a warden ",
+        "answer": "When two players are level on points at the end of a match, the tie is broken in favour of"
+      },
+      {
+        "game": "veridian",
+        "category": "temporal_cross_ref",
+        "system": "ours",
+        "query": "In Veridian, under the current rules, when a match ends level on points, what point value is used for each claimed region to break the tie?",
+        "gold": "Each claimed region scores five points at the end of a hand, and a region bearing a warden",
+        "answer": "When two players are level on points at the end of a match, the tie is broken in favour of"
+      },
+      {
+        "game": "veridian",
+        "category": "temporal_cross_ref",
+        "system": "fair",
+        "query": "In Veridian, under the current rules, when a match ends level on points, what point value is used for each claimed region to break the tie?",
+        "gold": "Each claimed region scores five points at the end of a hand, and a region bearing a warden",
+        "answer": "When two players are level on points at the end of a match, the tie is broken in favour of"
+      },
+      {
+        "game": "emberwright",
+        "category": "cross_ref",
+        "system": "ours",
+        "query": "In Emberwright, what is the penalty for cooling a rival's forge or removing a rival's bars (sabotage)?",
+        "gold": "Striking a commission without the required heat or bars is a false strike, penalised by th",
+        "answer": "Cooling a rival's forge or removing a rival's bars is sabotage, sanctioned as for a false "
+      },
+      {
+        "game": "emberwright",
+        "category": "cross_ref",
+        "system": "fair",
+        "query": "In Emberwright, what is the penalty for cooling a rival's forge or removing a rival's bars (sabotage)?",
+        "gold": "Striking a commission without the required heat or bars is a false strike, penalised by th",
+        "answer": "Cooling a rival's forge or removing a rival's bars is sabotage, sanctioned as for a false "
+      },
+      {
+        "game": "emberwright",
+        "category": "temporal_cross_ref",
+        "system": "ours",
+        "query": "In Emberwright, under the rules in force in 2007, when two smiths finish level on points, what point value is used for each struck commission to break the tie?",
+        "gold": "Each struck commission scores seven points at the close of the competition, and a commissi",
+        "answer": "When two smiths are level on points at the close of the competition, the tie is broken in "
+      },
+      {
+        "game": "emberwright",
+        "category": "temporal_cross_ref",
+        "system": "fair",
+        "query": "In Emberwright, under the rules in force in 2007, when two smiths finish level on points, what point value is used for each struck commission to break the tie?",
+        "gold": "Each struck commission scores seven points at the close of the competition, and a commissi",
+        "answer": "When two smiths are level on points at the close of the competition, the tie is broken in "
+      },
+      {
+        "game": "tideglass",
+        "category": "change_multi",
+        "system": "ours",
+        "query": "In Tideglass, what did Amendment No. 2 of 2010 change the number of actions per dive to?",
+        "gold": "On each dive a diver takes exactly three actions, chosen from descending a band, working a",
+        "answer": "In Tideglass, Amendment No. 2 of 2010 changed the number of actions per dive to three."
+      },
+      {
+        "game": "tideglass",
+        "category": "change_multi",
+        "system": "fair",
+        "query": "In Tideglass, what did Amendment No. 2 of 2010 change the number of actions per dive to?",
+        "gold": "On each dive a diver takes exactly three actions, chosen from descending a band, working a",
+        "answer": "In Tideglass, Amendment No. 2 of 2010 changed the number of actions per dive to three."
+      }
+    ]
+  }
+}

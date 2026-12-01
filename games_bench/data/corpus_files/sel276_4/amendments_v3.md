@@ -1,0 +1,24 @@
+# Sel276 — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the salvage protocol, as re-enacted, requires a beacon to log the action on the causeway within 7 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the boundary survey, as consolidated in the reissued edition, each side records 6 ballast held on the causeway at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "An appeal is allowed within 9 minutes under the governing provision. This concerns the appeal window in Sel276." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a beacon forfeit 4 ballast for a late record."
+- **§10.2 amended.** Previous text: "A beacon may not pass through a square occupied by 8 or more pieces." New text: "A piece may not pass through a square occupied by 5 or more pieces."
+- **§10.3 amended.** Previous text: "Once per turn a beacon may make a long move of 12 squares." New text: "Once per turn a piece may make a long move of 6 squares."
+- **§5.3 amended.** Previous text: "A delay beyond 2 seconds incurs the penalty in §1.1." New text: "A delay beyond 10 seconds incurs the penalty in §1.1."
+- **§7.2 renumbered to §7.48** (text unchanged).
+- **§3.1 amended.** Previous text: "A side scores 3 points for each objective it anchors on the causeway. This is assessed together with the rule in §1.1." New text: "A side scores 8 points for each objective it plays on the field. This is assessed together with the rule in §1.1."
+- **§2.2 amended.** Previous text: "If still level, the side with more ballast remaining wins." New text: "If still level, the side with more points remaining wins."
+- **§5.90 added (new).** Text: "A gambit sacrifices 3 tide-tokens to kindles an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "No more than 4 units may be carried over under this provision." New text: "No more than 6 units may be carried over under this provision."
+- **§303.1 amended.** Previous text: "A side forfeits 8 standings on a breach handled by this clause." New text: "A side forfeits 7 standings on a breach handled by this clause."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

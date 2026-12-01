@@ -1,0 +1,134 @@
+{
+  "game": "veridian",
+  "n_judge": 90,
+  "by_category": {
+    "as_of_multi": {
+      "n": 2,
+      "o": 2,
+      "f": 1,
+      "d": 0
+    },
+    "change_multi": {
+      "n": 2,
+      "o": 2,
+      "f": 1,
+      "d": 0
+    },
+    "cross_ref": {
+      "n": 2,
+      "o": 2,
+      "f": 2,
+      "d": 1
+    },
+    "temporal_cross_ref": {
+      "n": 2,
+      "o": 2,
+      "f": 1,
+      "d": 0
+    },
+    "reenact_current": {
+      "n": 1,
+      "o": 1,
+      "f": 1,
+      "d": 1
+    },
+    "reenact_history": {
+      "n": 1,
+      "o": 1,
+      "f": 1,
+      "d": 1
+    }
+  },
+  "rows": [
+    {
+      "category": "as_of_multi",
+      "query": "In Veridian, how many points did each ",
+      "ours": true,
+      "fair": false,
+      "dateblind": false,
+      "ours_ans": "Each claimed region scores six points at the end of a hand, ",
+      "fair_ans": "Each claimed region scores five points at the end of a hand,"
+    },
+    {
+      "category": "as_of_multi",
+      "query": "In Veridian, after how many tricks did",
+      "ours": true,
+      "fair": true,
+      "dateblind": false,
+      "ours_ans": "After every third trick the trump region rotates one step cl",
+      "fair_ans": "After every third trick the trump region rotates one step cl"
+    },
+    {
+      "category": "change_multi",
+      "query": "In Veridian, what did Amendment No. 2 ",
+      "ours": true,
+      "fair": false,
+      "dateblind": false,
+      "ours_ans": "Each claimed region scores six points at the end of a hand, ",
+      "fair_ans": "Each claimed region scores five points at the end of a hand,"
+    },
+    {
+      "category": "change_multi",
+      "query": "In Veridian, what did Amendment No. 2 ",
+      "ours": true,
+      "fair": true,
+      "dateblind": false,
+      "ours_ans": "After every third trick the trump region rotates one step cl",
+      "fair_ans": "After every third trick the trump region rotates one step cl"
+    },
+    {
+      "category": "cross_ref",
+      "query": "In Veridian, what is the penalty for c",
+      "ours": true,
+      "fair": true,
+      "dateblind": false,
+      "ours_ans": "Contesting a region without spending the required influence ",
+      "fair_ans": "Contesting a region without spending the required influence "
+    },
+    {
+      "category": "cross_ref",
+      "query": "In Veridian, the collusion rule says i",
+      "ours": true,
+      "fair": true,
+      "dateblind": true,
+      "ours_ans": "Failing to follow suit when able is a renege, penalised by t",
+      "fair_ans": "Failing to follow suit when able is a renege, penalised by t"
+    },
+    {
+      "category": "temporal_cross_ref",
+      "query": "In Veridian, under the rules in force ",
+      "ours": true,
+      "fair": false,
+      "dateblind": false,
+      "ours_ans": "When two players are level on points at the end of a match, ",
+      "fair_ans": "When two players are level on points at the end of a match, "
+    },
+    {
+      "category": "temporal_cross_ref",
+      "query": "In Veridian, under the current rules, ",
+      "ours": true,
+      "fair": true,
+      "dateblind": false,
+      "ours_ans": "When two players are level on points at the end of a match, ",
+      "fair_ans": "When two players are level on points at the end of a match, "
+    },
+    {
+      "category": "reenact_current",
+      "query": "In Veridian, what is the current rule ",
+      "ours": true,
+      "fair": true,
+      "dateblind": true,
+      "ours_ans": "A player may correct a single misplayed lead in a hand befor",
+      "fair_ans": "A player may correct a single misplayed lead in a hand befor"
+    },
+    {
+      "category": "reenact_history",
+      "query": "In Veridian, was there any rule lettin",
+      "ours": true,
+      "fair": true,
+      "dateblind": true,
+      "ours_ans": "As a provisional measure during a player's first sanctioned ",
+      "fair_ans": "As a provisional measure during a player's first sanctioned "
+    }
+  ]
+}

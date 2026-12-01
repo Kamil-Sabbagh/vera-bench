@@ -1,0 +1,267 @@
+{
+  "gold": {
+    "most_amendments": "marrowdeep",
+    "most_editions": "verdigris",
+    "most_amended_rule_game": "marrowdeep",
+    "most_rules_2015": "reedmarsh",
+    "total_amendments": "159",
+    "max_amend_count": "8"
+  },
+  "acc": {
+    "ours": 6,
+    "sql": 6,
+    "retr": 0,
+    "lc": 0
+  },
+  "n": 6,
+  "rows": [
+    {
+      "id": "most_amendments",
+      "kind": "argmax_game",
+      "query": "Across all games in the benchmark, which game has the greatest number of amendments?",
+      "gold": "marrowdeep",
+      "ours": "marrowdeep",
+      "sql": "marrowdeep",
+      "retrieval": "tallowmere"
+    },
+    {
+      "id": "most_editions",
+      "kind": "argmax_game",
+      "query": "Across all games in the benchmark, which game has the greatest number of dated editions?",
+      "gold": "verdigris",
+      "ours": "verdigris",
+      "sql": "verdigris",
+      "retrieval": "tallowmere"
+    },
+    {
+      "id": "most_amended_rule_game",
+      "kind": "argmax_game",
+      "query": "Across all games, which game contains the single rule that has been amended the most times?",
+      "gold": "marrowdeep",
+      "ours": "marrowdeep",
+      "sql": "marrowdeep",
+      "retrieval": "hearthmoor"
+    },
+    {
+      "id": "most_rules_2015",
+      "kind": "argmax_game",
+      "query": "Across all games, which game has the greatest number of individual rules in force as of 2015?",
+      "gold": "reedmarsh",
+      "ours": "reedmarsh",
+      "sql": "reedmarsh",
+      "retrieval": "hearthmoor"
+    },
+    {
+      "id": "total_amendments",
+      "kind": "count",
+      "query": "Across the entire benchmark, how many amendments are there in total?",
+      "gold": "159",
+      "ours": "159",
+      "sql": "159",
+      "retrieval": "bellwether"
+    },
+    {
+      "id": "max_amend_count",
+      "kind": "count",
+      "query": "Across the entire corpus, how many times has the single most-frequently-amended rule been amended?",
+      "gold": "8",
+      "ours": "8",
+      "sql": "8",
+      "retrieval": "bellwether"
+    }
+  ],
+  "metrics": {
+    "veridian": {
+      "n_amendments": 4,
+      "n_editions": 9,
+      "n_articles_now": 16,
+      "most_amended_count": 3
+    },
+    "emberwright": {
+      "n_amendments": 5,
+      "n_editions": 6,
+      "n_articles_now": 18,
+      "most_amended_count": 4
+    },
+    "tideglass": {
+      "n_amendments": 4,
+      "n_editions": 6,
+      "n_articles_now": 22,
+      "most_amended_count": 3
+    },
+    "quillmark": {
+      "n_amendments": 6,
+      "n_editions": 7,
+      "n_articles_now": 15,
+      "most_amended_count": 5
+    },
+    "lanternfall": {
+      "n_amendments": 4,
+      "n_editions": 7,
+      "n_articles_now": 16,
+      "most_amended_count": 3
+    },
+    "cogfair": {
+      "n_amendments": 5,
+      "n_editions": 7,
+      "n_articles_now": 18,
+      "most_amended_count": 4
+    },
+    "saltreach": {
+      "n_amendments": 4,
+      "n_editions": 5,
+      "n_articles_now": 17,
+      "most_amended_count": 3
+    },
+    "brackenmoot": {
+      "n_amendments": 7,
+      "n_editions": 8,
+      "n_articles_now": 16,
+      "most_amended_count": 6
+    },
+    "hollowtide": {
+      "n_amendments": 4,
+      "n_editions": 8,
+      "n_articles_now": 15,
+      "most_amended_count": 3
+    },
+    "spindlewick": {
+      "n_amendments": 5,
+      "n_editions": 6,
+      "n_articles_now": 19,
+      "most_amended_count": 4
+    },
+    "gravelast": {
+      "n_amendments": 4,
+      "n_editions": 5,
+      "n_articles_now": 16,
+      "most_amended_count": 3
+    },
+    "mirementh": {
+      "n_amendments": 6,
+      "n_editions": 8,
+      "n_articles_now": 15,
+      "most_amended_count": 5
+    },
+    "verdance": {
+      "n_amendments": 4,
+      "n_editions": 5,
+      "n_articles_now": 17,
+      "most_amended_count": 3
+    },
+    "stormhaul": {
+      "n_amendments": 5,
+      "n_editions": 8,
+      "n_articles_now": 16,
+      "most_amended_count": 4
+    },
+    "glasswend": {
+      "n_amendments": 4,
+      "n_editions": 5,
+      "n_articles_now": 20,
+      "most_amended_count": 3
+    },
+    "frostmere": {
+      "n_amendments": 8,
+      "n_editions": 9,
+      "n_articles_now": 15,
+      "most_amended_count": 7
+    },
+    "loomhaven": {
+      "n_amendments": 4,
+      "n_editions": 6,
+      "n_articles_now": 17,
+      "most_amended_count": 3
+    },
+    "quarrowend": {
+      "n_amendments": 5,
+      "n_editions": 6,
+      "n_articles_now": 16,
+      "most_amended_count": 4
+    },
+    "thornmoot": {
+      "n_amendments": 4,
+      "n_editions": 5,
+      "n_articles_now": 19,
+      "most_amended_count": 3
+    },
+    "pitchwell": {
+      "n_amendments": 6,
+      "n_editions": 7,
+      "n_articles_now": 17,
+      "most_amended_count": 5
+    },
+    "verdigris": {
+      "n_amendments": 4,
+      "n_editions": 11,
+      "n_articles_now": 16,
+      "most_amended_count": 3
+    },
+    "hearthmoor": {
+      "n_amendments": 5,
+      "n_editions": 6,
+      "n_articles_now": 18,
+      "most_amended_count": 4
+    },
+    "sablewood": {
+      "n_amendments": 4,
+      "n_editions": 5,
+      "n_articles_now": 17,
+      "most_amended_count": 3
+    },
+    "marrowdeep": {
+      "n_amendments": 9,
+      "n_editions": 10,
+      "n_articles_now": 16,
+      "most_amended_count": 8
+    },
+    "inkfen": {
+      "n_amendments": 4,
+      "n_editions": 6,
+      "n_articles_now": 16,
+      "most_amended_count": 3
+    },
+    "reedmarsh": {
+      "n_amendments": 5,
+      "n_editions": 6,
+      "n_articles_now": 23,
+      "most_amended_count": 4
+    },
+    "tallowmere": {
+      "n_amendments": 4,
+      "n_editions": 5,
+      "n_articles_now": 17,
+      "most_amended_count": 3
+    },
+    "garnetfall": {
+      "n_amendments": 6,
+      "n_editions": 7,
+      "n_articles_now": 16,
+      "most_amended_count": 5
+    },
+    "bellwether": {
+      "n_amendments": 4,
+      "n_editions": 7,
+      "n_articles_now": 18,
+      "most_amended_count": 3
+    },
+    "driftspar": {
+      "n_amendments": 5,
+      "n_editions": 6,
+      "n_articles_now": 17,
+      "most_amended_count": 4
+    },
+    "coombe": {
+      "n_amendments": 4,
+      "n_editions": 5,
+      "n_articles_now": 16,
+      "most_amended_count": 3
+    },
+    "oakbark": {
+      "n_amendments": 7,
+      "n_editions": 9,
+      "n_articles_now": 17,
+      "most_amended_count": 6
+    }
+  }
+}

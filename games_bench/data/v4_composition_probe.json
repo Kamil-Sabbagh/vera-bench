@@ -1,0 +1,122 @@
+{
+  "model": "gpt-4o",
+  "run_utc": "2026-06-23T14:07:13Z",
+  "G": 12,
+  "cells": [
+    {
+      "cell": "sum2 A2",
+      "K": 2,
+      "A": 2,
+      "n": 12,
+      "errors": 0,
+      "llm": [
+        12,
+        12
+      ],
+      "structured": [
+        12,
+        12
+      ],
+      "date_blind": [
+        12,
+        1
+      ]
+    },
+    {
+      "cell": "sum2 A4",
+      "K": 2,
+      "A": 4,
+      "n": 12,
+      "errors": 0,
+      "llm": [
+        12,
+        12
+      ],
+      "structured": [
+        12,
+        12
+      ],
+      "date_blind": [
+        12,
+        1
+      ]
+    },
+    {
+      "cell": "sum2 A6",
+      "K": 2,
+      "A": 6,
+      "n": 12,
+      "errors": 0,
+      "llm": [
+        12,
+        12
+      ],
+      "structured": [
+        12,
+        12
+      ],
+      "date_blind": [
+        12,
+        0
+      ]
+    },
+    {
+      "cell": "sum2 A8",
+      "K": 2,
+      "A": 8,
+      "n": 12,
+      "errors": 0,
+      "llm": [
+        12,
+        12
+      ],
+      "structured": [
+        12,
+        12
+      ],
+      "date_blind": [
+        12,
+        0
+      ]
+    },
+    {
+      "cell": "sum3 A4",
+      "K": 3,
+      "A": 4,
+      "n": 12,
+      "errors": 0,
+      "llm": [
+        12,
+        12
+      ],
+      "structured": [
+        12,
+        12
+      ],
+      "date_blind": [
+        12,
+        4
+      ]
+    },
+    {
+      "cell": "sum3 A8",
+      "K": 3,
+      "A": 8,
+      "n": 12,
+      "errors": 0,
+      "llm": [
+        12,
+        12
+      ],
+      "structured": [
+        12,
+        12
+      ],
+      "date_blind": [
+        12,
+        0
+      ]
+    }
+  ],
+  "note": "award = sum of K independently-amended values resolved as of the asked date; structured computes exactly, gpt-4o must resolve each version AND add."
+}

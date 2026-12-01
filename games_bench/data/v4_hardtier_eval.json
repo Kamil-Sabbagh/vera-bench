@@ -1,0 +1,171 @@
+{
+  "model": "gpt-4o",
+  "encoder": "all-MiniLM-L6-v2",
+  "max_h": 6,
+  "seed": 20260623,
+  "run_utc": "2026-06-23T13:48:36Z",
+  "scorer": "v4_score2.ok2 (audited containment)",
+  "tiers": [
+    {
+      "tier": "T0",
+      "H": 2,
+      "A": 4,
+      "n": 24,
+      "located_entry": 24,
+      "llm_errors": 0,
+      "dateblind": [
+        24,
+        0
+      ],
+      "fair": [
+        24,
+        0
+      ],
+      "iter": [
+        24,
+        24
+      ],
+      "induced": [
+        24,
+        24
+      ],
+      "oracle": [
+        24,
+        24
+      ],
+      "llm": [
+        24,
+        22
+      ]
+    },
+    {
+      "tier": "T1",
+      "H": 3,
+      "A": 6,
+      "n": 24,
+      "located_entry": 24,
+      "llm_errors": 0,
+      "dateblind": [
+        24,
+        0
+      ],
+      "fair": [
+        24,
+        0
+      ],
+      "iter": [
+        24,
+        24
+      ],
+      "induced": [
+        24,
+        24
+      ],
+      "oracle": [
+        24,
+        24
+      ],
+      "llm": [
+        24,
+        24
+      ]
+    },
+    {
+      "tier": "T2",
+      "H": 4,
+      "A": 8,
+      "n": 24,
+      "located_entry": 24,
+      "llm_errors": 0,
+      "dateblind": [
+        24,
+        0
+      ],
+      "fair": [
+        24,
+        0
+      ],
+      "iter": [
+        24,
+        24
+      ],
+      "induced": [
+        24,
+        24
+      ],
+      "oracle": [
+        24,
+        24
+      ],
+      "llm": [
+        24,
+        24
+      ]
+    },
+    {
+      "tier": "T3",
+      "H": 5,
+      "A": 10,
+      "n": 24,
+      "located_entry": 24,
+      "llm_errors": 0,
+      "dateblind": [
+        24,
+        0
+      ],
+      "fair": [
+        24,
+        0
+      ],
+      "iter": [
+        24,
+        24
+      ],
+      "induced": [
+        24,
+        24
+      ],
+      "oracle": [
+        24,
+        24
+      ],
+      "llm": [
+        24,
+        24
+      ]
+    },
+    {
+      "tier": "T4",
+      "H": 6,
+      "A": 12,
+      "n": 24,
+      "located_entry": 24,
+      "llm_errors": 0,
+      "dateblind": [
+        24,
+        0
+      ],
+      "fair": [
+        24,
+        0
+      ],
+      "iter": [
+        24,
+        24
+      ],
+      "induced": [
+        24,
+        24
+      ],
+      "oracle": [
+        24,
+        24
+      ],
+      "llm": [
+        24,
+        24
+      ]
+    }
+  ],
+  "note": "transitive structured systems (iter/induced/oracle) resolve the explicit chain + version; FAIR+ is 1-hop (fails on depth); date-blind ignores the date; gpt-4o sees the whole history in context. API errors excluded from denominators."
+}

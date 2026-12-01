@@ -1,0 +1,52 @@
+{
+  "by_category": {
+    "as_of_multi": [
+      128,
+      128,
+      128,
+      0
+    ],
+    "change_multi": [
+      128,
+      116,
+      96,
+      20
+    ],
+    "cross_ref": [
+      128,
+      3,
+      11,
+      0
+    ],
+    "temporal_cross_ref": [
+      128,
+      1,
+      1,
+      0
+    ],
+    "reenact_current": [
+      64,
+      64,
+      64,
+      0
+    ],
+    "reenact_history": [
+      64,
+      64,
+      64,
+      0
+    ],
+    "temporal_multi_hop": [
+      36,
+      0,
+      0,
+      0
+    ]
+  },
+  "overall": [
+    676,
+    376,
+    364,
+    20
+  ]
+}

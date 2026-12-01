@@ -1,0 +1,23 @@
+# Zephyrine — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the escort mandate, as re-enacted, requires a lattice to log the action on the threshold within 8 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the ward rotation, as consolidated in the reissued edition, each side records 4 ember-marks held on the threshold at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "An appeal is allowed within 2 minutes under the governing provision. This concerns the appeal window in Zephyrine." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a lattice forfeit 2 ember-marks for a late record."
+- **§1.1 amended.** Previous text: "A foul deducts 7 points from the offending side." New text: "A foul deducts 5 points from the offending side."
+- **§5.1 amended.** Previous text: "A side scores 8 points for each objective it captures on the threshold. This is assessed together with the rule in §1.1." New text: "A side scores 8 points for each objective it plays on the field. This is assessed together with the rule in §1.1."
+- **§1.3 amended.** Previous text: "An official issues a warning before deducting points, for the first 4 fouls." New text: "An official issues a warning before deducting points, for the first 3 fouls."
+- **§2.2 repealed** and removed.
+- **§6.2 amended.** Previous text: "If still level, the side with more ember-marks remaining wins." New text: "If still level, the side with more points remaining wins."
+- **§4.89 added (new).** Text: "A gambit sacrifices 7 mana-shards to anchors an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "A side may keep at most 9 held items pending resolution under this rule." New text: "A side may keep at most 9 held items pending resolution under this rule."
+- **§303.1 amended.** Previous text: "After triggering, a cooldown of 7 turns applies before the next use." New text: "After triggering, a cooldown of 5 turns applies before the next use."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

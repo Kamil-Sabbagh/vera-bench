@@ -1,0 +1,404 @@
+{
+  "provenance": {
+    "encoder": "all-MiniLM-L6-v2"
+  },
+  "systems": [
+    "dateblind",
+    "version",
+    "located_version",
+    "located_version_bare",
+    "naive_rag",
+    "naive_rag_bare",
+    "induced"
+  ],
+  "n_scorable": 23,
+  "unscorable": 0,
+  "acc": {
+    "dateblind": {
+      "change": [
+        9,
+        3
+      ],
+      "cross_ref": [
+        1,
+        1
+      ],
+      "point_in_time": [
+        13,
+        4
+      ]
+    },
+    "version": {
+      "change": [
+        9,
+        9
+      ],
+      "cross_ref": [
+        1,
+        1
+      ],
+      "point_in_time": [
+        13,
+        13
+      ]
+    },
+    "located_version": {
+      "change": [
+        9,
+        3
+      ],
+      "cross_ref": [
+        1,
+        1
+      ],
+      "point_in_time": [
+        13,
+        4
+      ]
+    },
+    "located_version_bare": {
+      "change": [
+        9,
+        3
+      ],
+      "cross_ref": [
+        1,
+        0
+      ],
+      "point_in_time": [
+        13,
+        4
+      ]
+    },
+    "naive_rag": {
+      "change": [
+        9,
+        1
+      ],
+      "cross_ref": [
+        1,
+        0
+      ],
+      "point_in_time": [
+        13,
+        1
+      ]
+    },
+    "naive_rag_bare": {
+      "change": [
+        9,
+        0
+      ],
+      "cross_ref": [
+        1,
+        0
+      ],
+      "point_in_time": [
+        13,
+        1
+      ]
+    },
+    "induced": {
+      "change": [
+        9,
+        3
+      ],
+      "cross_ref": [
+        1,
+        0
+      ],
+      "point_in_time": [
+        13,
+        4
+      ]
+    }
+  },
+  "total": {
+    "dateblind": [
+      23,
+      8
+    ],
+    "version": [
+      23,
+      23
+    ],
+    "located_version": [
+      23,
+      8
+    ],
+    "located_version_bare": [
+      23,
+      7
+    ],
+    "naive_rag": [
+      23,
+      2
+    ],
+    "naive_rag_bare": [
+      23,
+      1
+    ],
+    "induced": [
+      23,
+      7
+    ]
+  },
+  "model_versions": {
+    "long_ctx": "qwen3-8B (local tunnel)"
+  },
+  "rows": [
+    {
+      "id": "cma1990-point_in_time-1-1991-02-01",
+      "category": "point_in_time",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-point_in_time-1-2007-10-01",
+      "category": "point_in_time",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-change-1-2007-10-01",
+      "category": "change",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-point_in_time-1-2015-05-03",
+      "category": "point_in_time",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-change-1-2015-05-03",
+      "category": "change",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-point_in_time-1-2023-02-07",
+      "category": "point_in_time",
+      "dateblind": true,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-change-1-2023-02-07",
+      "category": "change",
+      "dateblind": true,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-point_in_time-2-1991-02-01",
+      "category": "point_in_time",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-point_in_time-2-2007-10-01",
+      "category": "point_in_time",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-change-2-2007-10-01",
+      "category": "change",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-point_in_time-2-2015-05-03",
+      "category": "point_in_time",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-change-2-2015-05-03",
+      "category": "change",
+      "dateblind": false,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-point_in_time-2-2023-02-07",
+      "category": "point_in_time",
+      "dateblind": true,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-change-2-2023-02-07",
+      "category": "change",
+      "dateblind": true,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-point_in_time-3-1991-02-01",
+      "category": "point_in_time",
+      "dateblind": false,
+      "version": true,
+      "located_version": true,
+      "located_version_bare": true,
+      "naive_rag": false,
+      "naive_rag_bare": true,
+      "induced": true
+    },
+    {
+      "id": "cma1990-point_in_time-3-2007-10-01",
+      "category": "point_in_time",
+      "dateblind": false,
+      "version": true,
+      "located_version": true,
+      "located_version_bare": true,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": true
+    },
+    {
+      "id": "cma1990-change-3-2007-10-01",
+      "category": "change",
+      "dateblind": false,
+      "version": true,
+      "located_version": true,
+      "located_version_bare": true,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": true
+    },
+    {
+      "id": "cma1990-point_in_time-3-2015-05-03",
+      "category": "point_in_time",
+      "dateblind": false,
+      "version": true,
+      "located_version": true,
+      "located_version_bare": true,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": true
+    },
+    {
+      "id": "cma1990-change-3-2015-05-03",
+      "category": "change",
+      "dateblind": false,
+      "version": true,
+      "located_version": true,
+      "located_version_bare": true,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": true
+    },
+    {
+      "id": "cma1990-point_in_time-3-2023-02-07",
+      "category": "point_in_time",
+      "dateblind": true,
+      "version": true,
+      "located_version": true,
+      "located_version_bare": true,
+      "naive_rag": true,
+      "naive_rag_bare": false,
+      "induced": true
+    },
+    {
+      "id": "cma1990-change-3-2023-02-07",
+      "category": "change",
+      "dateblind": true,
+      "version": true,
+      "located_version": true,
+      "located_version_bare": true,
+      "naive_rag": true,
+      "naive_rag_bare": false,
+      "induced": true
+    },
+    {
+      "id": "cma1990-point_in_time-3ZA-2015-05-03",
+      "category": "point_in_time",
+      "dateblind": true,
+      "version": true,
+      "located_version": false,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    },
+    {
+      "id": "cma1990-cross_ref-1-2023-02-07",
+      "category": "cross_ref",
+      "dateblind": true,
+      "version": true,
+      "located_version": true,
+      "located_version_bare": false,
+      "naive_rag": false,
+      "naive_rag_bare": false,
+      "induced": false
+    }
+  ]
+}

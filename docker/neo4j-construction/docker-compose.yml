@@ -1,0 +1,30 @@
+# Neo4j instance for the Russian construction-standards (СП) corpus.
+# Exposes HTTP browser on 7475 and Bolt on 7688.
+#
+# The password is read from NEO4J_PASSWORD in your .env (see .env.example);
+# it falls back to a local-dev default only if unset. Use the SAME value in
+# .env for the Python app/scripts so both agree.
+#
+# Start:  docker compose -f docker/neo4j-construction/docker-compose.yml up -d
+# Stop:   docker compose -f docker/neo4j-construction/docker-compose.yml down
+# Logs:   docker logs sat-graph-neo4j-construction --follow
+services:
+  neo4j:
+    image: neo4j:5.15.0-community
+    container_name: sat-graph-neo4j-construction
+    ports:
+      - "7475:7474"  # HTTP browser
+      - "7688:7687"  # Bolt
+    environment:
+      - NEO4J_AUTH=neo4j/${NEO4J_PASSWORD:-construction123}
+      - NEO4J_PLUGINS=["apoc"]
+      - NEO4J_apoc_export_file_enabled=true
+      - NEO4J_apoc_import_file_enabled=true
+      - NEO4J_dbms_security_procedures_unrestricted=apoc.*
+    volumes:
+      - neo4j_construction_data:/data
+      - neo4j_construction_logs:/logs
+
+volumes:
+  neo4j_construction_data:
+  neo4j_construction_logs:

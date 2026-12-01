@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software or the VERA-Bench data, please cite this repository."
+
+title: "VERA-Bench / SAT-Graph-RAG: a contamination-free benchmark generator for versioned-rule QA and a fair-baseline evaluation of temporal graph RAG"
+abstract: >-
+  VERA-Bench: a fully controllable generator of versioned, amended rule
+  corpora with deterministic, event-sourced gold (no LLM in the gold path),
+  an audited paraphrase-tolerant scorer, and a real-law anchor over UK
+  legislation — plus a fair-baseline evaluation suite. The central finding
+  is a controlled negative result: for temporal lookups, temporal scoping
+  (a hard validity filter over flat retrieval), not graph reasoning, drives
+  accuracy; graph machinery adds capability only where its structure
+  matches the task (change-tracking). The repository also contains TAPIR,
+  a structure-aware temporal Graph-RAG system over Russian construction
+  standards (Neo4j, LRMoo-style temporal graph).
+
+type: software
+authors:
+  - family-names: Sabbagh
+    given-names: Kamil
+    email: kamil.mousa9@gmail.com
+repository-code: "https://github.com/Kamil-Sabbagh/vera-bench"
+license: MIT
+version: "1.0.0"
+date-released: 2026-08-12
+keywords:
+  - retrieval-augmented-generation
+  - benchmark
+  - temporal-reasoning
+  - graph-rag
+  - versioned-documents
+  - contamination-free-evaluation
+
+references:
+  - type: article
+    authors:
+      - family-names: "de Martim"
+        given-names: Hudson
+    title: "An Ontology-Driven Graph RAG for Legal Norms: A Hierarchical, Temporal, and Deterministic Approach"
+    collection-title: "Legal Knowledge and Information Systems"
+    publisher:
+      name: IOS Press
+    year: 2025
+    doi: "10.3233/FAIA251598"
+    notes: "Proposes the SAT-Graph-RAG architecture that the TAPIR thread of this repository implements."
+
+preferred-citation:
+  type: software
+  authors:
+    - family-names: Sabbagh
+      given-names: Kamil
+  title: "VERA-Bench: contamination-free versioned-rule QA benchmark generator and fair-baseline evaluation suite"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/Kamil-Sabbagh/Structure-Aware-Temporal-Graph-RAG-SAT-Graph-RAG-"

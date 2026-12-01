@@ -1,0 +1,8 @@
+{
+  "corpus": "base.jsonl.gz",
+  "docs": 384,
+  "year_quarter_parsed": 384,
+  "company_parsed": 384,
+  "year_quarter_matches_metadata": 384,
+  "mismatches": []
+}

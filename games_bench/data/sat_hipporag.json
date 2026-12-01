@@ -1,0 +1,8775 @@
+{
+  "systems": [
+    "HippoRAG",
+    "dense flat@5",
+    "BM25 @5",
+    "structured"
+  ],
+  "k": 5,
+  "na": 24,
+  "nb": 12,
+  "phrasings": "templates_only",
+  "encoder_ours": "all-MiniLM-L6-v2",
+  "hipporag": {
+    "llm": "gpt-4o-mini",
+    "emb": "text-embedding-3-small"
+  },
+  "recall_version_aware": {
+    "HippoRAG": {
+      "as_of_multi": {
+        "acc": 0.964,
+        "lo": 0.923,
+        "hi": 1.0,
+        "n": 84
+      },
+      "change_multi": {
+        "acc": 0.817,
+        "lo": 0.683,
+        "hi": 0.934,
+        "n": 60
+      },
+      "cross_ref": {
+        "acc": 0.917,
+        "lo": 0.833,
+        "hi": 1.0,
+        "n": 36
+      },
+      "temporal_cross_ref": {
+        "acc": 0.944,
+        "lo": 0.861,
+        "hi": 1.0,
+        "n": 36
+      },
+      "temporal_multi_hop": {
+        "acc": 0.867,
+        "lo": 0.754,
+        "hi": 0.966,
+        "n": 60
+      },
+      "stop_early": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 24
+      },
+      "OVERALL": {
+        "acc": 0.91,
+        "lo": 0.86,
+        "hi": 0.953,
+        "n": 300
+      }
+    },
+    "dense flat@5": {
+      "as_of_multi": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 84
+      },
+      "change_multi": {
+        "acc": 0.933,
+        "lo": 0.873,
+        "hi": 0.984,
+        "n": 60
+      },
+      "cross_ref": {
+        "acc": 0.75,
+        "lo": 0.611,
+        "hi": 0.889,
+        "n": 36
+      },
+      "temporal_cross_ref": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 36
+      },
+      "temporal_multi_hop": {
+        "acc": 0.95,
+        "lo": 0.873,
+        "hi": 1.0,
+        "n": 60
+      },
+      "stop_early": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 24
+      },
+      "OVERALL": {
+        "acc": 0.947,
+        "lo": 0.919,
+        "hi": 0.972,
+        "n": 300
+      }
+    },
+    "BM25 @5": {
+      "as_of_multi": {
+        "acc": 0.821,
+        "lo": 0.756,
+        "hi": 0.89,
+        "n": 84
+      },
+      "change_multi": {
+        "acc": 0.483,
+        "lo": 0.324,
+        "hi": 0.655,
+        "n": 60
+      },
+      "cross_ref": {
+        "acc": 0.778,
+        "lo": 0.639,
+        "hi": 0.917,
+        "n": 36
+      },
+      "temporal_cross_ref": {
+        "acc": 0.694,
+        "lo": 0.528,
+        "hi": 0.861,
+        "n": 36
+      },
+      "temporal_multi_hop": {
+        "acc": 0.217,
+        "lo": 0.119,
+        "hi": 0.333,
+        "n": 60
+      },
+      "stop_early": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 24
+      },
+      "OVERALL": {
+        "acc": 0.627,
+        "lo": 0.561,
+        "hi": 0.697,
+        "n": 300
+      }
+    },
+    "structured": {
+      "as_of_multi": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 84
+      },
+      "change_multi": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 60
+      },
+      "cross_ref": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 36
+      },
+      "temporal_cross_ref": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 36
+      },
+      "temporal_multi_hop": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 60
+      },
+      "stop_early": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 24
+      },
+      "OVERALL": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 300
+      }
+    }
+  },
+  "recall_version_blind": {
+    "HippoRAG": {
+      "as_of_multi": {
+        "acc": 0.345,
+        "lo": 0.275,
+        "hi": 0.425,
+        "n": 84
+      },
+      "change_multi": {
+        "acc": 0.083,
+        "lo": 0.018,
+        "hi": 0.148,
+        "n": 60
+      },
+      "cross_ref": {
+        "acc": 0.917,
+        "lo": 0.833,
+        "hi": 1.0,
+        "n": 36
+      },
+      "temporal_cross_ref": {
+        "acc": 0.333,
+        "lo": 0.194,
+        "hi": 0.5,
+        "n": 36
+      },
+      "temporal_multi_hop": {
+        "acc": 0.283,
+        "lo": 0.15,
+        "hi": 0.431,
+        "n": 60
+      },
+      "stop_early": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 24
+      },
+      "OVERALL": {
+        "acc": 0.4,
+        "lo": 0.343,
+        "hi": 0.462,
+        "n": 300
+      }
+    },
+    "dense flat@5": {
+      "as_of_multi": {
+        "acc": 0.345,
+        "lo": 0.276,
+        "hi": 0.423,
+        "n": 84
+      },
+      "change_multi": {
+        "acc": 0.133,
+        "lo": 0.063,
+        "hi": 0.211,
+        "n": 60
+      },
+      "cross_ref": {
+        "acc": 0.75,
+        "lo": 0.611,
+        "hi": 0.889,
+        "n": 36
+      },
+      "temporal_cross_ref": {
+        "acc": 0.333,
+        "lo": 0.194,
+        "hi": 0.5,
+        "n": 36
+      },
+      "temporal_multi_hop": {
+        "acc": 0.283,
+        "lo": 0.143,
+        "hi": 0.439,
+        "n": 60
+      },
+      "stop_early": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 24
+      },
+      "OVERALL": {
+        "acc": 0.39,
+        "lo": 0.332,
+        "hi": 0.457,
+        "n": 300
+      }
+    },
+    "BM25 @5": {
+      "as_of_multi": {
+        "acc": 0.321,
+        "lo": 0.257,
+        "hi": 0.381,
+        "n": 84
+      },
+      "change_multi": {
+        "acc": 0.083,
+        "lo": 0.017,
+        "hi": 0.153,
+        "n": 60
+      },
+      "cross_ref": {
+        "acc": 0.778,
+        "lo": 0.639,
+        "hi": 0.917,
+        "n": 36
+      },
+      "temporal_cross_ref": {
+        "acc": 0.306,
+        "lo": 0.167,
+        "hi": 0.445,
+        "n": 36
+      },
+      "temporal_multi_hop": {
+        "acc": 0.117,
+        "lo": 0.033,
+        "hi": 0.218,
+        "n": 60
+      },
+      "stop_early": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 24
+      },
+      "OVERALL": {
+        "acc": 0.34,
+        "lo": 0.298,
+        "hi": 0.387,
+        "n": 300
+      }
+    },
+    "structured": {
+      "as_of_multi": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 84
+      },
+      "change_multi": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 60
+      },
+      "cross_ref": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 36
+      },
+      "temporal_cross_ref": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 36
+      },
+      "temporal_multi_hop": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 60
+      },
+      "stop_early": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 24
+      },
+      "OVERALL": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 300
+      }
+    }
+  },
+  "rows": [
+    [
+      "HippoRAG",
+      "ashvale",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "ashvale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ashvale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvale",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "ashvale",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvale",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ashvale",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvale",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ashvale",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvale",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ashvale",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvale",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "ashvale",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvale",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "ashvale",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "ashvale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvale",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ashvale",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ashvale",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ashvale",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoor",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "brinemoor",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "brinemoor",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "brinemoor",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "cindergate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "cindergate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "cindergate",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "cindergate",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "cindergate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "cindergate",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "cindergate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "cindergate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "cindergate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "cindergate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "cindergate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "cindergate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "dewfell",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "dewfell",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "dewfell",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "dewfell",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "dewfell",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "dewfell",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "dewfell",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "dewfell",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "dewfell",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfell",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "dewfell",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "dewfell",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "dewfell",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "elmreach",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "elmreach",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "elmreach",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "elmreach",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "elmreach",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "elmreach",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "elmreach",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "elmreach",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "elmreach",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreach",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "elmreach",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "elmreach",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "elmreach",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "fennwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "fennwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "fennwick",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "fennwick",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "fennwick",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "fennwick",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "fennwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "fennwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "fennwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwick",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "fennwick",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "fennwick",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "fennwick",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehill",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "gorsehill",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "gorsehill",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "gorsehill",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdale",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "harrowdale",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "harrowdale",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "harrowdale",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombe",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ironcombe",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ironcombe",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ironcombe",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "junipergate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "junipergate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "junipergate",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "junipergate",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "junipergate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "junipergate",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "junipergate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "junipergate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "junipergate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "junipergate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "junipergate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "junipergate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmere",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "kelpmere",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "kelpmere",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "kelpmere",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholt",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "lichenholt",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "lichenholt",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "lichenholt",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "mistfen",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "mistfen",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "mistfen",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "mistfen",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "mistfen",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "mistfen",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "mistfen",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "mistfen",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "mistfen",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "mistfen",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "mistfen",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "mistfen",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "mistfen",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "nettlecombe",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "nettlecombe",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "nettlecombe",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "nettlecombe",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "oxgrange",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "oxgrange",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "oxgrange",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "oxgrange",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "pyrebrook",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "pyrebrook",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "pyrebrook",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "pyrebrook",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "quernside",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "quernside",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "quernside",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "quernside",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "quernside",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "quernside",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "quernside",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "quernside",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "quernside",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "quernside",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "quernside",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "quernside",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "quernside",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "rushgate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "rushgate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "rushgate",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "rushgate",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "rushgate",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "rushgate",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "rushgate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "rushgate",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "rushgate",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "rushgate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "rushgate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "rushgate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "rushgate",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "sloeford",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "sloeford",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "sloeford",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "sloeford",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "sloeford",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "sloeford",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "sloeford",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "sloeford",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "sloeford",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "sloeford",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "sloeford",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "tarnwick",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "tarnwick",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "tarnwick",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "tarnwick",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "umberley",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "umberley",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "umberley",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "umberley",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "umberley",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "umberley",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "umberley",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "umberley",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "umberley",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "umberley",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "umberley",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "umberley",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "umberley",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "vetchmoor",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "vetchmoor",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "vetchmoor",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "vetchmoor",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "temporal_cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "wheelstead",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "wheelstead",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "wheelstead",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "wheelstead",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "as_of_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "change_multi",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "temporal_multi_hop",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "yarrowfield",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "yarrowfield",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "yarrowfield",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "yarrowfield",
+      "stop_early",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvalestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ashvalestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ashvalestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ashvalestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvalestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ashvalestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ashvalestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "ashvalestd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvalestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ashvalestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ashvalestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ashvalestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvalestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ashvalestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ashvalestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ashvalestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ashvalestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ashvalestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ashvalestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ashvalestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoorstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "brinemoorstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "brinemoorstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "brinemoorstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoorstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "brinemoorstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "brinemoorstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "brinemoorstd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoorstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "brinemoorstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "brinemoorstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "brinemoorstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoorstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "brinemoorstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "brinemoorstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "brinemoorstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "brinemoorstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "brinemoorstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "brinemoorstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "brinemoorstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergatestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "cindergatestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "cindergatestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "cindergatestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergatestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "cindergatestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "cindergatestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "cindergatestd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergatestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "cindergatestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "cindergatestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "cindergatestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergatestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "cindergatestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "cindergatestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "cindergatestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "cindergatestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "cindergatestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "cindergatestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "cindergatestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfellstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfellstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfellstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "dewfellstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfellstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfellstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfellstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "dewfellstd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfellstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "dewfellstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "dewfellstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "dewfellstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfellstd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfellstd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfellstd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "dewfellstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "dewfellstd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "dewfellstd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "dewfellstd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "dewfellstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreachstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreachstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreachstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "elmreachstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreachstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreachstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreachstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "elmreachstd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreachstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "elmreachstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "elmreachstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "elmreachstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreachstd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreachstd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreachstd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "elmreachstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "elmreachstd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "elmreachstd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "elmreachstd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "elmreachstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwickstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "fennwickstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "fennwickstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "fennwickstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwickstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "fennwickstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "fennwickstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "fennwickstd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwickstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "fennwickstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "fennwickstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "fennwickstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwickstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "fennwickstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "fennwickstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "fennwickstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "fennwickstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "fennwickstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "fennwickstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "fennwickstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehillstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "gorsehillstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehillstd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "gorsehillstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehillstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "gorsehillstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "gorsehillstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "gorsehillstd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehillstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "gorsehillstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "gorsehillstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "gorsehillstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehillstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "gorsehillstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "gorsehillstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "gorsehillstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "gorsehillstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "gorsehillstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "gorsehillstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "gorsehillstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdalestd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdalestd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdalestd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "harrowdalestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdalestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdalestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdalestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "harrowdalestd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdalestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "harrowdalestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "harrowdalestd",
+      "cross_ref",
+      0,
+      0
+    ],
+    [
+      "structured",
+      "harrowdalestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdalestd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdalestd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdalestd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "harrowdalestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "harrowdalestd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "harrowdalestd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "harrowdalestd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "harrowdalestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombestd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombestd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ironcombestd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "ironcombestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "ironcombestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "ironcombestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "ironcombestd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ironcombestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ironcombestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ironcombestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ironcombestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ironcombestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ironcombestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "ironcombestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "ironcombestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "ironcombestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "ironcombestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergatestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "junipergatestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "junipergatestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "junipergatestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergatestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "junipergatestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "junipergatestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "junipergatestd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergatestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "junipergatestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "junipergatestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "junipergatestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergatestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "junipergatestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "junipergatestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "junipergatestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "junipergatestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "junipergatestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "junipergatestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "junipergatestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmerestd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmerestd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmerestd",
+      "as_of_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "kelpmerestd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmerestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmerestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmerestd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "kelpmerestd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmerestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "kelpmerestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "kelpmerestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "kelpmerestd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmerestd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmerestd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmerestd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "kelpmerestd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "kelpmerestd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "kelpmerestd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "kelpmerestd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "kelpmerestd",
+      "temporal_multi_hop",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholtstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "lichenholtstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "lichenholtstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "lichenholtstd",
+      "as_of_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholtstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "lichenholtstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholtstd",
+      "change_multi",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "lichenholtstd",
+      "change_multi",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholtstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "dense flat@5",
+      "lichenholtstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "BM25 @5",
+      "lichenholtstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "structured",
+      "lichenholtstd",
+      "cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholtstd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "lichenholtstd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholtstd",
+      "temporal_cross_ref",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "lichenholtstd",
+      "temporal_cross_ref",
+      1,
+      1
+    ],
+    [
+      "HippoRAG",
+      "lichenholtstd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "dense flat@5",
+      "lichenholtstd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "BM25 @5",
+      "lichenholtstd",
+      "temporal_multi_hop",
+      1,
+      0
+    ],
+    [
+      "structured",
+      "lichenholtstd",
+      "temporal_multi_hop",
+      1,
+      1
+    ]
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "model": "deepseek-chat",
+  "encoder": "all-MiniLM-L6-v2",
+  "agent": "self-ask <=3 searches (v4h_probes.agentic_answer)",
+  "rows": [
+    {
+      "system": "agentic-flat",
+      "gid": "ashvale",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Ashvale, how many points did each stacked kiln score immediately BEFORE Amendment No. 2 took effect?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Seven points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "brinemoor",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Brinemoor, how many points did each filled pan score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "3 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "brinemoor",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "In Brinemoor, what is the current rule allowing a panner to remake a spoiled filled pan?",
+      "hit": 1,
+      "searches": 3,
+      "answer": "A panner may, once per round, remake one spoiled filled pan; the remade filled pan is tallied at half value."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "brinemoor",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "In Brinemoor, was there any rule letting a panner redo a spoiled filled pan in the edition in force in 2014, and what was it?",
+      "hit": 0,
+      "searches": 2,
+      "answer": "In the 2014 edition, there was no rule letting a panner redo a spoiled filled pan; the relevant rule [\u00a73.1.2] only states that spoiled work is struck from the tally."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "cindergate",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Cindergate, how many points did each completed lap score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "8 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "dewfell",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Dewfell, how many points did each sealed cask score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 0,
+      "searches": 1,
+      "answer": "6 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "elmreach",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Elmreach, how many points did each squared beam score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "3 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "elmreach",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "In Elmreach, what is the current rule allowing a hewer to remake a spoiled squared beam?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Once in each round a hewer may remake a spoiled squared beam, which then counts at half its value in the tally."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "elmreach",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "Looking at Elmreach as the rules stood in 2013: could a hewer redo a spoiled squared beam? Quote the rule.",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Yes, a hewer could redo a spoiled squared beam. The applicable rule is \u00a72.1.1, edition of 2008: \"As a provisional indulgence, a first-season hewer may redo one spoiled squared beam per round without penalty. This grace lapses at the close of the debut season.\""
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "fennwick",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Fennwick, how many points did each smoked rack score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 0,
+      "searches": 2,
+      "answer": "11 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "gorsehill",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Gorsehill, how many points did each fixed batch score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "3 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "gorsehill",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "Under the current rules of Gorsehill, may a dyer remake a spoiled fixed batch, and on what terms?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Yes, a dyer may remake one spoiled fixed batch per round, but the remade batch is tallied at half value (\u00a73.2.4, 2015 edition)."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "gorsehill",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "Looking at Gorsehill as the rules stood in 2004: could a dyer redo a spoiled fixed batch? Quote the rule.",
+      "hit": 1,
+      "searches": 1,
+      "answer": "Yes. \u00a73.2.2 (2004 edition) states: \"As a provisional indulgence, a first-season dyer may redo one spoiled fixed batch per round without penalty. This grace lapses at the close of the debut season.\""
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "harrowdale",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Harrowdale, how many points did each finished blade score immediately BEFORE Amendment No. 2 took effect?",
+      "hit": 0,
+      "searches": 1,
+      "answer": "8 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "ironcombe",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Ironcombe, how many points did each shod hoof score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 0,
+      "searches": 3,
+      "answer": "11 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "ironcombe",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "Under the current rules of Ironcombe, may a farrier remake a spoiled shod hoof, and on what terms?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Yes, once per round a farrier may remake a spoiled shod hoof, which then counts at half its value in the tally (\u00a71.2.5, 2024 edition)."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "ironcombe",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "Looking at Ironcombe as the rules stood in 2014: could a farrier redo a spoiled shod hoof? Quote the rule.",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Yes, a farrier could redo one spoiled shod hoof per round without penalty, per \u00a71.2.3 (edition of 2010): \"As a provisional indulgence, a first-season farrier may redo one spoiled shod hoof per round without penalty. This grace lapses at the close of the debut season.\""
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "junipergate",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Junipergate, how many points did each proofed flask score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 0,
+      "searches": 2,
+      "answer": "12 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "kelpmere",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Kelpmere, how many points did each baled frond score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 0,
+      "searches": 2,
+      "answer": "8 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "kelpmere",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "In Kelpmere, what is the current rule allowing a harvester to remake a spoiled baled frond?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "A harvester may, once per round, remake one spoiled baled frond; the remade baled frond is tallied at half value."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "kelpmere",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "In Kelpmere, was there any rule letting a harvester redo a spoiled baled frond in the edition in force in 2002, and what was it?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "In 2002, the 1995 edition was in force. The rule was: a novice harvester is allowed one free remaking of a spoiled baled frond each round, for their first season only."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "lichenholt",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Lichenholt, how many points did each filled pouch score immediately BEFORE Amendment No. 2 took effect?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "9 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "mistfen",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Mistfen, how many points did each dried turve score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 3,
+      "answer": "6 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "nettlecombe",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Nettlecombe, how many points did each coiled line score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 0,
+      "searches": 1,
+      "answer": "10 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "oxgrange",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Oxgrange, how many points did each set wheel score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 3,
+      "answer": "4 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "oxgrange",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "Under the current rules of Oxgrange, may a presser remake a spoiled set wheel, and on what terms?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "Yes, a presser may remake one spoiled set wheel per round, and the remade set wheel is tallied at half value."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "oxgrange",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "Looking at Oxgrange as the rules stood in 2014: could a presser redo a spoiled set wheel? Quote the rule.",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Yes, a first-season presser could redo one spoiled set wheel per round without penalty. [\u00a72.1.4, edition of 2007]"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "pyrebrook",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Pyrebrook, how many points did each cooled pane score immediately BEFORE Amendment No. 2 took effect?",
+      "hit": 0,
+      "searches": 1,
+      "answer": "8 points (per the 2019 edition)."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "pyrebrook",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "In Pyrebrook, what is the current rule allowing a annealer to remake a spoiled cooled pane?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "The current rule (edition 2033, \u00a72.2.3) allows an annealer to remake one spoiled cooled pane per round, counting at half its value in the tally."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "pyrebrook",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "In Pyrebrook, was there any rule letting a annealer redo a spoiled cooled pane in the edition in force in 2026, and what was it?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "Yes, in the 2006 edition a novice annealer could remake one spoiled cooled pane per round for free during their first season (\u00a72.2.1). The 2033 edition allowed any annealer to remake one spoiled cooled pane per round, but it counted at half value (\u00a72.2.3)."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "quernside",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Quernside, how many points did each ground sack score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 0,
+      "searches": 2,
+      "answer": "8 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "quernside",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "In Quernside, what is the current rule allowing a miller to remake a spoiled ground sack?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "The current rule (2012 edition) allows a miller to remake one spoiled ground sack per round, with the remade sack tallied at half value."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "quernside",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "Looking at Quernside as the rules stood in 2008: could a miller redo a spoiled ground sack? Quote the rule.",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Yes, a miller could redo a spoiled ground sack. The rule in effect in 2008 was \u00a71.2.3 (edition of 1998): \"For their first season only, a novice miller is allowed one free remaking of a spoiled ground sack each round, as a transitional measure.\""
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "rushgate",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Rushgate, how many points did each finished creel score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 0,
+      "searches": 2,
+      "answer": "10 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "rushgate",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "In Rushgate, what is the current rule allowing a plaiter to remake a spoiled finished creel?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "The current rule (2016 edition, \u00a72.3.5) allows a plaiter to remake a spoiled finished creel once per round, and the remade creel counts at half its value in the tally."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "rushgate",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "Looking at Rushgate as the rules stood in 2005: could a plaiter redo a spoiled finished creel? Quote the rule.",
+      "hit": 0,
+      "searches": 3,
+      "answer": "Yes, a plaiter could redo a spoiled finished creel. [\u00a72.3.4, edition of 2002]"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "sloeford",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Sloeford, how many points did each racked demijohn score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "8 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "sloeford",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "Under the current rules of Sloeford, may a presser remake a spoiled racked demijohn, and on what terms?",
+      "hit": 0,
+      "searches": 2,
+      "answer": "Under the current rules (2013 edition), a presser may not remake a spoiled racked demijohn; the rule allowing remaking was removed."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "sloeford",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "In Sloeford, was there any rule letting a presser redo a spoiled racked demijohn in the edition in force in 1995, and what was it?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "Yes, \u00a72.1.5 of the 1995 edition allowed a novice presser one free remaking of a spoiled racked demijohn per round during their first season."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "tarnwick",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Tarnwick, how many points did each stored block score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "8 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "umberley",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Umberley, how many points did each milled jar score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "6 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "umberley",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "Under the current rules of Umberley, may a grinder remake a spoiled milled jar, and on what terms?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Yes, a grinder may remake one spoiled milled jar per round, and the remade jar is tallied at half value (per \u00a71.1.5, edition of 2036)."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "umberley",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "Looking at Umberley as the rules stood in 2029: could a grinder redo a spoiled milled jar? Quote the rule.",
+      "hit": 1,
+      "searches": 3,
+      "answer": "Yes, a grinder could redo one spoiled milled jar per round, but the remade jar would be tallied at half value. This is based on \u00a71.1.5 (edition 2036), which was in effect in 2029."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "vetchmoor",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Vetchmoor, how many points did each winnowed measure score immediately BEFORE Amendment No. 2 took effect?",
+      "hit": 0,
+      "searches": 2,
+      "answer": "10 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "wheelstead",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Wheelstead, how many points did each trued wheel score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 0,
+      "searches": 2,
+      "answer": "5 points"
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "wheelstead",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "In Wheelstead, what is the current rule allowing a wright to remake a spoiled trued wheel?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "Once in each round a wright may remake a spoiled trued wheel, which then counts at half its value in the tally."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "wheelstead",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "Looking at Wheelstead as the rules stood in 2003: could a wright redo a spoiled trued wheel? Quote the rule.",
+      "hit": 1,
+      "searches": 1,
+      "answer": "Yes. Rule \u00a72.1.2 (2003 edition) states: \"For their first season only, a novice wright is allowed one free remaking of a spoiled trued wheel each round, as a transitional measure.\""
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "yarrowfield",
+      "cat": "relative_date",
+      "qid": 10,
+      "query": "In Yarrowfield, how many points did each bound sheaf score immediately BEFORE Amendment No. 1 took effect?",
+      "hit": 1,
+      "searches": 2,
+      "answer": "9 points."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "yarrowfield",
+      "cat": "reenact_current",
+      "qid": 11,
+      "query": "In Yarrowfield, what is the current rule allowing a herbalist to remake a spoiled bound sheaf?",
+      "hit": 1,
+      "searches": 1,
+      "answer": "The current rule (2013 edition, \u00a73.2.5) allows a herbalist to remake one spoiled bound sheaf per round, but it counts at half its value in the tally."
+    },
+    {
+      "system": "agentic-flat",
+      "gid": "yarrowfield",
+      "cat": "reenact_history",
+      "qid": 12,
+      "query": "In Yarrowfield, was there any rule letting a herbalist redo a spoiled bound sheaf in the edition in force in 2005, and what was it?",
+      "hit": 0,
+      "searches": 1,
+      "answer": "Yes, in the 2000 edition (in force in 2005), a novice herbalist could remake one spoiled bound sheaf per round for free during their first season (\u00a73.2.3)."
+    }
+  ]
+}

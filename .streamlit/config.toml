@@ -1,0 +1,23 @@
+# Streamlit config for the СП Explorer app.
+#
+# Why these settings:
+#  - toolbarMode = "minimal" hides the developer menu (the one whose
+#    keyboard shortcuts — including bare 'C' for Clear-Cache — were
+#    hijacking Cmd+C in some browsers).
+#  - runOnSave = false avoids accidental reruns when editing the script.
+#  - magicEnabled = false: we don't want bare expressions echoed (perf).
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "full"
+
+[server]
+runOnSave = false
+
+[runner]
+magicEnabled = false
+
+[theme]
+# Stable LIGHT default (was previously following the OS, which showed dark).
+# The app also has an in-page Day/Night toggle that overrides this via CSS.
+base = "light"

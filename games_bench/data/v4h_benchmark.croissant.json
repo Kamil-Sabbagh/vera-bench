@@ -1,0 +1,322 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "column": "cr:column",
+    "recordSet": "cr:recordSet",
+    "source": "cr:source",
+    "key": "cr:key"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "SAT-TemporalLegalQA-v4h",
+  "description": "Heterogeneous generated companion set: seed-reproducible games in two structurally distinct schema families (contest/score motif; standards/fees motif), build-time verified, with per-item deterministic accept specs and date-phrase paraphrases.",
+  "version": "4.0.0",
+  "url": "https://github.com/Kamil-Sabbagh/Structure-Aware-Temporal-Graph-RAG-SAT-Graph-RAG-",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citeAs": "SAT-Graph-RAG Temporal-Legal Versioned-Rule QA Benchmark (v4), 2026.",
+  "keywords": [
+    "temporal QA",
+    "legal NLP",
+    "versioned documents",
+    "retrieval-augmented generation",
+    "synthetic benchmark",
+    "deterministic gold",
+    "contamination-free"
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "v4h_benchmark.jsonl",
+      "name": "v4h_benchmark.jsonl",
+      "description": "One JSON object per question, with stable id and deterministic gold.",
+      "contentUrl": "v4h_benchmark.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "d4dd8a9de71e03fc8ffdefe1988eac0b8f12b910de2fff6316f4b4161c210df2"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "questions",
+      "name": "questions",
+      "description": "Versioned-rule QA items with deterministic gold and difficulty tags.",
+      "key": {
+        "@id": "questions/id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "questions/id",
+          "name": "id",
+          "description": "Stable unique question identifier (sat-v4-<game>-<NNN>).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/content_hash",
+          "name": "content_hash",
+          "description": "SHA1[:8] of game|category|query — integrity / dedup key.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "content_hash"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/canary",
+          "name": "canary",
+          "description": "Benchmark canary string; presence in training data indicates contamination.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "canary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/game",
+          "name": "game",
+          "description": "Invented game id the question is about.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "game"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/game_title",
+          "name": "game_title",
+          "description": "Human-readable game title.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "game_title"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/category",
+          "name": "category",
+          "description": "Question category (point_in_time / change / cross_ref / temporal / multi_hop ...).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/query",
+          "name": "query",
+          "description": "The natural-language question.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "query"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/target_clause",
+          "name": "target_clause",
+          "description": "Clause holding the answer (terminal of any reference chain).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "target_clause"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/pointer_clause",
+          "name": "pointer_clause",
+          "description": "Referring clause, for cross-reference questions (nullable).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "pointer_clause"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/as_of_year",
+          "name": "as_of_year",
+          "description": "Version selector: rules in force in this year (nullable).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "as_of_year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/amendment_no",
+          "name": "amendment_no",
+          "description": "Version selector: a named amendment number (nullable).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "amendment_no"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/gold_edition_index",
+          "name": "gold_edition_index",
+          "description": "Edition index the gold was resolved at.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "gold_edition_index"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/gold_edition_year",
+          "name": "gold_edition_year",
+          "description": "Edition year the gold was resolved at.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "gold_edition_year"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/gold_text",
+          "name": "gold_text",
+          "description": "DETERMINISTIC gold answer text, recomputed from the op-log.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "gold_text"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/n_amendments_to_target",
+          "name": "n_amendments_to_target",
+          "description": "Difficulty: number of amendments touching the target clause.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "n_amendments_to_target"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/reference_hops",
+          "name": "reference_hops",
+          "description": "Difficulty: reference-chain length to the terminal clause.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "reference_hops"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/deterministically_scorable",
+          "name": "deterministically_scorable",
+          "description": "Whether the exact-match metric applies to this row.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "v4h_benchmark.jsonl"
+            },
+            "extract": {
+              "column": "deterministically_scorable"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

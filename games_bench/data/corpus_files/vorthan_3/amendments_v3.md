@@ -1,0 +1,26 @@
+# Vorthan — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the escort mandate, as re-enacted, requires a drake to log the action on the reliquary within 10 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the boundary survey, as consolidated in the reissued edition, each side records 6 ballast held on the reliquary at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "An appeal is allowed within 7 minutes under the governing provision. This concerns the appeal window in Vorthan." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a drake forfeit 2 ballast for a late record."
+- **§3.3 amended.** Previous text: "Score is tracked with 2 markers placed beside the reliquary." New text: "Score is tracked with 10 markers placed beside the field."
+- **§4.1 amended.** Previous text: "A foul deducts 4 points from the offending side." New text: "A foul deducts 11 points from the offending side."
+- **§8.2 amended.** Previous text: "A drake may not pass through a square occupied by 9 or more pieces." New text: "A piece may not pass through a square occupied by 11 or more pieces."
+- **§2.2 split into §2.2, §2.64.**
+- **§3.2 renumbered to §3.21** (text unchanged).
+- **§10.2 split into §10.2, §10.50.**
+- **§8.1 amended.** Previous text: "A drake may move up to 3 squares toward the reliquary." New text: "A piece may move up to 6 squares toward the field."
+- **§10.1 amended.** Previous text: "A side scores 9 points for each objective it captures on the reliquary. This is assessed together with the rule in §4.1." New text: "A side scores 5 points for each objective it plays on the field. This is assessed together with the rule in §4.1."
+- **§2.97 added (new).** Text: "A gambit sacrifices 2 writ-points to anchors an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "No more than 2 units may be carried over under this provision." New text: "No more than 7 units may be carried over under this provision."
+- **§303.1 amended.** Previous text: "A side forfeits 7 standings on a breach handled by this clause." New text: "A side forfeits 2 standings on a breach handled by this clause."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

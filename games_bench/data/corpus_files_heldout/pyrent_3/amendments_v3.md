@@ -1,0 +1,25 @@
+# Pyrent — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the quarantine order, as re-enacted, requires a beacon to log the action on the reliquary within 8 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the harvest accord, as consolidated in the reissued edition, each side records 4 ember-marks held on the reliquary at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "A bonus is capped at 2 points under the governing provision. This concerns the bonus cap in Pyrent." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a beacon forfeit 6 ember-marks for a late record."
+- **§3.1 renumbered to §3.25** (text unchanged).
+- **§8.1 amended.** Previous text: "A beacon binds an opposing piece when it ends adjacent on 6 sides." New text: "A piece plays an opposing piece when it ends adjacent on 8 sides."
+- **§1.3 amended.** Previous text: "A delay beyond 4 seconds incurs the penalty in §5.1." New text: "A delay beyond 7 seconds incurs the penalty in §5.1."
+- **§9.1 amended.** Previous text: "The official board measures 4 units to a side." New text: "The official board measures 8 units to a side."
+- **§6.1 renumbered to §6.49** (text unchanged).
+- **§13.3 renumbered to §13.44** (text unchanged).
+- **§8.3 split into §8.3, §8.52.**
+- **§3.84 added (new).** Text: "A gambit sacrifices 5 gleam to channels an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "No more than 3 units may be carried over under this provision." New text: "No more than 5 units may be carried over under this provision."
+- **§303.1 amended.** Previous text: "A side forfeits 9 standings on a breach handled by this clause." New text: "A side forfeits 5 standings on a breach handled by this clause."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).

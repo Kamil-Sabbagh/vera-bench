@@ -1,0 +1,47 @@
+{
+  "reps": 3,
+  "results": {
+    "qwen_8b": {
+      "scope": "full-194",
+      "reps_pct": [
+        73.71134020618557,
+        73.71134020618557,
+        73.71134020618557
+      ],
+      "mean": 73.71134020618557,
+      "range": [
+        73.71134020618557,
+        73.71134020618557
+      ]
+    },
+    "deepseek-chat": {
+      "scope": "full-194",
+      "reps_pct": [
+        93.29896907216495,
+        93.29896907216495,
+        93.29896907216495
+      ],
+      "mean": 93.29896907216495,
+      "range": [
+        93.29896907216495,
+        93.29896907216495
+      ]
+    },
+    "gpt-4o": {
+      "scope": "stratified-60",
+      "reps_pct": [
+        65.0,
+        70.0,
+        50.0
+      ],
+      "mean": 61.666666666666664,
+      "range": [
+        50.0,
+        70.0
+      ],
+      "withdrawn": true,
+      "withdrawn_reason": "repeat coincided with API-quota onset; rate-limiting confounded with non-determinism"
+    }
+  },
+  "run_utc": "2026-06-11T15:19:54Z"
+}

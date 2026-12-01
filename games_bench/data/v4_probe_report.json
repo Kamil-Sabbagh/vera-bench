@@ -1,0 +1,188 @@
+{
+  "models": [
+    "deepseek-chat",
+    "qwen_8b"
+  ],
+  "A2_partial_input": {
+    "deepseek-chat": {
+      "long_context": [
+        138,
+        274,
+        0.504
+      ],
+      "partial_input": [
+        0,
+        274,
+        0.0
+      ],
+      "delta_pct": 50.36496350364964,
+      "ci": [
+        47.65300295372498,
+        53.090909090909086
+      ]
+    },
+    "qwen_8b": {
+      "long_context": [
+        166,
+        274,
+        0.606
+      ],
+      "partial_input": [
+        0,
+        274,
+        0.0
+      ],
+      "delta_pct": 60.58394160583942,
+      "ci": [
+        56.61764705882353,
+        64.46886446886447
+      ]
+    }
+  },
+  "A3_contamination": {
+    "deepseek-chat": {
+      "real_game_closedbook": [
+        15,
+        16,
+        0.938
+      ],
+      "invented_closedbook": [
+        0,
+        274,
+        0.0
+      ],
+      "gap_pct": 93.8
+    },
+    "qwen_8b": {
+      "real_game_closedbook": [
+        15,
+        16,
+        0.938
+      ],
+      "invented_closedbook": [
+        0,
+        274,
+        0.0
+      ],
+      "gap_pct": 93.8
+    }
+  },
+  "A4_difficulty": {
+    "by_n_amend": {
+      "2": [
+        123,
+        128,
+        0.961
+      ],
+      "3+": [
+        34,
+        128,
+        0.266
+      ]
+    },
+    "by_hops": {
+      "0": [
+        157,
+        256,
+        0.613
+      ],
+      "1": [
+        145,
+        256,
+        0.566
+      ],
+      "2": [
+        2,
+        36,
+        0.056
+      ]
+    }
+  },
+  "A5_leaderboard": {
+    "long_context_acc": {
+      "deepseek-chat": {
+        "as_of_multi": [
+          64,
+          31
+        ],
+        "change_multi": [
+          64,
+          31
+        ],
+        "cross_ref": [
+          64,
+          64
+        ],
+        "temporal_cross_ref": [
+          64,
+          11
+        ],
+        "temporal_multi_hop": [
+          18,
+          1
+        ],
+        "OVERALL": [
+          274,
+          138
+        ]
+      },
+      "qwen_8b": {
+        "as_of_multi": [
+          64,
+          35
+        ],
+        "change_multi": [
+          64,
+          60
+        ],
+        "cross_ref": [
+          64,
+          32
+        ],
+        "temporal_cross_ref": [
+          64,
+          38
+        ],
+        "temporal_multi_hop": [
+          18,
+          1
+        ],
+        "OVERALL": [
+          274,
+          166
+        ]
+      },
+      "gpt-4o-mini(long_context)": {
+        "as_of_multi": [
+          64,
+          44
+        ],
+        "change_multi": [
+          64,
+          22
+        ],
+        "cross_ref": [
+          64,
+          62
+        ],
+        "temporal_cross_ref": [
+          64,
+          46
+        ],
+        "temporal_multi_hop": [
+          18,
+          1
+        ],
+        "OVERALL": [
+          274,
+          175
+        ]
+      }
+    },
+    "discrimination": {
+      "n_items": 274,
+      "discriminating_items": 104,
+      "frac": 0.38
+    }
+  }
+}

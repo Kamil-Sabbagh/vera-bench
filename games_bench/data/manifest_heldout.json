@@ -1,0 +1,25 @@
+{
+  "corpus_hash": "0d1011239dea0a7a",
+  "n_games": 8,
+  "n_versions": 6,
+  "n_ops": 959,
+  "n_questions": 496,
+  "questions_by_type": {
+    "point_in_time": 208,
+    "cross_ref_temporal": 192,
+    "first_appearance": 8,
+    "change_explicit": 48,
+    "change_implicit": 32,
+    "version_index": 8
+  },
+  "questions_by_anchor": {
+    "implicit": 424,
+    "explicit": 32,
+    "na": 40
+  },
+  "gates": {
+    "G1_invariants": "PASS",
+    "G2_roundtrip": "PASS",
+    "G3_gold_recompute": "PASS"
+  }
+}

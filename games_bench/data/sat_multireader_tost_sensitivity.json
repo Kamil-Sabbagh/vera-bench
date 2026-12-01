@@ -1,0 +1,20 @@
+{
+ "note": "TOST sensitivity for the multi-reader equivalence claim (supervisor review MW6/Q8). Margin held at the corrected multiplicity-preserving game-cluster bootstrap 90% CI. The \u00b110 margin was NOT preregistered; sensitivity is reported so readers can apply their own.",
+ "delta_points": 3.91,
+ "ci90_points": [
+  2.04,
+  6.01
+ ],
+ "ci95_points": [
+  1.72,
+  6.48
+ ],
+ "equivalence_at_margin": {
+  "\u00b12": false,
+  "\u00b15": false,
+  "\u00b110": true
+ },
+ "reading": "equivalence holds at \u00b110 only; at \u00b15 and \u00b12 the 90% upper bound exceeds the margin \u2014 the honest summary is a small significant structured edge, bounded above by ~6 points.",
+ "seed": 12345,
+ "nboot": 20000
+}

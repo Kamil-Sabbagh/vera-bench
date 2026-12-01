@@ -1,0 +1,83 @@
+{
+  "tiers": [
+    "S",
+    "M",
+    "L"
+  ],
+  "k": 5,
+  "tau": 0.5,
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "reader": "qwen_instruct",
+  "reader_window": 160000,
+  "locked_out": [
+    "L"
+  ],
+  "n_focus": 3,
+  "tier_tokens": {
+    "S": 7650,
+    "M": 111333,
+    "L": 901627
+  },
+  "recall": {
+    "structured": {
+      "S": 1.0,
+      "M": 1.0,
+      "L": 1.0
+    },
+    "flat@5": {
+      "S": 0.9444,
+      "M": 0.8111,
+      "L": 0.7444
+    },
+    "full-context": {
+      "S": 0.8167,
+      "M": 0.4,
+      "L": null
+    }
+  },
+  "cost_tokens": {
+    "structured": {
+      "S": 0,
+      "M": 0,
+      "L": 0
+    },
+    "flat@5": {
+      "S": 148,
+      "M": 147,
+      "L": 147
+    },
+    "full-context": {
+      "S": 7650,
+      "M": 111333,
+      "L": 901627
+    }
+  },
+  "n_items": {
+    "structured": {
+      "S": 90,
+      "M": 90,
+      "L": 90
+    },
+    "flat@5": {
+      "S": 90,
+      "M": 90,
+      "L": 90
+    },
+    "full-context": {
+      "S": 120,
+      "M": 120,
+      "L": 0
+    }
+  },
+  "effective_corpus_size": {
+    "structured": 901627,
+    "flat@5": 901627,
+    "full-context": 7650
+  },
+  "reader_model": "Qwen/Qwen3-235B-A22B-Instruct-2507 (served ctx 160K, via free MLSpace tunnel)",
+  "reader_note": "full-context accuracy measured on same seeds/pools as structured/flat lines; L locked out (902K>160K)."
+}

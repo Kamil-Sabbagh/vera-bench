@@ -1,0 +1,154 @@
+{
+  "statutes": [
+    {
+      "act": "Computer Misuse Act 1990",
+      "act_url": "https://www.legislation.gov.uk/ukpga/1990/18",
+      "game": "cma1990",
+      "editions": [
+        "1991-02-01",
+        "2007-10-01",
+        "2015-05-03",
+        "2023-02-07"
+      ],
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "3ZA"
+      ],
+      "cc_boundary": [
+        13,
+        13
+      ],
+      "cc_intermediate": [
+        18,
+        18
+      ]
+    },
+    {
+      "act": "Misuse of Drugs Act 1971",
+      "act_url": "https://www.legislation.gov.uk/ukpga/1971/38",
+      "game": "mda1971",
+      "editions": [
+        "1991-02-01",
+        "1995-02-03",
+        "1996-07-01",
+        "1996-08-25",
+        "2003-02-24",
+        "2004-07-22",
+        "2007-12-03",
+        "2009-11-12",
+        "2011-11-15"
+      ],
+      "sections": [
+        "4",
+        "5",
+        "23",
+        "28",
+        "37"
+      ],
+      "cc_boundary": [
+        16,
+        16
+      ],
+      "cc_intermediate": [
+        25,
+        25
+      ]
+    },
+    {
+      "act": "Theft Act 1968",
+      "act_url": "https://www.legislation.gov.uk/ukpga/1968/60",
+      "game": "theft1968",
+      "editions": [
+        "1991-02-01",
+        "1992-10-01",
+        "1994-11-03",
+        "2001-10-01",
+        "2004-05-01",
+        "2006-01-01",
+        "2007-01-15"
+      ],
+      "sections": [
+        "1",
+        "9",
+        "12",
+        "21",
+        "22",
+        "25"
+      ],
+      "cc_boundary": [
+        12,
+        12
+      ],
+      "cc_intermediate": [
+        30,
+        30
+      ]
+    },
+    {
+      "act": "Road Traffic Act 1988",
+      "act_url": "https://www.legislation.gov.uk/ukpga/1988/52",
+      "game": "rta1988",
+      "editions": [
+        "1991-02-01",
+        "1992-07-01",
+        "1996-07-04",
+        "2003-04-01",
+        "2004-03-30",
+        "2005-07-01",
+        "2006-01-01",
+        "2015-03-02",
+        "2015-04-10"
+      ],
+      "sections": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "cc_boundary": [
+        18,
+        18
+      ],
+      "cc_intermediate": [
+        30,
+        30
+      ]
+    },
+    {
+      "act": "Proceeds of Crime Act 2002",
+      "act_url": "https://www.legislation.gov.uk/ukpga/2002/29",
+      "game": "poca2002",
+      "editions": [
+        "2003-02-24",
+        "2005-07-01",
+        "2006-02-21",
+        "2006-05-15",
+        "2007-12-26",
+        "2008-04-01",
+        "2013-10-07",
+        "2021-06-29",
+        "2023-10-26",
+        "2026-02-02"
+      ],
+      "sections": [
+        "327",
+        "328",
+        "329",
+        "330"
+      ],
+      "cc_boundary": [
+        24,
+        24
+      ],
+      "cc_intermediate": [
+        13,
+        20
+      ]
+    }
+  ],
+  "n_questions": 141
+}

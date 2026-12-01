@@ -1,0 +1,442 @@
+{
+  "provenance": {
+    "script": "scripts/verab_router_derivability.py",
+    "direction_b_artifact": "tgrag_verabench_full36.json",
+    "gold_router": "games_bench/v4h_eval.py::route_year_generic (generator metadata)",
+    "text_router": "first literal year in the question resolved against the years printed in the rendered edition headers; no year -> latest rendered edition; no access to game['amendments'] or game['years']",
+    "question_selection": "select_games + CATS filter, code objects extracted from scripts/tgrag_verabench.py; CATS from scripts/sat_fair_rag_eval.py",
+    "generated_utc": "2026-07-15T10:35:48Z"
+  },
+  "n": 300,
+  "agree": 276,
+  "by_category": {
+    "as_of_multi": {
+      "n": 84,
+      "agree": 60
+    },
+    "change_multi": {
+      "n": 60,
+      "agree": 60
+    },
+    "cross_ref": {
+      "n": 36,
+      "agree": 36
+    },
+    "temporal_cross_ref": {
+      "n": 36,
+      "agree": 36
+    },
+    "temporal_multi_hop": {
+      "n": 60,
+      "agree": 60
+    },
+    "stop_early": {
+      "n": 24,
+      "agree": 24
+    }
+  },
+  "edition_header_check": {
+    "editions_total": 189,
+    "editions_parsed": 189,
+    "year_version_table_matches_generator_games": [
+      36,
+      36
+    ]
+  },
+  "amendment_metadata_in_rendered_text": {
+    "games_with_token": 0,
+    "games": 36,
+    "note": "render_editions stamps edition years only; amendment numbers/dates appear nowhere in the rendered corpus (they DO appear in the fuller v4_leaderboard._game_corpus_text dump, which Direction B does not use)"
+  },
+  "artifact_crosscheck": {
+    "rows_checked": 300,
+    "mismatches": []
+  },
+  "eventive_ordinal_heuristic": {
+    "n": 24,
+    "hits": 17,
+    "note": "text-derivable ASSUMPTION (amendment No. k took effect at edition k), not a guaranteed derivation — reported for context, not used by the text router"
+  },
+  "direction_b_impact": {
+    "fair-flat@5": {
+      "overall": {
+        "acc": 0.73,
+        "lo": 0.665,
+        "hi": 0.784,
+        "n": 300
+      },
+      "on_disagreement_items": [
+        24,
+        24
+      ]
+    },
+    "tgrag-graph": {
+      "overall": {
+        "acc": 0.603,
+        "lo": 0.525,
+        "hi": 0.676,
+        "n": 300
+      },
+      "on_disagreement_items": [
+        7,
+        24
+      ]
+    },
+    "structured": {
+      "overall": {
+        "acc": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 300
+      },
+      "on_disagreement_items": [
+        24,
+        24
+      ]
+    },
+    "fair_flat_worst_case_overall": {
+      "hits": 197,
+      "n": 300,
+      "acc": 0.657,
+      "note": "fair-flat@5 overall if every disagreement item whose text-routed version fails the scorer is counted as a miss — the maximum the gold route could have bought the baseline; compare against tgrag-graph's overall CI"
+    }
+  },
+  "disagreements": [
+    {
+      "gid": "ashvale",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Ashvale, from the moment Amendment No. 2 took effect, how many points did each stacked kiln score?",
+      "gold_v": 2,
+      "text_v": 5,
+      "gold_v_year": 2020,
+      "text_v_year": 2037,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 2' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "brinemoor",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Brinemoor, from the moment Amendment No. 1 took effect, how many points did each filled pan score?",
+      "gold_v": 1,
+      "text_v": 4,
+      "gold_v_year": 2002,
+      "text_v_year": 2021,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "cindergate",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Cindergate, from the moment Amendment No. 1 took effect, how many points did each completed lap score?",
+      "gold_v": 1,
+      "text_v": 3,
+      "gold_v_year": 2006,
+      "text_v_year": 2016,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": true
+    },
+    {
+      "gid": "dewfell",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Dewfell, from the moment Amendment No. 1 took effect, how many points did each sealed cask score?",
+      "gold_v": 1,
+      "text_v": 6,
+      "gold_v_year": 2007,
+      "text_v_year": 2030,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "elmreach",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Elmreach, from the moment Amendment No. 1 took effect, how many points did each squared beam score?",
+      "gold_v": 1,
+      "text_v": 3,
+      "gold_v_year": 2013,
+      "text_v_year": 2021,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "fennwick",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Fennwick, from the moment Amendment No. 1 took effect, how many points did each smoked rack score?",
+      "gold_v": 1,
+      "text_v": 5,
+      "gold_v_year": 2008,
+      "text_v_year": 2028,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "gorsehill",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Gorsehill, from the moment Amendment No. 1 took effect, how many points did each fixed batch score?",
+      "gold_v": 1,
+      "text_v": 4,
+      "gold_v_year": 2011,
+      "text_v_year": 2027,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "harrowdale",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Harrowdale, from the moment Amendment No. 2 took effect, how many points did each finished blade score?",
+      "gold_v": 4,
+      "text_v": 6,
+      "gold_v_year": 2021,
+      "text_v_year": 2029,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 2' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "ironcombe",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Ironcombe, from the moment Amendment No. 1 took effect, how many points did each shod hoof score?",
+      "gold_v": 1,
+      "text_v": 3,
+      "gold_v_year": 2014,
+      "text_v_year": 2024,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "junipergate",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Junipergate, from the moment Amendment No. 1 took effect, how many points did each proofed flask score?",
+      "gold_v": 1,
+      "text_v": 5,
+      "gold_v_year": 2002,
+      "text_v_year": 2021,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "kelpmere",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Kelpmere, from the moment Amendment No. 1 took effect, how many points did each baled frond score?",
+      "gold_v": 2,
+      "text_v": 5,
+      "gold_v_year": 2009,
+      "text_v_year": 2023,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "lichenholt",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Lichenholt, from the moment Amendment No. 2 took effect, how many points did each filled pouch score?",
+      "gold_v": 3,
+      "text_v": 4,
+      "gold_v_year": 2014,
+      "text_v_year": 2018,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 2' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "mistfen",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Mistfen, from the moment Amendment No. 1 took effect, how many points did each dried turve score?",
+      "gold_v": 1,
+      "text_v": 5,
+      "gold_v_year": 2015,
+      "text_v_year": 2031,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "nettlecombe",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Nettlecombe, from the moment Amendment No. 1 took effect, how many points did each coiled line score?",
+      "gold_v": 1,
+      "text_v": 3,
+      "gold_v_year": 2006,
+      "text_v_year": 2017,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "oxgrange",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Oxgrange, from the moment Amendment No. 1 took effect, how many points did each set wheel score?",
+      "gold_v": 2,
+      "text_v": 5,
+      "gold_v_year": 2018,
+      "text_v_year": 2032,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "pyrebrook",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Pyrebrook, from the moment Amendment No. 2 took effect, how many points did each cooled pane score?",
+      "gold_v": 2,
+      "text_v": 6,
+      "gold_v_year": 2019,
+      "text_v_year": 2036,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 2' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "quernside",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Quernside, from the moment Amendment No. 1 took effect, how many points did each ground sack score?",
+      "gold_v": 1,
+      "text_v": 3,
+      "gold_v_year": 2002,
+      "text_v_year": 2012,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "rushgate",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Rushgate, from the moment Amendment No. 1 took effect, how many points did each finished creel score?",
+      "gold_v": 1,
+      "text_v": 6,
+      "gold_v_year": 2005,
+      "text_v_year": 2030,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "sloeford",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Sloeford, from the moment Amendment No. 1 took effect, how many points did each racked demijohn score?",
+      "gold_v": 1,
+      "text_v": 3,
+      "gold_v_year": 2002,
+      "text_v_year": 2013,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": true
+    },
+    {
+      "gid": "tarnwick",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Tarnwick, from the moment Amendment No. 1 took effect, how many points did each stored block score?",
+      "gold_v": 3,
+      "text_v": 6,
+      "gold_v_year": 2014,
+      "text_v_year": 2027,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "umberley",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Umberley, from the moment Amendment No. 1 took effect, how many points did each milled jar score?",
+      "gold_v": 2,
+      "text_v": 5,
+      "gold_v_year": 2018,
+      "text_v_year": 2036,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "vetchmoor",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Vetchmoor, from the moment Amendment No. 2 took effect, how many points did each winnowed measure score?",
+      "gold_v": 2,
+      "text_v": 3,
+      "gold_v_year": 2012,
+      "text_v_year": 2015,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 2' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "wheelstead",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Wheelstead, from the moment Amendment No. 1 took effect, how many points did each trued wheel score?",
+      "gold_v": 1,
+      "text_v": 3,
+      "gold_v_year": 2006,
+      "text_v_year": 2017,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    },
+    {
+      "gid": "yarrowfield",
+      "qid": 8,
+      "cat": "as_of_multi",
+      "variant": "eventive",
+      "query": "In Yarrowfield, from the moment Amendment No. 1 took effect, how many points did each bound sheaf score?",
+      "gold_v": 2,
+      "text_v": 6,
+      "gold_v_year": 2010,
+      "text_v_year": 2023,
+      "classification": "requires_gold_metadata",
+      "why": "question names 'Amendment No. 1' with no literal year; render_editions prints edition years only (no amendment records), so amendment-number->edition is not recoverable from the Direction-B rendered corpus",
+      "answer_preserved": false
+    }
+  ]
+}

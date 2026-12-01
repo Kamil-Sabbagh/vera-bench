@@ -1,0 +1,44 @@
+{
+  "closed-book": {
+    "answerable": 0.196,
+    "n_a": 496,
+    "unanswerable": 0.331,
+    "n_u": 160
+  },
+  "naive": {
+    "answerable": 0.366,
+    "n_a": 496,
+    "unanswerable": 0.869,
+    "n_u": 160
+  },
+  "hipporag": {
+    "answerable": 0.336,
+    "n_a": 496,
+    "unanswerable": 0.887,
+    "n_u": 160
+  },
+  "lightrag": {
+    "answerable": 0.369,
+    "n_a": 496,
+    "unanswerable": 0.863,
+    "n_u": 160
+  },
+  "vtext": {
+    "answerable": 0.456,
+    "n_a": 496,
+    "unanswerable": 0.863,
+    "n_u": 160
+  },
+  "tgrag": {
+    "answerable": 0.495,
+    "n_a": 496,
+    "unanswerable": 0.781,
+    "n_u": 160
+  },
+  "vaware": {
+    "answerable": 0.674,
+    "n_a": 496,
+    "unanswerable": 0.9,
+    "n_u": 160
+  }
+}

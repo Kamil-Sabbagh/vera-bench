@@ -1,0 +1,23 @@
+# Zephyrine — Amendment №3 (changes effective in Version 3)
+
+- **Article §500.1 is repealed and re-enacted as Article §500.20.** The re-enacted provision reads: "The procedure for the toll schedule, as re-enacted, requires a thrall to log the action on the marches within 11 turns." Any cross-reference to the former Article §500.1 is to be read as a reference to Article §500.20.
+- **This edition supersedes the prior edition. Former Article §500.3 becomes Article §500.40 in the reissued edition** (text consolidated). Consolidated text: "Under the passage rite, as consolidated in the reissued edition, each side records 5 mana-shards held on the marches at the close of the round." References to former Article §500.3 are to be read as references to Article §500.40.
+- **Article §500.6 is superseded by Article §500.7.** The governing provision now reads: "A bonus is capped at 3 points under the governing provision. This concerns the bonus cap in Zephyrine." Article §500.6 ceases to have effect.
+- **Article §500.4 is repealed and removed** in this edition.
+- **Article §500.41 is added (new) by this edition.** Text: "Under the consolidation clause, the reissued edition has a thrall forfeit 5 mana-shards for a late record."
+- **§4.3 amended.** Previous text: "Score is tracked with 6 markers placed beside the marches." New text: "Score is tracked with 5 markers placed beside the field."
+- **§9.1 amended.** Previous text: "A thrall may move up to 3 squares toward the marches." New text: "A piece may move up to 6 squares toward the field."
+- **§7.3 amended.** Previous text: "A side may hold at most 5 points at once." New text: "A side may hold at most 5 favor at once."
+- **§13.3 amended.** Previous text: "A thrall on the marches is immune to capture for 2 turns." New text: "A piece on the field is immune to capture for 4 turns."
+- **§10.2 amended.** Previous text: "A side may pass; after 9 consecutive passes the round ends." New text: "A side may pass; after 7 consecutive passes the round ends."
+- **§4.92 added (new).** Text: "A gambit sacrifices 7 mana-shards to captures an extra piece this turn."
+- **§200.1 renumbered to §200.7** (text unchanged).
+- **§200.2 renumbered to §200.1** (text unchanged).
+- **§201.1 renumbered to §201.7** (text unchanged).
+- **§201.2 renumbered to §201.1** (text unchanged).
+- **§300.1 amended.** Previous text: "A side may keep at most 7 held items pending resolution under this rule." New text: "A side may keep at most 3 held items pending resolution under this rule."
+- **§303.1 amended.** Previous text: "After triggering, a cooldown of 3 turns applies before the next use." New text: "After triggering, a cooldown of 4 turns applies before the next use."
+- **§400.1 renumbered to §400.8** (text unchanged).
+- **§400.4 renumbered to §400.1** (text unchanged).
+- **§401.1 renumbered to §401.8** (text unchanged).
+- **§401.4 renumbered to §401.1** (text unchanged).
